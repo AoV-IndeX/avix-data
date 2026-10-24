@@ -372,36 +372,20 @@
     "assetSplash": "heroes/splashes/Florentino.webp"
   },
   {
-    "heroId": "flowborn_f_mage",
+    "heroId": "flowborn_mage",
     "roleId_1": "mage",
     "laneId_1": "mid",
     "name": "Flowborn (Pháp Sư)",
-    "assetAvatar": "heroes/avatars/Flowborn_F_Mage.webp",
-    "assetSplash": "heroes/splashes/Flowborn_F_Mage.webp"
+    "assetAvatar": "heroes/avatars/Flowborn_Mage.webp",
+    "assetSplash": "heroes/splashes/Flowborn_Mage.webp"
   },
   {
-    "heroId": "flowborn_f_marksman",
+    "heroId": "flowborn_marksman",
     "roleId_1": "marksman",
     "laneId_1": "dragon",
     "name": "Flowborn (Xạ Thủ)",
-    "assetAvatar": "heroes/avatars/Flowborn_F_Marksman.webp",
-    "assetSplash": "heroes/splashes/Flowborn_F_Marksman.webp"
-  },
-  {
-    "heroId": "flowborn_m_mage",
-    "roleId_1": "mage",
-    "laneId_1": "mid",
-    "name": "Flowborn (Pháp Sư)",
-    "assetAvatar": "heroes/avatars/Flowborn_M_Mage.webp",
-    "assetSplash": "heroes/splashes/Flowborn_M_Mage.webp"
-  },
-  {
-    "heroId": "flowborn_m_marksman",
-    "roleId_1": "marksman",
-    "laneId_1": "dragon",
-    "name": "Flowborn (Xạ Thủ)",
-    "assetAvatar": "heroes/avatars/Flowborn_M_Marksman.webp",
-    "assetSplash": "heroes/splashes/Flowborn_M_Marksman.webp"
+    "assetAvatar": "heroes/avatars/Flowborn_Marksman.webp",
+    "assetSplash": "heroes/splashes/Flowborn_Marksman.webp"
   },
   {
     "heroId": "gildur",
