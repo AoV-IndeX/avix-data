@@ -2,7 +2,7 @@
   {
     "arcanaId": "red_wise",
     "colorId": "red",
-    "name": "Wise",
+    "name": "Công Phép",
     "asset": "arcanas/red_Wise.webp",
     "stats": {
       "abilityPower": 5.3
@@ -11,7 +11,7 @@
   {
     "arcanaId": "red_samurai",
     "colorId": "red",
-    "name": "Samurai",
+    "name": "Công Vật Lý",
     "asset": "arcanas/red_Samurai.webp",
     "stats": {
       "attackDamage": 3.2
@@ -20,7 +20,7 @@
   {
     "arcanaId": "red_berserker",
     "colorId": "red",
-    "name": "Berserker",
+    "name": "CVL / Xuyên Giáp",
     "asset": "arcanas/red_Berserker.webp",
     "stats": {
       "attackDamage": 2,
@@ -30,7 +30,7 @@
   {
     "arcanaId": "red_bloodlust",
     "colorId": "red",
-    "name": "Bloodlust",
+    "name": "Công Vật Lý / Hút Máu",
     "asset": "arcanas/red_Bloodlust.webp",
     "stats": {
       "attackDamage": 2.5,
@@ -40,7 +40,7 @@
   {
     "arcanaId": "red_rampage",
     "colorId": "red",
-    "name": "Rampage",
+    "name": "TLCM / STCM",
     "asset": "arcanas/red_Rampage.webp",
     "stats": {
       "criticalRate": 0.7,
@@ -50,7 +50,7 @@
   {
     "arcanaId": "red_guardian",
     "colorId": "red",
-    "name": "Guardian",
+    "name": "Tốc Đánh / Máu / Giáp",
     "asset": "arcanas/red_Guardian.webp",
     "stats": {
       "attackSpeed": 1,
@@ -61,7 +61,7 @@
   {
     "arcanaId": "red_nomad",
     "colorId": "red",
-    "name": "Nomad",
+    "name": "Công Phép / XG Phép",
     "asset": "arcanas/red_Nomad.webp",
     "stats": {
       "abilityPower": 4.2,
@@ -71,7 +71,7 @@
   {
     "arcanaId": "red_sovereign",
     "colorId": "red",
-    "name": "Sovereign",
+    "name": "Công Phép / Tốc Đánh",
     "asset": "arcanas/red_Sovereign.webp",
     "stats": {
       "abilityPower": 4.2,
@@ -81,7 +81,7 @@
   {
     "arcanaId": "red_savage",
     "colorId": "red",
-    "name": "Savage",
+    "name": "Tỉ Lệ Chí Mạng",
     "asset": "arcanas/red_Savage.webp",
     "stats": {
       "criticalRate": 1.6
@@ -90,7 +90,7 @@
   {
     "arcanaId": "red_blitz",
     "colorId": "red",
-    "name": "Blitz",
+    "name": "Tốc Đánh / TLCM",
     "asset": "arcanas/red_Blitz.webp",
     "stats": {
       "attackSpeed": 1.6,
@@ -100,7 +100,7 @@
   {
     "arcanaId": "purple_colossus",
     "colorId": "purple",
-    "name": "Colossus",
+    "name": "Máu Tối Đa",
     "asset": "arcanas/purple_Colossus.webp",
     "stats": {
       "maxHp": 75
@@ -109,7 +109,7 @@
   {
     "arcanaId": "purple_cleric",
     "colorId": "purple",
-    "name": "Cleric",
+    "name": "Hút Máu Phép",
     "asset": "arcanas/purple_Cleric.webp",
     "stats": {
       "magicLifesteal": 1.6
@@ -118,7 +118,7 @@
   {
     "arcanaId": "purple_tyrant",
     "colorId": "purple",
-    "name": "Tyrant",
+    "name": "Máu Tối Đa / TLCM",
     "asset": "arcanas/purple_Tyrant.webp",
     "stats": {
       "criticalRate": 0.5,
@@ -128,7 +128,7 @@
   {
     "arcanaId": "purple_reaper",
     "colorId": "purple",
-    "name": "Reaper",
+    "name": "Hút Máu",
     "asset": "arcanas/purple_Reaper.webp",
     "stats": {
       "physicalLifesteal": 1.6
@@ -137,7 +137,7 @@
   {
     "arcanaId": "purple_undying",
     "colorId": "purple",
-    "name": "Undying",
+    "name": "Máu / Hồi Máu",
     "asset": "arcanas/purple_Undying.webp",
     "stats": {
       "maxHp": 60,
@@ -147,7 +147,7 @@
   {
     "arcanaId": "purple_crusader",
     "colorId": "purple",
-    "name": "Crusader",
+    "name": "Hút Máu / Giáp Phép",
     "asset": "arcanas/purple_Crusader.webp",
     "stats": {
       "physicalLifesteal": 1,
@@ -157,7 +157,7 @@
   {
     "arcanaId": "purple_vampire",
     "colorId": "purple",
-    "name": "Vampire",
+    "name": "Công Phép / HM Phép",
     "asset": "arcanas/purple_Vampire.webp",
     "stats": {
       "abilityPower": 2.4,
@@ -167,7 +167,7 @@
   {
     "arcanaId": "purple_reliever",
     "colorId": "purple",
-    "name": "Reliever",
+    "name": "Máu / Hồi / Tốc Chạy",
     "asset": "arcanas/purple_Reliever.webp",
     "stats": {
       "maxHp": 45,
@@ -178,7 +178,7 @@
   {
     "arcanaId": "purple_assassin",
     "colorId": "purple",
-    "name": "Assassin",
+    "name": "CVL / Tốc Chạy",
     "asset": "arcanas/purple_Assassin.webp",
     "stats": {
       "attackDamage": 1.6,
@@ -188,7 +188,7 @@
   {
     "arcanaId": "purple_fairy",
     "colorId": "purple",
-    "name": "Fairy",
+    "name": "Tốc Đánh / Tốc Chạy",
     "asset": "arcanas/purple_Fairy.webp",
     "stats": {
       "attackSpeed": 1,
@@ -198,7 +198,7 @@
   {
     "arcanaId": "teal_bastion",
     "colorId": "teal",
-    "name": "Bastion",
+    "name": "Giáp",
     "asset": "arcanas/teal_Bastion.webp",
     "stats": {
       "physicalArmor": 9
@@ -207,7 +207,7 @@
   {
     "arcanaId": "teal_mythril",
     "colorId": "teal",
-    "name": "Mythril",
+    "name": "Giáp / Giáp Phép",
     "asset": "arcanas/teal_Mythril.webp",
     "stats": {
       "physicalArmor": 5,
@@ -217,7 +217,7 @@
   {
     "arcanaId": "teal_paladin",
     "colorId": "teal",
-    "name": "Paladin",
+    "name": "Máu / Giảm Hồi Chiêu",
     "asset": "arcanas/teal_Paladin.webp",
     "stats": {
       "maxHp": 37.5,
@@ -227,7 +227,7 @@
   {
     "arcanaId": "teal_monarch",
     "colorId": "teal",
-    "name": "Monarch",
+    "name": "Giáp Phép",
     "asset": "arcanas/teal_Monarch.webp",
     "stats": {
       "magicArmor": 9
@@ -236,7 +236,7 @@
   {
     "arcanaId": "teal_hexer",
     "colorId": "teal",
-    "name": "Hexer",
+    "name": "Công Phép / GHC",
     "asset": "arcanas/teal_Hexer.webp",
     "stats": {
       "abilityPower": 2.4,
@@ -246,7 +246,7 @@
   {
     "arcanaId": "teal_dragoon",
     "colorId": "teal",
-    "name": "Dragoon",
+    "name": "Công Vật Lý / Xuyên Giáp",
     "asset": "arcanas/teal_Dragoon.webp",
     "stats": {
       "attackDamage": 0.9,
@@ -256,7 +256,7 @@
   {
     "arcanaId": "teal_degenerate",
     "colorId": "teal",
-    "name": "Degenerate",
+    "name": "Tốc Đánh / XG Phép",
     "asset": "arcanas/teal_Degenerate.webp",
     "stats": {
       "attackSpeed": 0.6,
@@ -266,7 +266,7 @@
   {
     "arcanaId": "teal_templar",
     "colorId": "teal",
-    "name": "Templar",
+    "name": "Giảm Hồi Chiêu",
     "asset": "arcanas/teal_Templar.webp",
     "stats": {
       "cooldownReduction": 1
@@ -275,7 +275,7 @@
   {
     "arcanaId": "teal_darksider",
     "colorId": "teal",
-    "name": "Darksider",
+    "name": "Giáp / Hút Máu Phép",
     "asset": "arcanas/teal_Darksider.webp",
     "stats": {
       "magicLifesteal": 0.7,
@@ -285,7 +285,7 @@
   {
     "arcanaId": "teal_crusader",
     "colorId": "teal",
-    "name": "Crusader",
+    "name": "Giáp / Giáp Phép / GHC",
     "asset": "arcanas/teal_Crusader.webp",
     "stats": {
       "physicalArmor": 2.7,

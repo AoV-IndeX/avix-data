@@ -1815,8 +1815,9 @@
     "name": "Giáp Thống Khổ",
     "asset": "equipments/C206_MoP_Mail-of-Pain.webp",
     "stats": {
+      "attackDamage": 50,
       "physicalArmor": 300,
-      "maxHp": 1200
+      "maxHp": 700
     },
     "passives": [
       {
@@ -2031,6 +2032,8 @@
     "name": "Huân Chương Troy",
     "asset": "equipments/C305_MoT_Medallion-of-Troy.webp",
     "stats": {
+      "magicArmor": 200,
+      "maxHp": 1000,
       "cooldownReduction": 10
     },
     "passives": [

@@ -1,7 +1,7 @@
-dataVersion: 0.2.2
+dataVersion: 0.2.3
 
 release:
-  generatedAt: 2026-10-04T20:17:25.371Z
+  generatedAt: 2026-11-29T10:07:48.757Z
 
 source:
   type: google-sheets
