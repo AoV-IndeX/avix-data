@@ -137,11 +137,11 @@ Release as `arcanas.json`.
 
 | Field    |  Type  | Guaranteed | Description              |
 | :------- | :----: | :--------: | :----------------------- |
-| arcanaId | string |      ✓     | Stable Arcana identifier |
-| colorId  | string |      ✓     | Arcana color             |
+| arcanaId | string |     ✓      | Stable Arcana identifier |
+| colorId  | string |     ✓      | Arcana color             |
 | name     | string |            | Localized name           |
 | asset    | string |            | Asset path               |
-| stats    |  Stats |            | Stat modifiers           |
+| stats    | Stats  |            | Stat modifiers           |
 
 ## Enchantment
 
@@ -149,10 +149,10 @@ Release as `enchantments.json`.
 
 | Field         |  Type  | Guaranteed | Description                       |
 | :------------ | :----: | :--------: | :-------------------------------- |
-| enchantmentId | string |      ✓     | Stable enchantment identifier     |
-| categoryId    | string |      ✓     | Enchantment category              |
-| level         | number |      ✓     | Enchantment level                 |
-| number        | number |      ✓     | Cardinal number used for ordering |
+| enchantmentId | string |     ✓      | Stable enchantment identifier     |
+| categoryId    | string |     ✓      | Enchantment category              |
+| level         | number |     ✓      | Enchantment level                 |
+| number        | number |     ✓      | Cardinal number used for ordering |
 | usage         | string |            | Localized usage text              |
 | name          | string |            | Localized name                    |
 | description   | string |            | Localized description             |
@@ -164,16 +164,16 @@ Release as `equipments.json`.
 
 | Field       |        Type        | Guaranteed | Description                                                  |
 | :---------- | :----------------: | :--------: | :----------------------------------------------------------- |
-| equipmentId |       string       |      ✓     | Stable equipment identifier                                  |
-| categoryId  |       string       |      ✓     | Equipment category                                           |
-| level       |       number       |      ✓     | Equipment tier/level                                         |
-| number      |       number       |      ✓     | Cardinal number used for ordering within the source category |
-| price       |       number       |      ✓     | Purchase price                                               |
-| isActive    |       boolean      |      ✓     | Whether the equipment has an active ability                  |
+| equipmentId |       string       |     ✓      | Stable equipment identifier                                  |
+| categoryId  |       string       |     ✓      | Equipment category                                           |
+| level       |       number       |     ✓      | Equipment tier/level                                         |
+| number      |       number       |     ✓      | Cardinal number used for ordering within the source category |
+| price       |       number       |     ✓      | Purchase price                                               |
+| isActive    |      boolean       |     ✓      | Whether the equipment has an active ability                  |
 | recipe      |      string[]      |            | Component equipment identifiers                              |
 | name        |       string       |            | Localized name                                               |
 | asset       |       string       |            | Asset path                                                   |
-| stats       |        Stats       |            | Stat modifiers                                               |
+| stats       |       Stats        |            | Stat modifiers                                               |
 | passives    | EquipmentPassive[] |            | Passive effects                                              |
 
 An equipment may have no recipe.
@@ -186,8 +186,8 @@ An equipment may contain multiple passive records.
 
 | Field       |  Type  | Guaranteed | Description                                      |
 | :---------- | :----: | :--------: | :----------------------------------------------- |
-| passiveId   | string |      ✓     | Stable passive identifier                        |
-| index       | number |      ✓     | Passive ordering within the equipment            |
+| passiveId   | string |     ✓      | Stable passive identifier                        |
+| index       | number |     ✓      | Passive ordering within the equipment            |
 | name        | string |            | Localized passive name                           |
 | description | string |            | Localized passive description                    |
 | uniqueGroup | string |            | Identifier for mutually exclusive unique effects |
@@ -201,10 +201,10 @@ Release as `heroes.json`.
 
 | Field       |  Type  | Guaranteed | Description            |
 | :---------- | :----: | :--------: | :--------------------- |
-| heroId      | string |      ✓     | Stable hero identifier |
-| roleId_1    | string |      ✓     | Primary role           |
+| heroId      | string |     ✓      | Stable hero identifier |
+| roleId_1    | string |     ✓      | Primary role           |
 | roleId_2    | string |            | Secondary role         |
-| laneId_1    | string |      ✓     | Primary lane           |
+| laneId_1    | string |     ✓      | Primary lane           |
 | laneId_2    | string |            | Secondary lane         |
 | laneId_3    | string |            | Third lane             |
 | name        | string |            | Localized name         |
@@ -221,9 +221,9 @@ Release as `talents.json`.
 
 | Field       |  Type  | Guaranteed | Description                       |
 | :---------- | :----: | :--------: | :-------------------------------- |
-| talentId    | string |      ✓     | Stable talent identifier          |
-| number      | number |      ✓     | Cardinal number used for ordering |
-| cooldown    | string |      ✓     | Display cooldown text             |
+| talentId    | string |     ✓      | Stable talent identifier          |
+| number      | number |     ✓      | Cardinal number used for ordering |
+| cooldown    | string |     ✓      | Display cooldown text             |
 | name        | string |            | Localized name                    |
 | description | string |            | Localized description             |
 | asset       | string |            | Asset path                        |
