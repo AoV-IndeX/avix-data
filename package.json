@@ -1,0 +1,24 @@
+{
+	"name": "next-avix-data",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"build": "tsc",
+		"clean": "rm -rf dist",
+		"check": "tsc --noEmit",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.10",
+		"@types/node": "^26.6.11",
+		"typescript": "^7.0.2"
+	},
+	"dependencies": {
+		"zod": "^4.6.7"
+	}
+}
