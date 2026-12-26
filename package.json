@@ -7,7 +7,8 @@
 		"build": "tsc",
 		"clean": "rm -rf dist",
 		"check": "tsc --noEmit",
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"validate:source": "node --env-file=.env --import tsx scripts/validate-source.ts"
 	},
 	"keywords": [],
 	"author": "",
@@ -16,6 +17,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
 		"@types/node": "^26.6.11",
+		"tsx": "^4.23.16",
 		"typescript": "^7.0.2"
 	},
 	"dependencies": {
