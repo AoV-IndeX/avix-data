@@ -2,12 +2,15 @@ import { normalizationRegistry } from "../registry/normalization-registry.js";
 import { fetchTsv } from "../source/fetcher.js";
 import { parseTsv } from "../source/tsv-parser.js";
 import type { ValidationSource } from "./source-loader.js";
-import type { TableValidationResult } from "./validate-table.js";
+import type {
+	TableValidationData,
+	TableValidationResult,
+} from "./validate-table.js";
 import { validateTable } from "./validate-table.js";
 
 export type LoadedSourceTable = {
 	source: ValidationSource;
-	validation: TableValidationResult;
+	validation: TableValidationData;
 };
 
 function validateHeaders(

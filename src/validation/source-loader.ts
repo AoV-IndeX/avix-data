@@ -51,6 +51,63 @@ function resolveWorkbookForTable(
 	return override;
 }
 
+function areStringArraysEqual(
+	left: readonly string[],
+	right: readonly string[],
+): boolean {
+	return (
+		left.length === right.length &&
+		left.every((value, index) => value === right[index])
+	);
+}
+
+function areManifestEntriesEqual(
+	left: ManifestEntry,
+	right: ManifestEntry,
+): boolean {
+	if (
+		left.type !== right.type ||
+		left.table !== right.table ||
+		left.gid !== right.gid ||
+		left.isEnabled !== right.isEnabled ||
+		!areStringArraysEqual(left.headers, right.headers)
+	) {
+		return false;
+	}
+
+	switch (left.type) {
+		case "main":
+			return (
+				right.type === "main" &&
+				areStringArraysEqual(left.primaryKey, right.primaryKey)
+			);
+
+		case "extension":
+			return (
+				right.type === "extension" &&
+				left.parent === right.parent &&
+				left.cardinality === right.cardinality &&
+				areStringArraysEqual(left.primaryKey, right.primaryKey) &&
+				areStringArraysEqual(left.relations, right.relations)
+			);
+
+		case "i18n":
+			return (
+				right.type === "i18n" &&
+				left.parent === right.parent &&
+				areStringArraysEqual(left.primaryKey, right.primaryKey) &&
+				areStringArraysEqual(left.relations, right.relations)
+			);
+	}
+}
+
+function areWorkbooksEqual(
+	left: WorkbookConfig,
+	right: WorkbookConfig,
+): boolean {
+	return left.name === right.name && left.baseUrl === right.baseUrl;
+}
+
 export async function loadValidationSources(
 	options: LoadValidationSourcesOptions = {},
 ): Promise<ValidationSource[]> {
@@ -60,8 +117,13 @@ export async function loadValidationSources(
 		: undefined;
 
 	const sources: ValidationSource[] = [];
-	const foundTables = new Set<string>();
-
+	const declaredTables = new Map<
+		string,
+		{
+			manifest: ManifestEntry;
+			workbook: WorkbookConfig;
+		}
+	>();
 	for (const workbook of workbooks) {
 		if (workbook.baseUrl === "") {
 			throw new Error(
@@ -89,16 +151,34 @@ export async function loadValidationSources(
 				continue;
 			}
 
-			if (foundTables.has(entry.table)) {
+			const targetWorkbook = resolveWorkbookForTable(entry.table, workbook);
+
+			const previous = declaredTables.get(entry.table);
+
+			if (previous !== undefined) {
+				const sameManifest = areManifestEntriesEqual(previous.manifest, entry);
+
+				const sameWorkbook = areWorkbooksEqual(
+					previous.workbook,
+					targetWorkbook,
+				);
+
+				if (sameManifest && sameWorkbook) {
+					// Identical mirrored declaration; source already registered.
+					continue;
+				}
+
 				throw new Error(
-					`[source-loader] Duplicate table "${entry.table}" found across workbooks.`,
+					`[source-loader] Conflicting declarations for "${entry.table}" ` +
+						`found across workbooks "${previous.workbook.name}" ` +
+						`and "${workbook.name}".`,
 				);
 			}
 
-			foundTables.add(entry.table);
-
-			const targetWorkbook = resolveWorkbookForTable(entry.table, workbook);
-
+			declaredTables.set(entry.table, {
+				manifest: entry,
+				workbook: targetWorkbook,
+			});
 			let url: string;
 
 			try {
@@ -120,7 +200,7 @@ export async function loadValidationSources(
 
 	if (onlyTables) {
 		const missingTables = [...onlyTables].filter(
-			(table) => !foundTables.has(table),
+			(table) => !declaredTables.has(table),
 		);
 
 		if (missingTables.length > 0) {
