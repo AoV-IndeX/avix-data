@@ -20,7 +20,32 @@ export type ValidatedOutputDataset = {
 	locale: string;
 	artifacts: ValidatedArtifact[];
 };
+function validateHeroOutput(data: unknown): string[] {
+	const errors: string[] = [];
 
+	if (!Array.isArray(data)) {
+		return errors;
+	}
+
+	for (const [index, hero] of data.entries()) {
+		if (typeof hero !== "object" || hero === null) {
+			continue;
+		}
+
+		const { stats, statsGrowth } = hero as {
+			stats?: unknown;
+			statsGrowth?: unknown;
+		};
+
+		if ((stats === undefined) !== (statsGrowth === undefined)) {
+			errors.push(
+				`  ${index}.statsGrowth: Hero stats and statsGrowth must either both be present or both be absent.`,
+			);
+		}
+	}
+
+	return errors;
+}
 export function validateLocalizedDataset(
 	dataset: LocalizedDatasetLike,
 ): ValidatedOutputDataset {
@@ -49,6 +74,18 @@ export function validateLocalizedDataset(
 				`[output-validator] Invalid table "${table}" for locale "${dataset.locale}":\n${issues.join("\n")}`,
 			);
 			continue;
+		}
+
+		// ad hoc quality check for source on hero stats & statsGrowth
+		if (table === "heroes") {
+			const issues = validateHeroOutput(result.data);
+
+			if (issues.length > 0) {
+				errors.push(
+					`[output-validator] Invalid table "${table}" for locale "${dataset.locale}":\n${issues.join("\n")}`,
+				);
+				continue;
+			}
 		}
 
 		artifacts.push({
