@@ -1,7 +1,7 @@
 # shared stat catalog
 stats:
   attackDamage:
-    name: Atack Damage
+    name: Attack Damage
     unit: flat
     alias: [Normal Attack, Physical Attack]
 

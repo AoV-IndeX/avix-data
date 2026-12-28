@@ -5,7 +5,7 @@ import type { ValidatedOutputDataset } from "./output-validator.js";
 
 export async function emitJsonArtifacts(
 	datasets: readonly ValidatedOutputDataset[],
-	outputRoot = "data",
+	outputRoot = "distribution/data",
 ): Promise<void> {
 	for (const dataset of datasets) {
 		const localeDirectory = join(outputRoot, dataset.locale);

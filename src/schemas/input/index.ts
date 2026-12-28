@@ -6,6 +6,6 @@ export * from "./equipment/equipment-passives.schema.js";
 export * from "./equipment/equipment-stats.schema.js";
 export * from "./hero/hero.schema.js";
 export * from "./hero/hero-stats.schema.js";
-export * from "./hero/skill/skill.schema.js";
+// export * from "./hero/skill/skill.schema.js";
 export * from "./i18n/translation.schema.js";
 export * from "./talent/talent.schema.js";

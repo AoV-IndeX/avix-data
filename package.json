@@ -1,20 +1,32 @@
 {
-	"name": "next-avix-data",
-	"version": "1.0.0",
-	"description": "",
-	"main": "index.js",
+	"name": "avix-data",
+	"version": "0.3.0",
+	"private": true,
+	"description": "A community-maintained, machine-readable game data reference for Arena of Valor.",
+	"engines": {
+		"node": "^26.0.0"
+	},
+	"packageManager": "pnpm@12.18.0",
+	"type": "module",
 	"scripts": {
+		"check": "biome check . && tsc --noEmit",
+		"lint": "biome lint .",
+		"format": "biome format --write .",
+		"typecheck": "tsc --noEmit",
 		"build": "tsc",
 		"clean": "rm -rf dist",
-		"check": "tsc --noEmit",
-		"test": "echo \"Error: no test specified\" && exit 1",
-		"validate:source": "node --env-file=.env --import tsx scripts/validate-source.ts",
-		"compile": "node --env-file=.env --import tsx scripts/data-compile.ts"
+		"validate:source": "node --env-file=.env --import=tsx scripts/validate-source.ts",
+		"compile": "node --env-file=.env --import=tsx scripts/data-compile.ts",
+		"prepare-release": "node scripts/prepare-release.mjs",
+		"schema:generate": "node --import=tsx scripts/generate-schemas.ts",
+		"schema:check": "node --import tsx scripts/generate-schemas.ts --check"
 	},
-	"keywords": [],
-	"author": "",
-	"license": "ISC",
-	"type": "module",
+	"keywords": [
+		"arena-of-valor",
+		"game-data",
+		"community"
+	],
+	"license": "MIT",
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
 		"@types/node": "^26.6.11",
