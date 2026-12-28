@@ -17,9 +17,10 @@
 		"clean": "rm -rf dist",
 		"validate:source": "node --env-file=.env --import=tsx scripts/validate-source.ts",
 		"compile": "node --env-file=.env --import=tsx scripts/data-compile.ts",
-		"prepare-release": "node scripts/prepare-release.mjs",
 		"schema:generate": "node --import=tsx scripts/generate-schemas.ts",
-		"schema:check": "node --import tsx scripts/generate-schemas.ts --check"
+		"schema:check": "node --import tsx scripts/generate-schemas.ts --check",
+		"prepare-release": "node --import tsx scripts/prepare-release.ts",
+		"update-assets": "node --import tsx scripts/update-assets.ts"
 	},
 	"keywords": [
 		"arena-of-valor",
