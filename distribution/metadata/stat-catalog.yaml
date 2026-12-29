@@ -1,0 +1,119 @@
+# shared stat catalog
+stats:
+  attackDamage:
+    name: Attack Damage
+    unit: flat
+    alias: [Normal Attack, Physical Attack]
+
+  abilityPower:
+    name: Ability Power
+    unit: flat
+    alias: [Magic Power, Magic Attack]
+
+  attackSpeed:
+    name: Attack Speed
+    unit: percentage
+
+  criticalRate:
+    name: Critical Rate
+    unit: percentage
+    alias: Critical Chance
+
+  criticalDamage:
+    name: Critical Damage
+    unit: percentage
+    alias: Critical Multiplier
+
+  physicalPierce:
+    name: Physical Pierce
+    unit: flat
+    alias:
+      [
+        Pierce,
+        Penetration,
+        Armor Pierce,
+        Armor Penetration,
+        Physical Penetration,
+        Physical Armor Penetration,
+      ]
+
+  physicalPiercePct:
+    name: Physical Pierce Percentage
+    unit: percentage
+
+  magicPierce:
+    name: Magic Pierce
+    unit: flat
+    alias: [Magic Penetration, Magic Armor Pierce]
+
+  magicPiercePct:
+    name: Magic Pierce Percentage
+    unit: percentage
+
+  physicalLifesteal:
+    name: Lifesteal
+    unit: percentage
+    alias: [Lifesteal, Vamp, Physical Vamp]
+
+  magicLifesteal:
+    name: Magic Lifesteal
+    unit: percent
+    alias: [Magic Vamp, Spell Vamp]
+
+  physicalArmor:
+    name: Physical Armor
+    unit: flat
+    alias: [Armor, Defense]
+
+  magicArmor:
+    name: Magic Armor
+    unit: flat
+    alias: Magic Defense
+
+  maxHp:
+    name: Max HP
+    unit: flat
+    alias: HP
+
+  hpRegen:
+    name: HP Regen
+    unit: flat
+    note: per 5 seconds
+
+  maxMana:
+    name: Max Mana
+    unit: flat
+    alias: Mana
+    note: only for mana-type heroes. not energy
+
+  manaRegen:
+    name: Mana Regen
+    unit: flat
+    note: per 5 seconds; only for mana-type heroes. not energy
+
+  movementSpeed:
+    name: Movement Speed
+    unit: flat
+
+  cooldownReduction:
+    name: Cooldown Reduction
+    unit: percentage
+
+  resistance:
+    name: Resistance
+    unit: percentage
+    alias: [Tenacity, Resilience]
+
+  damageDealt:
+    name: Damage Dealt
+    unit: percentage
+    alias: Damage Amplification
+
+  damageReduction:
+    name: Damage Reduction
+    unit: percentage
+    alias: Damage Mitigation
+
+  healingEfficiency:
+    name: Healing Efficiency
+    unit: percentage

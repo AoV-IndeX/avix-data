@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "attackDamage": {
+      "type": "number"
+    },
+    "abilityPower": {
+      "type": "number"
+    },
+    "attackSpeed": {
+      "type": "number"
+    },
+    "criticalRate": {
+      "type": "number"
+    },
+    "criticalDamage": {
+      "type": "number"
+    },
+    "physicalPierce": {
+      "type": "number"
+    },
+    "physicalPiercePct": {
+      "type": "number"
+    },
+    "magicPierce": {
+      "type": "number"
+    },
+    "magicPiercePct": {
+      "type": "number"
+    },
+    "physicalLifesteal": {
+      "type": "number"
+    },
+    "magicLifesteal": {
+      "type": "number"
+    },
+    "physicalArmor": {
+      "type": "number"
+    },
+    "magicArmor": {
+      "type": "number"
+    },
+    "maxHp": {
+      "type": "number"
+    },
+    "hpRegen": {
+      "type": "number"
+    },
+    "maxMana": {
+      "type": "number"
+    },
+    "manaRegen": {
+      "type": "number"
+    },
+    "movementSpeed": {
+      "type": "number"
+    },
+    "cooldownReduction": {
+      "type": "number"
+    },
+    "resistance": {
+      "type": "number"
+    },
+    "damageDealt": {
+      "type": "number"
+    },
+    "damageReduction": {
+      "type": "number"
+    },
+    "healingEfficiency": {
+      "type": "number"
+    }
+  },
+  "additionalProperties": false
+}

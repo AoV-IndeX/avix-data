@@ -1,0 +1,90 @@
+[
+  {
+    "talentId": "heal",
+    "number": 1,
+    "cooldown": 120,
+    "name": "Cấp Cứu",
+    "description": "Hồi 15% máu cho bản thân và những đồng minh xung quanh, đồng thời tăng 15% tốc chạy cho cả nhóm trong 2 giây.",
+    "asset": "talents/Talent01_Heal.webp"
+  },
+  {
+    "talentId": "sprint",
+    "number": 2,
+    "cooldown": 90,
+    "name": "Tốc Hành",
+    "description": "Tăng 30% tốc chạy trong 10 giây. Kích hoạt lập tức xoá trạng thái bị làm chậm đang gánh chịu đồng thời giảm 50% hiệu ứng bị làm chậm khi đang chạy nhanh. Ngoài ra khi rời giao tranh được tăng 20% tốc chạy.",
+    "asset": "talents/Talent02_Sprint.webp"
+  },
+  {
+    "talentId": "punish",
+    "number": 3,
+    "cooldown": 120,
+    "name": "Trừng Trị",
+    "description": "Gây 1350 sát thương chuẩn lên lính và quái rừng xung quanh đồng thời làm choáng chúng trong 1 giây. Lưu trữ mỗi 45 giây, tối đa lưu trữ 2 lần.",
+    "asset": "talents/Talent03_Punish.webp"
+  },
+  {
+    "talentId": "execute",
+    "number": 4,
+    "cooldown": 90,
+    "name": "Bộc Phá",
+    "description": "Chuyển 16% máu đã mất của tướng địch thành sát thương chuẩn lên chúng trong phạm vi.",
+    "asset": "talents/Talent04_Execute.webp"
+  },
+  {
+    "talentId": "flicker",
+    "number": 5,
+    "cooldown": 120,
+    "name": "Tốc Biến",
+    "description": "Lập tức biến theo hướng chỉ định một khoảng ngắn.",
+    "asset": "talents/Talent05_Flicker.webp"
+  },
+  {
+    "talentId": "roar",
+    "number": 6,
+    "cooldown": 60,
+    "name": "Gầm Thét",
+    "description": "Tăng 15% kháng hiệu ứng, 10% sát thương và 15% hút máu, 30% hút máu phép, kéo dài 7 giây.",
+    "asset": "talents/Talent06_Roar.webp"
+  },
+  {
+    "talentId": "daze",
+    "number": 7,
+    "cooldown": 90,
+    "name": "Ngất Ngư",
+    "description": "Làm choáng tất cả kẻ địch lân cận trong 0.75 giây và làm chậm chúng 20% đồng thời giảm 30-58 giáp, 15-29 giáp phép trong 2.5 giây.",
+    "asset": "talents/Talent07_Daze.webp"
+  },
+  {
+    "talentId": "purify",
+    "number": 8,
+    "cooldown": 100,
+    "name": "Thanh Tẩy",
+    "description": "Hóa giải tất cả hiệu ứng bất lợi và khống chế, đồng thời miễn dịch với khống chế trong 1.5 giây.",
+    "asset": "talents/Talent08_Purify.webp"
+  },
+  {
+    "talentId": "enfeeble",
+    "number": 9,
+    "cooldown": 30,
+    "name": "Suy Nhược",
+    "description": "Giảm 20% sát thương của kẻ địch lân cận gây ra đồng thời tăng 20% miễn thương cho bản thân trong 4 giây.",
+    "asset": "talents/Talent09_Enfeeble.webp"
+  },
+  {
+    "talentId": "teleport",
+    "number": 10,
+    "cooldown": 90,
+    "name": "Dịch Chuyển",
+    "description": "Sau 2 giây niệm chú sẽ dịch chuyển đến công trình phe ta hoặc bên cạnh lính phe ta. Trong khi dịch chuyển, đơn vị đã chọn miễn nhiễm sát thương. Huỷ dịch chuyển hoặc sử dụng cổng dịch chuyển trong vòng 30 giây sẽ giảm 30 giây hồi chiêu.",
+    "asset": "talents/Talent10_Teleport.webp"
+  },
+  {
+    "talentId": "umbral-spawn",
+    "number": 11,
+    "cooldown": 100,
+    "name": "Ma Chủng Hắc Ám",
+    "description": "Giảm 50% hồi chiêu của tất cả chiêu thức. Nhận 300-580 lá chắn và triệu hồi ma vật gây 300-580 sát thương phép kèm làm chậm địch",
+    "asset": "talents/Talent11_UmbralSpawn.webp"
+  }
+]

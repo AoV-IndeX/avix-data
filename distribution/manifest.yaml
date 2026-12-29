@@ -1,0 +1,9 @@
+dataVersion: 0.3.0-rc.1
+
+release:
+  generatedAt: 2026-12-29T02:37:55.815Z
+
+assets:
+  repository: AoV-IndeX/avix-assets
+  version: 0.1.3
+  sha256: 6c7bc6c48085ff91a2bf0f1c31bbb134fa5a75ed4d314107721af8974ee99820

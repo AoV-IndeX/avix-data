@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "heroId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "roleIds": {
+        "maxItems": 2,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "warrior",
+            "mage",
+            "assassin",
+            "tank",
+            "marksman",
+            "support"
+          ]
+        }
+      },
+      "laneIds": {
+        "maxItems": 3,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "slayer",
+            "jungle",
+            "mid",
+            "dragon",
+            "roam"
+          ]
+        }
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "assetAvatar": {
+        "type": "string",
+        "minLength": 1
+      },
+      "assetSplash": {
+        "type": "string",
+        "minLength": 1
+      },
+      "stats": {
+        "$ref": "./stats.schema.json"
+      },
+      "statsGrowth": {
+        "$ref": "./stats.schema.json"
+      }
+    },
+    "required": [
+      "heroId",
+      "roleIds",
+      "laneIds",
+      "name",
+      "assetAvatar",
+      "assetSplash"
+    ],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,1666 @@
+[
+  {
+    "heroId": "airi",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Airi",
+    "assetAvatar": "heroes/avatars/Airi.webp",
+    "assetSplash": "heroes/splashes/Airi.webp"
+  },
+  {
+    "heroId": "aleister",
+    "roleIds": [
+      "mage",
+      "support"
+    ],
+    "laneIds": [
+      "mid",
+      "roam"
+    ],
+    "name": "Aleister",
+    "assetAvatar": "heroes/avatars/Aleister.webp",
+    "assetSplash": "heroes/splashes/Aleister.webp"
+  },
+  {
+    "heroId": "alice",
+    "roleIds": [
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Alice",
+    "assetAvatar": "heroes/avatars/Alice.webp",
+    "assetSplash": "heroes/splashes/Alice.webp"
+  },
+  {
+    "heroId": "allain",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Allain",
+    "assetAvatar": "heroes/avatars/Allain.webp",
+    "assetSplash": "heroes/splashes/Allain.webp"
+  },
+  {
+    "heroId": "amily",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Amily",
+    "assetAvatar": "heroes/avatars/Amily.webp",
+    "assetSplash": "heroes/splashes/Amily.webp"
+  },
+  {
+    "heroId": "annette",
+    "roleIds": [
+      "mage",
+      "support"
+    ],
+    "laneIds": [
+      "roam",
+      "mid"
+    ],
+    "name": "Annette",
+    "assetAvatar": "heroes/avatars/Annette.webp",
+    "assetSplash": "heroes/splashes/Annette.webp"
+  },
+  {
+    "heroId": "aoi",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Aoi",
+    "assetAvatar": "heroes/avatars/Aoi.webp",
+    "assetSplash": "heroes/splashes/Aoi.webp"
+  },
+  {
+    "heroId": "arduin",
+    "roleIds": [
+      "tank"
+    ],
+    "laneIds": [
+      "roam",
+      "slayer"
+    ],
+    "name": "Arduin",
+    "assetAvatar": "heroes/avatars/Arduin.webp",
+    "assetSplash": "heroes/splashes/Arduin.webp"
+  },
+  {
+    "heroId": "arthur",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "roam"
+    ],
+    "name": "Arthur",
+    "assetAvatar": "heroes/avatars/Arthur.webp",
+    "assetSplash": "heroes/splashes/Arthur.webp"
+  },
+  {
+    "heroId": "arum",
+    "roleIds": [
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Arum",
+    "assetAvatar": "heroes/avatars/Arum.webp",
+    "assetSplash": "heroes/splashes/Arum.webp"
+  },
+  {
+    "heroId": "astrid",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Astrid",
+    "assetAvatar": "heroes/avatars/Astrid.webp",
+    "assetSplash": "heroes/splashes/Astrid.webp"
+  },
+  {
+    "heroId": "ata",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "slayer",
+      "roam"
+    ],
+    "name": "Ata",
+    "assetAvatar": "heroes/avatars/Ata.webp",
+    "assetSplash": "heroes/splashes/Ata.webp"
+  },
+  {
+    "heroId": "aya",
+    "roleIds": [
+      "support"
+    ],
+    "laneIds": [
+      "roam",
+      "mid"
+    ],
+    "name": "Aya",
+    "assetAvatar": "heroes/avatars/Aya.webp",
+    "assetSplash": "heroes/splashes/Aya.webp"
+  },
+  {
+    "heroId": "azzenka",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Azzen'ka",
+    "assetAvatar": "heroes/avatars/Azzenka.webp",
+    "assetSplash": "heroes/splashes/Azzenka.webp"
+  },
+  {
+    "heroId": "baldum",
+    "roleIds": [
+      "tank"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Baldum",
+    "assetAvatar": "heroes/avatars/Baldum.webp",
+    "assetSplash": "heroes/splashes/Baldum.webp"
+  },
+  {
+    "heroId": "bijan",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Bijan",
+    "assetAvatar": "heroes/avatars/Bijan.webp",
+    "assetSplash": "heroes/splashes/Bijan.webp"
+  },
+  {
+    "heroId": "billow",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer"
+    ],
+    "name": "Billow",
+    "assetAvatar": "heroes/avatars/Billow.webp",
+    "assetSplash": "heroes/splashes/Billow.webp"
+  },
+  {
+    "heroId": "biron",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Biron",
+    "assetAvatar": "heroes/avatars/Biron.webp",
+    "assetSplash": "heroes/splashes/Biron.webp"
+  },
+  {
+    "heroId": "bolt_baron",
+    "roleIds": [
+      "warrior",
+      "mage"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Bolt Baron",
+    "assetAvatar": "heroes/avatars/Bolt_Baron.webp",
+    "assetSplash": "heroes/splashes/Bolt_Baron.webp"
+  },
+  {
+    "heroId": "bonnie",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid",
+      "roam"
+    ],
+    "name": "Bonnie",
+    "assetAvatar": "heroes/avatars/Bonnie.webp",
+    "assetSplash": "heroes/splashes/Bonnie.webp"
+  },
+  {
+    "heroId": "bright",
+    "roleIds": [
+      "assassin",
+      "marksman"
+    ],
+    "laneIds": [
+      "jungle",
+      "dragon",
+      "slayer"
+    ],
+    "name": "Bright",
+    "assetAvatar": "heroes/avatars/Bright.webp",
+    "assetSplash": "heroes/splashes/Bright.webp"
+  },
+  {
+    "heroId": "butterfly",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Butterfly",
+    "assetAvatar": "heroes/avatars/Butterfly.webp",
+    "assetSplash": "heroes/splashes/Butterfly.webp"
+  },
+  {
+    "heroId": "capheny",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Capheny",
+    "assetAvatar": "heroes/avatars/Capheny.webp",
+    "assetSplash": "heroes/splashes/Capheny.webp"
+  },
+  {
+    "heroId": "celica",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Celica",
+    "assetAvatar": "heroes/avatars/Celica.webp",
+    "assetSplash": "heroes/splashes/Celica.webp"
+  },
+  {
+    "heroId": "charlotte",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Charlotte",
+    "assetAvatar": "heroes/avatars/Charlotte.webp",
+    "assetSplash": "heroes/splashes/Charlotte.webp"
+  },
+  {
+    "heroId": "chaugnar",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Chaugnar",
+    "assetAvatar": "heroes/avatars/Chaugnar.webp",
+    "assetSplash": "heroes/splashes/Chaugnar.webp"
+  },
+  {
+    "heroId": "cresht",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Cresht",
+    "assetAvatar": "heroes/avatars/Cresht.webp",
+    "assetSplash": "heroes/splashes/Cresht.webp"
+  },
+  {
+    "heroId": "darcy",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid",
+      "jungle"
+    ],
+    "name": "D'arcy",
+    "assetAvatar": "heroes/avatars/Darcy.webp",
+    "assetSplash": "heroes/splashes/Darcy.webp"
+  },
+  {
+    "heroId": "dextra",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Dextra",
+    "assetAvatar": "heroes/avatars/Dextra.webp",
+    "assetSplash": "heroes/splashes/Dextra.webp"
+  },
+  {
+    "heroId": "diaochan",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid",
+      "roam"
+    ],
+    "name": "Diaochan",
+    "assetAvatar": "heroes/avatars/Diaochan.webp",
+    "assetSplash": "heroes/splashes/Diaochan.webp"
+  },
+  {
+    "heroId": "dirak",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Dirak",
+    "assetAvatar": "heroes/avatars/Dirak.webp",
+    "assetSplash": "heroes/splashes/Dirak.webp"
+  },
+  {
+    "heroId": "dolia",
+    "roleIds": [
+      "support"
+    ],
+    "laneIds": [
+      "roam",
+      "mid"
+    ],
+    "name": "Dolia",
+    "assetAvatar": "heroes/avatars/Dolia.webp",
+    "assetSplash": "heroes/splashes/Dolia.webp"
+  },
+  {
+    "heroId": "dyadia",
+    "roleIds": [
+      "mage",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Dyadia",
+    "assetAvatar": "heroes/avatars/Dyadia.webp",
+    "assetSplash": "heroes/splashes/Dyadia.webp"
+  },
+  {
+    "heroId": "edras",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Edras",
+    "assetAvatar": "heroes/avatars/Edras.webp",
+    "assetSplash": "heroes/splashes/Edras.webp"
+  },
+  {
+    "heroId": "elandorr",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "jungle",
+      "dragon"
+    ],
+    "name": "Eland'orr",
+    "assetAvatar": "heroes/avatars/Elandorr.webp",
+    "assetSplash": "heroes/splashes/Elandorr.webp"
+  },
+  {
+    "heroId": "elsu",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Elsu",
+    "assetAvatar": "heroes/avatars/Elsu.webp",
+    "assetSplash": "heroes/splashes/Elsu.webp"
+  },
+  {
+    "heroId": "enzo",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "roam",
+      "jungle"
+    ],
+    "name": "Enzo",
+    "assetAvatar": "heroes/avatars/Enzo.webp",
+    "assetSplash": "heroes/splashes/Enzo.webp"
+  },
+  {
+    "heroId": "erin",
+    "roleIds": [
+      "mage",
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon",
+      "mid"
+    ],
+    "name": "Erin",
+    "assetAvatar": "heroes/avatars/Erin.webp",
+    "assetSplash": "heroes/splashes/Erin.webp"
+  },
+  {
+    "heroId": "errol",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer"
+    ],
+    "name": "Errol",
+    "assetAvatar": "heroes/avatars/Errol.webp",
+    "assetSplash": "heroes/splashes/Errol.webp"
+  },
+  {
+    "heroId": "evita",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Evita",
+    "assetAvatar": "heroes/avatars/Evita.webp",
+    "assetSplash": "heroes/splashes/Evita.webp"
+  },
+  {
+    "heroId": "fennik",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon",
+      "jungle"
+    ],
+    "name": "Fennik",
+    "assetAvatar": "heroes/avatars/Fennik.webp",
+    "assetSplash": "heroes/splashes/Fennik.webp"
+  },
+  {
+    "heroId": "florentino",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Florentino",
+    "assetAvatar": "heroes/avatars/Florentino.webp",
+    "assetSplash": "heroes/splashes/Florentino.webp"
+  },
+  {
+    "heroId": "flowborn_mage",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Flowborn (Mage)",
+    "assetAvatar": "heroes/avatars/Flowborn_Mage.webp",
+    "assetSplash": "heroes/splashes/Flowborn_Mage.webp"
+  },
+  {
+    "heroId": "flowborn_marksman",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Flowborn (Marksman)",
+    "assetAvatar": "heroes/avatars/Flowborn_Marksman.webp",
+    "assetSplash": "heroes/splashes/Flowborn_Marksman.webp"
+  },
+  {
+    "heroId": "gildur",
+    "roleIds": [
+      "warrior",
+      "mage"
+    ],
+    "laneIds": [
+      "mid",
+      "roam"
+    ],
+    "name": "Gildur",
+    "assetAvatar": "heroes/avatars/Gildur.webp",
+    "assetSplash": "heroes/splashes/Gildur.webp"
+  },
+  {
+    "heroId": "goverra",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Goverra",
+    "assetAvatar": "heroes/avatars/Goverra.webp",
+    "assetSplash": "heroes/splashes/Goverra.webp"
+  },
+  {
+    "heroId": "grakk",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Grakk",
+    "assetAvatar": "heroes/avatars/Grakk.webp",
+    "assetSplash": "heroes/splashes/Grakk.webp"
+  },
+  {
+    "heroId": "hayate",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Hayate",
+    "assetAvatar": "heroes/avatars/Hayate.webp",
+    "assetSplash": "heroes/splashes/Hayate.webp"
+  },
+  {
+    "heroId": "heino",
+    "roleIds": [
+      "warrior",
+      "mage"
+    ],
+    "laneIds": [
+      "mid",
+      "slayer"
+    ],
+    "name": "Heino",
+    "assetAvatar": "heroes/avatars/Heino.webp",
+    "assetSplash": "heroes/splashes/Heino.webp"
+  },
+  {
+    "heroId": "helen",
+    "roleIds": [
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Helen",
+    "assetAvatar": "heroes/avatars/Helen.webp",
+    "assetSplash": "heroes/splashes/Helen.webp"
+  },
+  {
+    "heroId": "iggy",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Iggy",
+    "assetAvatar": "heroes/avatars/Iggy.webp",
+    "assetSplash": "heroes/splashes/Iggy.webp"
+  },
+  {
+    "heroId": "ignis",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Ignis",
+    "assetAvatar": "heroes/avatars/Ignis.webp",
+    "assetSplash": "heroes/splashes/Ignis.webp"
+  },
+  {
+    "heroId": "ilumia",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Ilumia",
+    "assetAvatar": "heroes/avatars/Ilumia.webp",
+    "assetSplash": "heroes/splashes/Ilumia.webp"
+  },
+  {
+    "heroId": "ishar",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Ishar",
+    "assetAvatar": "heroes/avatars/Ishar.webp",
+    "assetSplash": "heroes/splashes/Ishar.webp"
+  },
+  {
+    "heroId": "jinna",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Jinna",
+    "assetAvatar": "heroes/avatars/Jinna.webp",
+    "assetSplash": "heroes/splashes/Jinna.webp"
+  },
+  {
+    "heroId": "kahlii",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Kahlii",
+    "assetAvatar": "heroes/avatars/Kahlii.webp",
+    "assetSplash": "heroes/splashes/Kahlii.webp"
+  },
+  {
+    "heroId": "kaine",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer",
+      "roam"
+    ],
+    "name": "Kaine",
+    "assetAvatar": "heroes/avatars/Kaine.webp",
+    "assetSplash": "heroes/splashes/Kaine.webp"
+  },
+  {
+    "heroId": "keera",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Keera",
+    "assetAvatar": "heroes/avatars/Keera.webp",
+    "assetSplash": "heroes/splashes/Keera.webp"
+  },
+  {
+    "heroId": "kilgroth",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Kil'groth",
+    "assetAvatar": "heroes/avatars/Kilgroth.webp",
+    "assetSplash": "heroes/splashes/Kilgroth.webp"
+  },
+  {
+    "heroId": "kriknak",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Kriknak",
+    "assetAvatar": "heroes/avatars/Kriknak.webp",
+    "assetSplash": "heroes/splashes/Kriknak.webp"
+  },
+  {
+    "heroId": "krixi",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Krixi",
+    "assetAvatar": "heroes/avatars/Krixi.webp",
+    "assetSplash": "heroes/splashes/Krixi.webp"
+  },
+  {
+    "heroId": "krizzix",
+    "roleIds": [
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Krizzix",
+    "assetAvatar": "heroes/avatars/Krizzix.webp",
+    "assetSplash": "heroes/splashes/Krizzix.webp"
+  },
+  {
+    "heroId": "lauriel",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Lauriel",
+    "assetAvatar": "heroes/avatars/Lauriel.webp",
+    "assetSplash": "heroes/splashes/Lauriel.webp"
+  },
+  {
+    "heroId": "laville",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Laville",
+    "assetAvatar": "heroes/avatars/Laville.webp",
+    "assetSplash": "heroes/splashes/Laville.webp"
+  },
+  {
+    "heroId": "liliana",
+    "roleIds": [
+      "assassin",
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Liliana",
+    "assetAvatar": "heroes/avatars/Liliana.webp",
+    "assetSplash": "heroes/splashes/Liliana.webp"
+  },
+  {
+    "heroId": "lindis",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon",
+      "jungle"
+    ],
+    "name": "Lindis",
+    "assetAvatar": "heroes/avatars/Lindis.webp",
+    "assetSplash": "heroes/splashes/Lindis.webp"
+  },
+  {
+    "heroId": "lorion",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Lorion",
+    "assetAvatar": "heroes/avatars/Lorion.webp",
+    "assetSplash": "heroes/splashes/Lorion.webp"
+  },
+  {
+    "heroId": "lubu",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Lubu",
+    "assetAvatar": "heroes/avatars/Lubu.webp",
+    "assetSplash": "heroes/splashes/Lubu.webp"
+  },
+  {
+    "heroId": "lumburr",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Lumburr",
+    "assetAvatar": "heroes/avatars/Lumburr.webp",
+    "assetSplash": "heroes/splashes/Lumburr.webp"
+  },
+  {
+    "heroId": "maloch",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "slayer",
+      "roam"
+    ],
+    "name": "Maloch",
+    "assetAvatar": "heroes/avatars/Maloch.webp",
+    "assetSplash": "heroes/splashes/Maloch.webp"
+  },
+  {
+    "heroId": "marja",
+    "roleIds": [
+      "warrior",
+      "mage"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Marja",
+    "assetAvatar": "heroes/avatars/Marja.webp",
+    "assetSplash": "heroes/splashes/Marja.webp"
+  },
+  {
+    "heroId": "max",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle",
+      "roam"
+    ],
+    "name": "Max",
+    "assetAvatar": "heroes/avatars/Max.webp",
+    "assetSplash": "heroes/splashes/Max.webp"
+  },
+  {
+    "heroId": "mganga",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Mganga",
+    "assetAvatar": "heroes/avatars/Mganga.webp",
+    "assetSplash": "heroes/splashes/Mganga.webp"
+  },
+  {
+    "heroId": "mina",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Mina",
+    "assetAvatar": "heroes/avatars/Mina.webp",
+    "assetSplash": "heroes/splashes/Mina.webp"
+  },
+  {
+    "heroId": "ming",
+    "roleIds": [
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Ming",
+    "assetAvatar": "heroes/avatars/Ming.webp",
+    "assetSplash": "heroes/splashes/Ming.webp"
+  },
+  {
+    "heroId": "moren",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Moren",
+    "assetAvatar": "heroes/avatars/Moren.webp",
+    "assetSplash": "heroes/splashes/Moren.webp"
+  },
+  {
+    "heroId": "murad",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Murad",
+    "assetAvatar": "heroes/avatars/Murad.webp",
+    "assetSplash": "heroes/splashes/Murad.webp"
+  },
+  {
+    "heroId": "nakroth",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Nakroth",
+    "assetAvatar": "heroes/avatars/Nakroth.webp",
+    "assetSplash": "heroes/splashes/Nakroth.webp"
+  },
+  {
+    "heroId": "natalya",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Natalya",
+    "assetAvatar": "heroes/avatars/Natalya.webp",
+    "assetSplash": "heroes/splashes/Natalya.webp"
+  },
+  {
+    "heroId": "omega",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Omega",
+    "assetAvatar": "heroes/avatars/Omega.webp",
+    "assetSplash": "heroes/splashes/Omega.webp"
+  },
+  {
+    "heroId": "omen",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "roam"
+    ],
+    "name": "Omen",
+    "assetAvatar": "heroes/avatars/Omen.webp",
+    "assetSplash": "heroes/splashes/Omen.webp"
+  },
+  {
+    "heroId": "ormarr",
+    "roleIds": [
+      "tank"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Ormarr",
+    "assetAvatar": "heroes/avatars/Ormarr.webp",
+    "assetSplash": "heroes/splashes/Ormarr.webp"
+  },
+  {
+    "heroId": "paine",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Paine",
+    "assetAvatar": "heroes/avatars/Paine.webp",
+    "assetSplash": "heroes/splashes/Paine.webp"
+  },
+  {
+    "heroId": "preyta",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Preyta",
+    "assetAvatar": "heroes/avatars/Preyta.webp",
+    "assetSplash": "heroes/splashes/Preyta.webp"
+  },
+  {
+    "heroId": "qi",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Qi",
+    "assetAvatar": "heroes/avatars/Qi.webp",
+    "assetSplash": "heroes/splashes/Qi.webp"
+  },
+  {
+    "heroId": "quillen",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Quillen",
+    "assetAvatar": "heroes/avatars/Quillen.webp",
+    "assetSplash": "heroes/splashes/Quillen.webp"
+  },
+  {
+    "heroId": "raz",
+    "roleIds": [
+      "assassin",
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Raz",
+    "assetAvatar": "heroes/avatars/Raz.webp",
+    "assetSplash": "heroes/splashes/Raz.webp"
+  },
+  {
+    "heroId": "richter",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "roam"
+    ],
+    "name": "Richter",
+    "assetAvatar": "heroes/avatars/Richter.webp",
+    "assetSplash": "heroes/splashes/Richter.webp"
+  },
+  {
+    "heroId": "rouie",
+    "roleIds": [
+      "mage",
+      "support"
+    ],
+    "laneIds": [
+      "mid",
+      "roam"
+    ],
+    "name": "Rouie",
+    "assetAvatar": "heroes/avatars/Rouie.webp",
+    "assetSplash": "heroes/splashes/Rouie.webp"
+  },
+  {
+    "heroId": "rourke",
+    "roleIds": [
+      "warrior",
+      "marksman"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Rourke",
+    "assetAvatar": "heroes/avatars/Rourke.webp",
+    "assetSplash": "heroes/splashes/Rourke.webp"
+  },
+  {
+    "heroId": "roxie",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "roam",
+      "slayer"
+    ],
+    "name": "Roxie",
+    "assetAvatar": "heroes/avatars/Roxie.webp",
+    "assetSplash": "heroes/splashes/Roxie.webp"
+  },
+  {
+    "heroId": "ryoma",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Ryoma",
+    "assetAvatar": "heroes/avatars/Ryoma.webp",
+    "assetSplash": "heroes/splashes/Ryoma.webp"
+  },
+  {
+    "heroId": "sephera",
+    "roleIds": [
+      "mage",
+      "support"
+    ],
+    "laneIds": [
+      "mid",
+      "roam"
+    ],
+    "name": "Sephera",
+    "assetAvatar": "heroes/avatars/Sephera.webp",
+    "assetSplash": "heroes/splashes/Sephera.webp"
+  },
+  {
+    "heroId": "sinestrea",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Sinestrea",
+    "assetAvatar": "heroes/avatars/Sinestrea.webp",
+    "assetSplash": "heroes/splashes/Sinestrea.webp"
+  },
+  {
+    "heroId": "skud",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Skud",
+    "assetAvatar": "heroes/avatars/Skud.webp",
+    "assetSplash": "heroes/splashes/Skud.webp"
+  },
+  {
+    "heroId": "slimz",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Slimz",
+    "assetAvatar": "heroes/avatars/Slimz.webp",
+    "assetSplash": "heroes/splashes/Slimz.webp"
+  },
+  {
+    "heroId": "stuart",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Stuart",
+    "assetAvatar": "heroes/avatars/Stuart.webp",
+    "assetSplash": "heroes/splashes/Stuart.webp"
+  },
+  {
+    "heroId": "superman",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "roam"
+    ],
+    "name": "Superman",
+    "assetAvatar": "heroes/avatars/Superman.webp",
+    "assetSplash": "heroes/splashes/Superman.webp"
+  },
+  {
+    "heroId": "taara",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle",
+      "roam"
+    ],
+    "name": "Taara",
+    "assetAvatar": "heroes/avatars/Taara.webp",
+    "assetSplash": "heroes/splashes/Taara.webp"
+  },
+  {
+    "heroId": "tachi",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer"
+    ],
+    "name": "Tachi",
+    "assetAvatar": "heroes/avatars/Tachi.webp",
+    "assetSplash": "heroes/splashes/Tachi.webp"
+  },
+  {
+    "heroId": "tamyn",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer"
+    ],
+    "name": "Tamyn",
+    "assetAvatar": "heroes/avatars/Tamyn.webp",
+    "assetSplash": "heroes/splashes/Tamyn.webp"
+  },
+  {
+    "heroId": "teemee",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Teemee",
+    "assetAvatar": "heroes/avatars/Teemee.webp",
+    "assetSplash": "heroes/splashes/Teemee.webp"
+  },
+  {
+    "heroId": "telannas",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Tel'annas",
+    "assetAvatar": "heroes/avatars/Telannas.webp",
+    "assetSplash": "heroes/splashes/Telannas.webp"
+  },
+  {
+    "heroId": "terri",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Terri",
+    "assetAvatar": "heroes/avatars/Terri.webp",
+    "assetSplash": "heroes/splashes/Terri.webp"
+  },
+  {
+    "heroId": "thane",
+    "roleIds": [
+      "tank"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Thane",
+    "assetAvatar": "heroes/avatars/Thane.webp",
+    "assetSplash": "heroes/splashes/Thane.webp"
+  },
+  {
+    "heroId": "the_flash",
+    "roleIds": [
+      "assassin",
+      "mage"
+    ],
+    "laneIds": [
+      "mid",
+      "slayer"
+    ],
+    "name": "The Flash",
+    "assetAvatar": "heroes/avatars/The_Flash.webp",
+    "assetSplash": "heroes/splashes/The_Flash.webp"
+  },
+  {
+    "heroId": "thorne",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Thorne",
+    "assetAvatar": "heroes/avatars/Thorne.webp",
+    "assetSplash": "heroes/splashes/Thorne.webp"
+  },
+  {
+    "heroId": "toro",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Toro",
+    "assetAvatar": "heroes/avatars/Toro.webp",
+    "assetSplash": "heroes/splashes/Toro.webp"
+  },
+  {
+    "heroId": "tulen",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Tulen",
+    "assetAvatar": "heroes/avatars/Tulen.webp",
+    "assetSplash": "heroes/splashes/Tulen.webp"
+  },
+  {
+    "heroId": "valhein",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Valhein",
+    "assetAvatar": "heroes/avatars/Valhein.webp",
+    "assetSplash": "heroes/splashes/Valhein.webp"
+  },
+  {
+    "heroId": "veera",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Veera",
+    "assetAvatar": "heroes/avatars/Veera.webp",
+    "assetSplash": "heroes/splashes/Veera.webp"
+  },
+  {
+    "heroId": "veres",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Veres",
+    "assetAvatar": "heroes/avatars/Veres.webp",
+    "assetSplash": "heroes/splashes/Veres.webp"
+  },
+  {
+    "heroId": "violet",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Violet",
+    "assetAvatar": "heroes/avatars/Violet.webp",
+    "assetSplash": "heroes/splashes/Violet.webp"
+  },
+  {
+    "heroId": "volkath",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Volkath",
+    "assetAvatar": "heroes/avatars/Volkath.webp",
+    "assetSplash": "heroes/splashes/Volkath.webp"
+  },
+  {
+    "heroId": "wiro",
+    "roleIds": [
+      "warrior",
+      "tank"
+    ],
+    "laneIds": [
+      "roam",
+      "slayer"
+    ],
+    "name": "Wiro",
+    "assetAvatar": "heroes/avatars/Wiro.webp",
+    "assetSplash": "heroes/splashes/Wiro.webp"
+  },
+  {
+    "heroId": "wisp",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Wisp",
+    "assetAvatar": "heroes/avatars/Wisp.webp",
+    "assetSplash": "heroes/splashes/Wisp.webp"
+  },
+  {
+    "heroId": "wonderwoman",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer",
+      "roam"
+    ],
+    "name": "Wonder Woman",
+    "assetAvatar": "heroes/avatars/Wonderwoman.webp",
+    "assetSplash": "heroes/splashes/Wonderwoman.webp"
+  },
+  {
+    "heroId": "wukong",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer"
+    ],
+    "name": "Wukong",
+    "assetAvatar": "heroes/avatars/Wukong.webp",
+    "assetSplash": "heroes/splashes/Wukong.webp"
+  },
+  {
+    "heroId": "xeniel",
+    "roleIds": [
+      "tank",
+      "support"
+    ],
+    "laneIds": [
+      "roam",
+      "slayer"
+    ],
+    "name": "Xeniel",
+    "assetAvatar": "heroes/avatars/Xeniel.webp",
+    "assetSplash": "heroes/splashes/Xeniel.webp"
+  },
+  {
+    "heroId": "yan",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer"
+    ],
+    "name": "Yan",
+    "assetAvatar": "heroes/avatars/Yan.webp",
+    "assetSplash": "heroes/splashes/Yan.webp"
+  },
+  {
+    "heroId": "ybneth",
+    "roleIds": [
+      "tank"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Y'bneth",
+    "assetAvatar": "heroes/avatars/Ybneth.webp",
+    "assetSplash": "heroes/splashes/Ybneth.webp"
+  },
+  {
+    "heroId": "yena",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer"
+    ],
+    "name": "Yena",
+    "assetAvatar": "heroes/avatars/Yena.webp",
+    "assetSplash": "heroes/splashes/Yena.webp"
+  },
+  {
+    "heroId": "yorn",
+    "roleIds": [
+      "marksman"
+    ],
+    "laneIds": [
+      "dragon"
+    ],
+    "name": "Yorn",
+    "assetAvatar": "heroes/avatars/Yorn.webp",
+    "assetSplash": "heroes/splashes/Yorn.webp"
+  },
+  {
+    "heroId": "yue",
+    "roleIds": [
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Yue",
+    "assetAvatar": "heroes/avatars/Yue.webp",
+    "assetSplash": "heroes/splashes/Yue.webp"
+  },
+  {
+    "heroId": "zanis",
+    "roleIds": [
+      "warrior"
+    ],
+    "laneIds": [
+      "slayer",
+      "jungle"
+    ],
+    "name": "Zanis",
+    "assetAvatar": "heroes/avatars/Zanis.webp",
+    "assetSplash": "heroes/splashes/Zanis.webp"
+  },
+  {
+    "heroId": "zata",
+    "roleIds": [
+      "assassin",
+      "mage"
+    ],
+    "laneIds": [
+      "mid"
+    ],
+    "name": "Zata",
+    "assetAvatar": "heroes/avatars/Zata.webp",
+    "assetSplash": "heroes/splashes/Zata.webp"
+  },
+  {
+    "heroId": "zephys",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Zephys",
+    "assetAvatar": "heroes/avatars/Zephys.webp",
+    "assetSplash": "heroes/splashes/Zephys.webp"
+  },
+  {
+    "heroId": "zill",
+    "roleIds": [
+      "assassin",
+      "mage"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer",
+      "mid"
+    ],
+    "name": "Zill",
+    "assetAvatar": "heroes/avatars/Zill.webp",
+    "assetSplash": "heroes/splashes/Zill.webp"
+  },
+  {
+    "heroId": "zip",
+    "roleIds": [
+      "support"
+    ],
+    "laneIds": [
+      "roam"
+    ],
+    "name": "Zip",
+    "assetAvatar": "heroes/avatars/Zip.webp",
+    "assetSplash": "heroes/splashes/Zip.webp"
+  },
+  {
+    "heroId": "zuka",
+    "roleIds": [
+      "warrior",
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle",
+      "slayer"
+    ],
+    "name": "Zuka",
+    "assetAvatar": "heroes/avatars/Zuka.webp",
+    "assetSplash": "heroes/splashes/Zuka.webp"
+  }
+]

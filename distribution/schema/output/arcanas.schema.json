@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "arcanaId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "colorId": {
+        "type": "string",
+        "enum": [
+          "red",
+          "purple",
+          "teal"
+        ]
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "asset": {
+        "type": "string",
+        "minLength": 1
+      },
+      "stats": {
+        "$ref": "./stats.schema.json"
+      }
+    },
+    "required": [
+      "arcanaId",
+      "colorId",
+      "name",
+      "asset",
+      "stats"
+    ],
+    "additionalProperties": false
+  }
+}

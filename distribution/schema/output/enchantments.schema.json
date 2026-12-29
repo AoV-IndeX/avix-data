@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "enchantmentId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "categoryId": {
+        "type": "string",
+        "enum": [
+          "veda",
+          "lokheim",
+          "afata",
+          "leagueofhumans"
+        ]
+      },
+      "level": {
+        "type": "number"
+      },
+      "number": {
+        "type": "number"
+      },
+      "usage": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1
+      },
+      "asset": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "enchantmentId",
+      "categoryId",
+      "level",
+      "number",
+      "usage",
+      "name",
+      "description",
+      "asset"
+    ],
+    "additionalProperties": false
+  }
+}

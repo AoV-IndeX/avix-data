@@ -1,0 +1,10 @@
+version: 0.1.3
+
+release:
+  date: 2026-11-19
+  time: 2026-11-29T16:09:55Z
+
+content:
+  source: Honor of Kings
+  revision: "N/A (borrowed assets, see commit a12a365b7074569939237314b3f9d92dd120b2f8)"
+  reference: N/A

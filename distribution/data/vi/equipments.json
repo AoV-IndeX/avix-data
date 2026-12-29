@@ -1,0 +1,3516 @@
+[
+  {
+    "equipmentId": "short-sword",
+    "categoryId": "attack",
+    "level": 1,
+    "number": 1,
+    "price": 275,
+    "isActive": false,
+    "recipe": [],
+    "name": "Kiếm Ngắn",
+    "asset": "equipments/A101_SS_Short-Sword.webp",
+    "stats": {
+      "attackDamage": 20
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "dagger",
+    "categoryId": "attack",
+    "level": 1,
+    "number": 2,
+    "price": 300,
+    "isActive": false,
+    "recipe": [],
+    "name": "Dao Găm",
+    "asset": "equipments/A102_DG_Dagger.webp",
+    "stats": {
+      "attackSpeed": 10
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "gloves",
+    "categoryId": "attack",
+    "level": 1,
+    "number": 3,
+    "price": 300,
+    "isActive": false,
+    "recipe": [],
+    "name": "Găng Tay",
+    "asset": "equipments/A103_GL_Gloves.webp",
+    "stats": {
+      "criticalRate": 8
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "bloodied-club",
+    "categoryId": "attack",
+    "level": 1,
+    "number": 4,
+    "price": 300,
+    "isActive": false,
+    "recipe": [],
+    "name": "Chuỳ Máu",
+    "asset": "equipments/A104_BC_Bloodied-Club.webp",
+    "stats": {
+      "physicalLifesteal": 8
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "feather",
+    "categoryId": "attack",
+    "level": 1,
+    "number": 5,
+    "price": 300,
+    "isActive": false,
+    "recipe": [],
+    "name": "Feather",
+    "asset": "missing-asset",
+    "stats": {
+      "movementSpeed": 5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "chain-hammer",
+    "categoryId": "attack",
+    "level": 1,
+    "number": 6,
+    "price": 760,
+    "isActive": false,
+    "recipe": [
+      "short-sword",
+      "ring-of-vitality"
+    ],
+    "name": "Chuỳ Xích",
+    "asset": "equipments/A105_CH_Chain-Hammer.webp",
+    "stats": {
+      "attackDamage": 35,
+      "maxHp": 450
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "thunder-trident",
+    "categoryId": "attack",
+    "level": 1,
+    "number": 7,
+    "price": 820,
+    "isActive": false,
+    "recipe": [
+      "short-sword",
+      "gloves"
+    ],
+    "name": "Thunder Trident",
+    "asset": "missing-asset",
+    "stats": {
+      "attackDamage": 35,
+      "criticalRate": 12
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "cleaving-claymore",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 1,
+    "price": 850,
+    "isActive": false,
+    "recipe": [
+      "short-sword",
+      "short-sword"
+    ],
+    "name": "Kiếm Dài",
+    "asset": "equipments/A201_CC_Cleaving-Claymore.webp",
+    "stats": {
+      "attackDamage": 75
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "arcane-hammer",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 2,
+    "price": 800,
+    "isActive": false,
+    "recipe": [
+      "short-sword",
+      "dagger"
+    ],
+    "name": "Chuỳ Cổ",
+    "asset": "equipments/A202_AH_Arcane-Hammer.webp",
+    "stats": {
+      "attackDamage": 35,
+      "attackSpeed": 15
+    },
+    "passives": [
+      {
+        "passiveId": "arcane-hammer-p1",
+        "index": 1,
+        "name": "Cuồng bạo",
+        "description": "Đòn đánh thường tăng 10% tốc chạy.",
+        "uniqueGroup": "speed-up"
+      }
+    ]
+  },
+  {
+    "equipmentId": "tempest-blades",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 3,
+    "price": 760,
+    "isActive": false,
+    "recipe": [
+      "dagger",
+      "feather"
+    ],
+    "name": "Song Đao",
+    "asset": "equipments/A203_TB_Tempest-Blades.webp",
+    "stats": {
+      "attackSpeed": 15,
+      "movementSpeed": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "astral-spear",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 4,
+    "price": 830,
+    "isActive": false,
+    "recipe": [
+      "short-sword",
+      "short-sword"
+    ],
+    "name": "Thương Đấu Sĩ",
+    "asset": "equipments/A204_AS_Astral-Spear.webp",
+    "stats": {
+      "attackDamage": 50
+    },
+    "passives": [
+      {
+        "passiveId": "astral-spear-p1",
+        "index": 1,
+        "name": "Phá giáp",
+        "description": "+60 Xuyên giáp",
+        "uniqueGroup": "physical-pierce"
+      }
+    ]
+  },
+  {
+    "equipmentId": "shuriken",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 5,
+    "price": 750,
+    "isActive": false,
+    "recipe": [
+      "dagger",
+      "dagger"
+    ],
+    "name": "Phi Tiêu",
+    "asset": "equipments/A205_SRK_Shuriken.webp",
+    "stats": {
+      "attackSpeed": 20
+    },
+    "passives": [
+      {
+        "passiveId": "shuriken-p1",
+        "index": 1,
+        "name": "Điểm yếu",
+        "description": "Đòn đánh thường sẽ được tăng sát thương vật lý thêm 21-35 với tướng đánh gần hoặc 42-70 với tướng đánh xa.",
+        "cooldown": 0.3
+      }
+    ]
+  },
+  {
+    "equipmentId": "bloodthirsty-blade",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 6,
+    "price": 800,
+    "isActive": false,
+    "recipe": [
+      "bloodied-club",
+      "short-sword"
+    ],
+    "name": "Huyết Ảnh Đao",
+    "asset": "equipments/A206_BB_BloodthirstyBlade.webp",
+    "stats": {
+      "attackDamage": 35,
+      "physicalLifesteal": 12
+    },
+    "passives": [
+      {
+        "passiveId": "bloodthirsty-blade-p1",
+        "index": 1,
+        "name": "Huyết yến",
+        "description": "Khi bản thân thấp hơn 30% máu, trong 5 giây tích lũy hồi 400-610 máu tối đa.",
+        "uniqueGroup": "blood-feast",
+        "cooldown": 20
+      }
+    ]
+  },
+  {
+    "equipmentId": "chaos-bow",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 7,
+    "price": 800,
+    "isActive": false,
+    "recipe": [
+      "dagger",
+      "gloves"
+    ],
+    "name": "Huyết Cung",
+    "asset": "equipments/A207_CB_Chaos-Bow.webp",
+    "stats": {
+      "attackSpeed": 15,
+      "criticalRate": 12
+    },
+    "passives": [
+      {
+        "passiveId": "chaos-bow-p1",
+        "index": 1,
+        "name": "Xuyên thấu",
+        "description": "Tăng 10% xuyên giáp (gấp đôi với tướng đánh xa).",
+        "uniqueGroup": "stab"
+      }
+    ]
+  },
+  {
+    "equipmentId": "uriels-brand",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 8,
+    "price": 2000,
+    "isActive": false,
+    "recipe": [
+      "arcane-hammer",
+      "belt-of-clarity"
+    ],
+    "name": "Gươm Uriel",
+    "asset": "equipments/A208_UB_Uriels-Brand.webp",
+    "stats": {
+      "attackDamage": 80,
+      "attackSpeed": 25,
+      "magicArmor": 200,
+      "maxHp": 500
+    },
+    "passives": [
+      {
+        "passiveId": "uriels-brand-p1",
+        "index": 1,
+        "name": "Bảo hộ ma pháp",
+        "description": "Khi máu của tướng còn dưới 40%, Phong Ấn Uriel giúp tăng lá chắn trong 5 giây giúp chặn 600-2000 sát thương phép và 25% kháng hiệu ứng, tăng 30% tốc chạy trong 5 giây.",
+        "cooldown": 75
+      },
+      {
+        "passiveId": "uriels-brand-p2",
+        "index": 2,
+        "name": "Cuồng bạo",
+        "description": "Đòn đánh thường tăng 10% tốc chạy.",
+        "uniqueGroup": "speed-up"
+      }
+    ]
+  },
+  {
+    "equipmentId": "death-curse",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 9,
+    "price": 1900,
+    "isActive": false,
+    "recipe": [
+      "chain-hammer",
+      "necklace-of-vitality"
+    ],
+    "name": "Đao Truy Hồn",
+    "asset": "equipments/A209_DC_Death-Curse.webp",
+    "stats": {
+      "attackDamage": 80,
+      "maxHp": 900,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "death-curse-p1",
+        "index": 1,
+        "name": "Tróc nã",
+        "description": "Đòn đánh thường / tung chiêu gây sát thương sẽ khiến mục tiêu bị giảm 40% hiệu quả hồi máu, kéo dài 3 giây.",
+        "uniqueGroup": "anti-heal"
+      }
+    ]
+  },
+  {
+    "equipmentId": "death-sickle",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 10,
+    "price": 2000,
+    "isActive": false,
+    "recipe": [
+      "arcane-hammer",
+      "chain-hammer"
+    ],
+    "name": "Liềm Đoạt Mệnh",
+    "asset": "equipments/A210_DS_Death-Sickle.webp",
+    "stats": {
+      "attackDamage": 75,
+      "attackSpeed": 15,
+      "maxHp": 500
+    },
+    "passives": [
+      {
+        "passiveId": "death-sickle-p1",
+        "index": 1,
+        "name": "Thần linh can thiệp",
+        "description": "Miễn nhiễm sát thương chí tử và vô địch 0.75s đồng thời tăng 25% tốc chạy & 25% tốc đánh. Sau 4 phút mang theo, thời gian hiệu ứng vô địch sẽ kéo dài đến 1.5s.",
+        "cooldown": 120
+      }
+    ]
+  },
+  {
+    "equipmentId": "bow-of-slaughter",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 11,
+    "price": 2250,
+    "isActive": true,
+    "recipe": [
+      "bloodthirsty-blade",
+      "thunder-trident"
+    ],
+    "name": "Cung Tà Ma",
+    "asset": "equipments/A211_BoS_Bow-of-Slaughter.webp",
+    "stats": {
+      "attackDamage": 90,
+      "criticalRate": 12,
+      "physicalLifesteal": 12
+    },
+    "passives": [
+      {
+        "passiveId": "bow-of-slaughter-p1",
+        "index": 1,
+        "name": "Hấp huyết",
+        "description": "Kích hoạt: Tăng 60% hút máu trong 3 giây; 60 giây hồi chiêu (chỉ hữu hiệu với tướng đánh xa)",
+        "cooldown": 60
+      }
+    ]
+  },
+  {
+    "equipmentId": "the-diminisher",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 12,
+    "price": 2120,
+    "isActive": true,
+    "recipe": [
+      "cleaving-claymore",
+      "necklace-of-vitality"
+    ],
+    "name": "Thương Khung Kiếm",
+    "asset": "equipments/A212_TD_The-Diminisher.webp",
+    "stats": {
+      "attackDamage": 100,
+      "maxHp": 500,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "the-diminisher-p1",
+        "index": 1,
+        "name": "Bất khuất",
+        "description": "Nhận 35% miễn thương trong 3 giây, có thể dùng khi bị khống chế.",
+        "cooldown": 90
+      },
+      {
+        "passiveId": "the-diminisher-p2",
+        "index": 2,
+        "name": "Trì trệ",
+        "description": "Tung chiêu trúng sẽ làm chậm tướng địch đầu tiên 30% và giảm 20% sát thương hắn gây ra trong 3 giây.",
+        "cooldown": 8
+      }
+    ]
+  },
+  {
+    "equipmentId": "eclipsing-bow",
+    "categoryId": "attack",
+    "level": 2,
+    "number": 13,
+    "price": 2000,
+    "isActive": true,
+    "recipe": [
+      "shuriken",
+      "đinh-ba-sấm-sét"
+    ],
+    "name": "Xạ Nhật Cung",
+    "asset": "equipments/A213_EB_Eclipsing-Bow.webp",
+    "stats": {
+      "attackDamage": 40,
+      "attackSpeed": 20,
+      "criticalRate": 15,
+      "movementSpeed": 5
+    },
+    "passives": [
+      {
+        "passiveId": "eclipsing-bow-p1",
+        "index": 1,
+        "name": "Xạ nhật",
+        "description": "Kích hoạt: Tăng phạm vi tầm bắn của đòn đánh thường thêm 150 và 20% tốc chạy trong 5 giây (chỉ có tác dụng với tướng đánh xa).",
+        "cooldown": 60
+      },
+      {
+        "passiveId": "eclipsing-bow-p2",
+        "index": 2,
+        "name": "Ngắm chuẩn",
+        "description": "Đòn đánh thường gây thêm 50 sát thương vật lý (tăng gấp đôi với tướng đánh xa).",
+        "cooldown": 0.35
+      }
+    ]
+  },
+  {
+    "equipmentId": "longinus-spear",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 1,
+    "price": 2030,
+    "isActive": false,
+    "recipe": [
+      "astral-spear",
+      "necklace-of-vitality"
+    ],
+    "name": "Thương Longinus",
+    "asset": "equipments/A301_LS_Longinus-Spear.webp",
+    "stats": {
+      "attackDamage": 80,
+      "maxHp": 500,
+      "cooldownReduction": 15
+    },
+    "passives": [
+      {
+        "passiveId": "longinus-spear-p1",
+        "index": 1,
+        "name": "Phá giáp",
+        "description": "+60 Xuyên giáp",
+        "uniqueGroup": "physical-pierce"
+      },
+      {
+        "passiveId": "longinus-spear-p2",
+        "index": 2,
+        "name": "Toái giáp",
+        "description": "Gây sát thương sẽ trừ 6% Giáp của nạn nhân, cộng dồn lên đến 4 lần, kéo dài 5 giây.",
+        "cooldown": 0.3
+      }
+    ]
+  },
+  {
+    "equipmentId": "fafnirs-talon",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 2,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [
+      "shuriken",
+      "bloodthirsty-blade"
+    ],
+    "name": "Kiếm Fafnir",
+    "asset": "equipments/A302_FT_Fafnirs-Talon.webp",
+    "stats": {
+      "attackDamage": 60,
+      "attackSpeed": 30,
+      "physicalLifesteal": 12
+    },
+    "passives": [
+      {
+        "passiveId": "fafnirs-talon-p1",
+        "index": 1,
+        "name": "Hơi thở rồng",
+        "description": "Đòn đánh thường gây thêm sát thương vật lý tương đương 8% Máu hiện tại của mục tiêu (tối đa lên 80 quái rừng).",
+        "cooldown": 0.3
+      }
+    ]
+  },
+  {
+    "equipmentId": "claves-sancti",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 3,
+    "price": 2120,
+    "isActive": false,
+    "recipe": [
+      "cleaving-claymore",
+      "thunder-trident"
+    ],
+    "name": "Thánh Kiếm",
+    "asset": "equipments/A303_CS_Claves-Sancti.webp",
+    "stats": {
+      "attackDamage": 110
+    },
+    "passives": [
+      {
+        "passiveId": "claves-sancti-p1",
+        "index": 1,
+        "name": "Thánh kiếm",
+        "description": "Sau khi đánh chí mạng giúp tăng (3-45) tốc chạy trong 1.5 giây (chỉ hữu hiệu khi dùng bởi tướng đánh xa)."
+      },
+      {
+        "passiveId": "claves-sancti-p2",
+        "index": 2,
+        "name": "Nội tại Duy nhất",
+        "description": "+25% Tỷ lệ chí mạng"
+      },
+      {
+        "passiveId": "claves-sancti-p3",
+        "index": 3,
+        "name": "Nội tại Duy nhất",
+        "description": "Sát thương chí mạng tăng 40%"
+      }
+    ]
+  },
+  {
+    "equipmentId": "muramasa",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 4,
+    "price": 2020,
+    "isActive": false,
+    "recipe": [
+      "astral-spear",
+      "divine-wings"
+    ],
+    "name": "Kiếm Muramasa",
+    "asset": "equipments/A304_MR_Muramasa.webp",
+    "stats": {
+      "attackDamage": 80,
+      "maxHp": 700,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "muramasa-p1",
+        "index": 1,
+        "name": "Xuyên thấu",
+        "description": "+35% Xuyên giáp",
+        "uniqueGroup": "stab"
+      }
+    ]
+  },
+  {
+    "equipmentId": "the-beast",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 5,
+    "price": 1800,
+    "isActive": false,
+    "recipe": [
+      "bloodthirsty-blade",
+      "chain-hammer"
+    ],
+    "name": "Quỷ Kiếm",
+    "asset": "equipments/A305_TB_The-Beast.webp",
+    "stats": {
+      "attackDamage": 100,
+      "physicalLifesteal": 25,
+      "maxHp": 600
+    },
+    "passives": [
+      {
+        "passiveId": "the-beast-p1",
+        "index": 1,
+        "name": "Huyết yến",
+        "description": "Khi bản thân thấp hơn 30% máu, trong 5 giây tích lũy hồi 400-610 máu tối đa.",
+        "uniqueGroup": "blood-feast",
+        "cooldown": 20
+      }
+    ]
+  },
+  {
+    "equipmentId": "omni-arms",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 6,
+    "price": 2150,
+    "isActive": false,
+    "recipe": [
+      "arcane-hammer",
+      "necklace-of-vitality"
+    ],
+    "name": "Phức Hợp Kiếm",
+    "asset": "equipments/A306_OA_Omni-Arms.webp",
+    "stats": {
+      "attackDamage": 70,
+      "attackSpeed": 15,
+      "maxHp": 600,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "omni-arms-p1",
+        "index": 1,
+        "name": "Sức mạnh nguyên tố",
+        "description": "Trong vòng 5 giây sau khi tung chiêu, đòn đánh thường tiếp theo của tướng gây thêm 100% công vật lý sát thương vật lý.",
+        "uniqueGroup": "elemental-power",
+        "cooldown": 2
+      },
+      {
+        "passiveId": "omni-arms-p2",
+        "index": 2,
+        "name": "Cuồng bạo",
+        "description": "Đòn đánh thường tăng 10% tốc chạy.",
+        "uniqueGroup": "speed-up"
+      }
+    ]
+  },
+  {
+    "equipmentId": "slikks-sting",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 7,
+    "price": 1920,
+    "isActive": false,
+    "recipe": [
+      "tempest-blades",
+      "thunder-trident"
+    ],
+    "name": "Song Đao Bão Táp",
+    "asset": "equipments/A307_SS_Slikks-Sting.webp",
+    "stats": {
+      "attackDamage": 40,
+      "attackSpeed": 35,
+      "criticalRate": 20,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "slikks-sting-p1",
+        "index": 1,
+        "name": "Cuồng phong",
+        "description": "Tăng 35% Kháng hiệu ứng trong 2 giây sau khi đánh chí mạng.",
+        "uniqueGroup": "resistance"
+      }
+    ]
+  },
+  {
+    "equipmentId": "fenrirs-tooth",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 8,
+    "price": 2800,
+    "isActive": false,
+    "recipe": [
+      "cleaving-claymore",
+      "cleaving-claymore"
+    ],
+    "name": "Nanh Fenrir",
+    "asset": "equipments/A308_FT_Fenrirs-Tooth.webp",
+    "stats": {
+      "attackDamage": 160,
+      "cooldownReduction": 5
+    },
+    "passives": [
+      {
+        "passiveId": "fenrirs-tooth-p1",
+        "index": 1,
+        "name": "Chinh Phạt",
+        "description": "Khi máu của mục tiêu xuống dưới 50% sẽ chịu thêm 30% sát thương."
+      }
+    ]
+  },
+  {
+    "equipmentId": "blitz-blade",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 9,
+    "price": 1840,
+    "isActive": false,
+    "recipe": [
+      "shuriken",
+      "tempest-blades"
+    ],
+    "name": "Gươm Sấm Sét",
+    "asset": "equipments/A309_BB_Blitz-Blade.webp",
+    "stats": {
+      "attackSpeed": 35,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "blitz-blade-p1",
+        "index": 1,
+        "name": "Chớp giật",
+        "description": "Đòn đánh thường gây thêm 45-87 sát thương phép. Mỗi 3 đòn đánh thường sé phóng một chùm sét gây 150-430 sát thương phép lên 1 mục tiêu và lan ra các mục tiêu khác trong phạm vi.",
+        "cooldown": 0.3
+      }
+    ]
+  },
+  {
+    "equipmentId": "devils-handshake",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 10,
+    "price": 1960,
+    "isActive": false,
+    "recipe": [
+      "tempest-blades",
+      "arcane-hammer"
+    ],
+    "name": "Vuốt Hung Tàn",
+    "asset": "equipments/A310_DH_Devils-Handshake.webp",
+    "stats": {
+      "attackDamage": 50,
+      "attackSpeed": 30,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "devils-handshake-p1",
+        "index": 1,
+        "name": "Hung bạo",
+        "description": "Các đòn đánh thường trúng giúp tăng tốc đánh thêm 10%, kéo dài 2 giây, cộng dồn tối đa 5 lần."
+      }
+    ]
+  },
+  {
+    "equipmentId": "rankbreaker",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 11,
+    "price": 1900,
+    "isActive": false,
+    "recipe": [
+      "astral-spear",
+      "chain-hammer"
+    ],
+    "name": "Thương Xuyên Phá",
+    "asset": "equipments/A311_RB_Rankbreaker.webp",
+    "stats": {
+      "attackDamage": 100,
+      "maxHp": 500
+    },
+    "passives": [
+      {
+        "passiveId": "rankbreaker-p1",
+        "index": 1,
+        "name": "Khinh công",
+        "description": "Rời khỏi trạng thái giao tranh giúp tăng 10% tốc chạy."
+      },
+      {
+        "passiveId": "rankbreaker-p2",
+        "index": 2,
+        "name": "Nghiền ép",
+        "description": "Tăng 40-180 chỉ số xuyên giáp."
+      }
+    ]
+  },
+  {
+    "equipmentId": "frost-hammer",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 12,
+    "price": 2060,
+    "isActive": false,
+    "recipe": [
+      "shuriken",
+      "chain-hammer"
+    ],
+    "name": "Chuỳ Băng",
+    "asset": "equipments/A312_FH_FrostHammer.webp",
+    "stats": {
+      "attackDamage": 60,
+      "attackSpeed": 30,
+      "maxHp": 900
+    },
+    "passives": [
+      {
+        "passiveId": "frost-hammer-p1",
+        "index": 1,
+        "name": "Đóng băng",
+        "description": "Đòn đánh thường và tung chiêu khiến địch giảm 5%-10% tốc chạy trong 1.5 giây, cộng dồn 2 lần."
+      },
+      {
+        "passiveId": "frost-hammer-p2",
+        "index": 2,
+        "name": "Hàn khí",
+        "description": "Đánh thường và tung chiêu gây thêm 140-280 (+45% công vật lý thêm) sát thương vật lý lên mục tiêu; hồi chiêu 3 giây.",
+        "cooldown": 3
+      }
+    ]
+  },
+  {
+    "equipmentId": "dawning-star",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 13,
+    "price": 2980,
+    "isActive": false,
+    "recipe": [
+      "chaos-bow",
+      "astral-spear"
+    ],
+    "name": "Diệt Thần Cung",
+    "asset": "equipments/A313_DS_Dawning-Star.webp",
+    "stats": {
+      "attackDamage": 75,
+      "attackSpeed": 30,
+      "criticalRate": 15
+    },
+    "passives": [
+      {
+        "passiveId": "dawning-star-p1",
+        "index": 1,
+        "name": "Phá thần",
+        "description": "Đòn đánh thường kèm 50 sát thương vật lý (gấp đôi với tướng đánh xa).",
+        "cooldown": 0.35
+      },
+      {
+        "passiveId": "dawning-star-p2",
+        "index": 2,
+        "name": "Xuyên thấu",
+        "description": "Tăng 20% xuyên giáp (gấp đôi với tướng đánh xa).",
+        "uniqueGroup": "stab"
+      }
+    ]
+  },
+  {
+    "equipmentId": "raid-hand-crossbow",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 14,
+    "price": 2040,
+    "isActive": true,
+    "recipe": [
+      "chain-hammer",
+      "chaos-bow"
+    ],
+    "name": "Vô Ảnh Tiễn",
+    "asset": "equipments/A314_RHC_RaidHandCrossbow.webp",
+    "stats": {
+      "attackDamage": 40,
+      "attackSpeed": 20,
+      "criticalRate": 20,
+      "maxHp": 650
+    },
+    "passives": [
+      {
+        "passiveId": "raid-hand-crossbow-p1",
+        "index": 1,
+        "name": "Vô hình",
+        "description": "Lập tức tiến vào trạng thái tàng hình (kéo dài 2.5 giây, tướng đánh gần chỉ 1 giây) đồng thời tăng 30% tốc chạy và mỗi 0.5 giây hồi 120 - 260 máu (tung chiêu hoặc đánh thường sẽ bị lộ diện)",
+        "cooldown": 75
+      }
+    ]
+  },
+  {
+    "equipmentId": "holy-seal-marksman",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 98,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [
+      "chaos-bow",
+      "bloodthirsty-blade"
+    ],
+    "name": "Holy Seal - Marksman",
+    "asset": "missing-asset",
+    "stats": {
+      "attackDamage": 40,
+      "attackSpeed": 20,
+      "criticalRate": 20,
+      "physicalLifesteal": 15
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "holy-seal-assassin",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 99,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [
+      "cleaving-claymore",
+      "divine-wings"
+    ],
+    "name": "Holy Seal - Assassin",
+    "asset": "missing-asset",
+    "stats": {
+      "attackDamage": 135,
+      "movementSpeed": 7.5,
+      "cooldownReduction": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "spell-tome",
+    "categoryId": "magic",
+    "level": 1,
+    "number": 1,
+    "price": 275,
+    "isActive": false,
+    "recipe": [],
+    "name": "Sách Phép",
+    "asset": "equipments/B101_ST_Spell-Tome.webp",
+    "stats": {
+      "abilityPower": 35
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "lapis-ring",
+    "categoryId": "magic",
+    "level": 1,
+    "number": 2,
+    "price": 275,
+    "isActive": false,
+    "recipe": [],
+    "name": "Nhẫn Lapis",
+    "asset": "equipments/B102_LR_Lapis-Ring.webp",
+    "stats": {
+      "maxMana": 400
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "pendant-of-faith",
+    "categoryId": "magic",
+    "level": 1,
+    "number": 3,
+    "price": 120,
+    "isActive": false,
+    "recipe": [],
+    "name": "Dây Chuyền Ma Thuật",
+    "asset": "equipments/B103_PoF_Pendant-of-Faith.webp",
+    "stats": {
+      "manaRegen": 10
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "magic-ring",
+    "categoryId": "magic",
+    "level": 1,
+    "number": 3,
+    "price": 300,
+    "isActive": false,
+    "recipe": [],
+    "name": "Nhẫn Ma Pháp",
+    "asset": "equipments/B104_AS_Ancient-Scriptures.webp",
+    "stats": {},
+    "passives": [
+      {
+        "passiveId": "magic-ring-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+5% Giảm hồi chiêu"
+      }
+    ]
+  },
+  {
+    "equipmentId": "bloodstone",
+    "categoryId": "magic",
+    "level": 1,
+    "number": 4,
+    "price": 300,
+    "isActive": false,
+    "recipe": [],
+    "name": "Bloodstone",
+    "asset": "missing-asset",
+    "stats": {
+      "magicLifesteal": 8
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "ancient-scriptures",
+    "categoryId": "magic",
+    "level": 1,
+    "number": 5,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Sách Cổ",
+    "asset": "equipments/B105_MR_Magic-Ring.webp",
+    "stats": {
+      "abilityPower": 60,
+      "movementSpeed": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "enchanted-scroll",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 1,
+    "price": 820,
+    "isActive": false,
+    "recipe": [],
+    "name": "Sớ Ma Thuật",
+    "asset": "equipments/B201_ES_Enchanted-Scroll.webp",
+    "stats": {
+      "abilityPower": 120
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "trick-blade",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 2,
+    "price": 820,
+    "isActive": false,
+    "recipe": [],
+    "name": "Gươm Nguyên Tố",
+    "asset": "equipments/B202_TB_Trick-Blade.webp",
+    "stats": {
+      "abilityPower": 40,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "trick-blade-p1",
+        "index": 1,
+        "name": "Sức mạnh nguyên tố",
+        "description": "Trong vòng 5 giây sau khi tung chiêu, đòn đánh thường tiếp theo của tướng gây thêm (30% công vật lý + 18% công phép) sát thương phép.",
+        "uniqueGroup": "elemental-power",
+        "cooldown": 3
+      }
+    ]
+  },
+  {
+    "equipmentId": "soul-crown",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 2,
+    "price": 840,
+    "isActive": false,
+    "recipe": [],
+    "name": "Soul Crown",
+    "asset": "missing-asset",
+    "stats": {
+      "abilityPower": 60,
+      "maxHp": 450
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "spooky-mask",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 3,
+    "price": 850,
+    "isActive": false,
+    "recipe": [],
+    "name": "Mặt Nạ Ma Quái",
+    "asset": "equipments/B203_SM_Spooky-Mask.webp",
+    "stats": {
+      "abilityPower": 80
+    },
+    "passives": [
+      {
+        "passiveId": "spooky-mask-p1",
+        "index": 1,
+        "name": "Diệt thần",
+        "description": "+75 Xuyên giáp phép",
+        "uniqueGroup": "extermination"
+      }
+    ]
+  },
+  {
+    "equipmentId": "phoenix-tear",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 4,
+    "price": 750,
+    "isActive": false,
+    "recipe": [],
+    "name": "Phượng Hoàng Lệ",
+    "asset": "equipments/B204_PT_Phoenix-Tear.webp",
+    "stats": {
+      "abilityPower": 60,
+      "maxMana": 450
+    },
+    "passives": [
+      {
+        "passiveId": "phoenix-tear-p1",
+        "index": 1,
+        "name": "Tưởng thưởng anh hùng",
+        "description": "Khi tướng lên cấp, hồi phục 20% Máu và 10% Năng lượng trong 3 giây.",
+        "uniqueGroup": "from-the-ashes"
+      }
+    ]
+  },
+  {
+    "equipmentId": "virtues-bracelet",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 5,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Vòng Đức Hạnh",
+    "asset": "equipments/B205_VB_Virtues-Bracelet.webp",
+    "stats": {
+      "abilityPower": 60,
+      "cooldownReduction": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "vlads-impaler",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 6,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Huyết Trượng",
+    "asset": "equipments/B206_VI_Vlads-Impaler.webp",
+    "stats": {
+      "abilityPower": 60,
+      "magicLifesteal": 12
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "staff-of-nuul",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 7,
+    "price": 2050,
+    "isActive": false,
+    "recipe": [],
+    "name": "Trượng Hỗn Mang",
+    "asset": "equipments/B207_SoN_Staff-of-Nuul.webp",
+    "stats": {
+      "abilityPower": 210,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "staff-of-nuul-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+40% Xuyên giáp phép"
+      }
+    ]
+  },
+  {
+    "equipmentId": "virtues-necklace",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 8,
+    "price": 1800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Dây Chuyền Lục Bảo",
+    "asset": "equipments/B208_VN_Virtues-Necklace.webp",
+    "stats": {
+      "abilityPower": 160,
+      "maxHp": 500,
+      "cooldownReduction": 15
+    },
+    "passives": [
+      {
+        "passiveId": "virtues-necklace-p1",
+        "index": 1,
+        "name": "Hiền giả",
+        "description": "Mỗi giây hồi 1% năng lượng."
+      }
+    ]
+  },
+  {
+    "equipmentId": "astrolobe",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 9,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Cầu Chiêm Tinh",
+    "asset": "equipments/B209_AT_Astrolobe.webp",
+    "stats": {
+      "abilityPower": 80
+    },
+    "passives": [
+      {
+        "passiveId": "astrolobe-p1",
+        "index": 1,
+        "name": "Vang vọng",
+        "description": "Tung chiêu bùng nổ trong phạm vi gây 180 sát thương phép.",
+        "uniqueGroup": "explosion",
+        "cooldown": 5
+      }
+    ]
+  },
+  {
+    "equipmentId": "evil-secrets",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 10,
+    "price": 1980,
+    "isActive": false,
+    "recipe": [],
+    "name": "Xuyên Tâm Lệnh",
+    "asset": "equipments/B210_ES_Evil-Secrets.webp",
+    "stats": {
+      "abilityPower": 140,
+      "maxHp": 500,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "evil-secrets-p1",
+        "index": 1,
+        "name": "Oán chú",
+        "description": "Tung chiêu thức trúng đích sẽ giảm 10% công phép và 100 giáp phép của mục tiêu trong 3 giây."
+      }
+    ]
+  },
+  {
+    "equipmentId": "tome-of-the-reaper",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 11,
+    "price": 1900,
+    "isActive": false,
+    "recipe": [],
+    "name": "Sách Truy Hồn",
+    "asset": "equipments/B211_TotR_Tome-of-the-Reaper.webp",
+    "stats": {
+      "abilityPower": 180,
+      "maxHp": 600,
+      "cooldownReduction": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "tome-of-the-reaper-p1",
+        "index": 1,
+        "name": "Tróc nã",
+        "description": "Đòn đánh thường / tung chiêu gây sát thương sẽ khiến mục tiêu bị giảm 40% hiệu quả hồi máu, kéo dài 3 giây.",
+        "uniqueGroup": "anti-heal"
+      }
+    ]
+  },
+  {
+    "equipmentId": "caranos-vow",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 12,
+    "price": 2050,
+    "isActive": false,
+    "recipe": [],
+    "name": "Thệ Ước Carano",
+    "asset": "equipments/B212_CV_CaranosVow.webp",
+    "stats": {
+      "abilityPower": 180,
+      "magicLifesteal": 12,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "caranos-vow-p1",
+        "index": 1,
+        "name": "Bảo hộ khẩn cấp",
+        "description": "Khi máu dưới 30%, lập tức hóa giải khống chế đồng thời nhận lá chắn chặn 510-1000 (+100% công phép + 8% máu thêm) sát thương trong 4 giây và tăng 30% tốc chạy trong thời gian hiệu lực.",
+        "cooldown": 4
+      }
+    ]
+  },
+  {
+    "equipmentId": "boomstick",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 1,
+    "price": 1800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Trượng Bùng Nổ",
+    "asset": "equipments/B301_BS_Boomstick.webp",
+    "stats": {
+      "abilityPower": 200,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "boomstick-p1",
+        "index": 1,
+        "name": "Vang vọng",
+        "description": "Tạo nên một vùng nổ nhỏ gây 120 (+40% công phép) sát thương phép xung quanh mục tiêu bị trúng chiêu.",
+        "uniqueGroup": "explosion",
+        "cooldown": 5
+      }
+    ]
+  },
+  {
+    "equipmentId": "hecates-diadem",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 2,
+    "price": 2400,
+    "isActive": false,
+    "recipe": [],
+    "name": "Vương Miện Hecate",
+    "asset": "equipments/B302_HD_Hecates-Diadem.webp",
+    "stats": {
+      "abilityPower": 210
+    },
+    "passives": [
+      {
+        "passiveId": "hecates-diadem-p1",
+        "index": 1,
+        "name": "Thuật sư",
+        "description": "+35% Công phép"
+      }
+    ]
+  },
+  {
+    "equipmentId": "orb-of-the-magi",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 3,
+    "price": 1800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Ngọc Đại Pháp Sư",
+    "asset": "equipments/B303_OotM_Orb-of-the-Magi.webp",
+    "stats": {
+      "abilityPower": 140,
+      "maxMana": 500,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "orb-of-the-magi-p1",
+        "index": 1,
+        "name": "Trường tồn",
+        "description": "Mỗi 30 giây nhận thêm 12 Công phép, và 120 Máu. Hiệu ứng cộng dồn tối đa 10 lần.",
+        "cooldown": 30
+      },
+      {
+        "passiveId": "orb-of-the-magi-p2",
+        "index": 2,
+        "name": "Tưởng thưởng anh hùng",
+        "description": "Khi tướng lên cấp, hồi phục 20% Máu và 10% Năng lượng trong 3 giây.",
+        "uniqueGroup": "from-the-ashes"
+      }
+    ]
+  },
+  {
+    "equipmentId": "rheas-blessing",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 4,
+    "price": 2050,
+    "isActive": false,
+    "recipe": [],
+    "name": "Trượng Rhea",
+    "asset": "equipments/B304_RB_Rheas-Blessing.webp",
+    "stats": {
+      "abilityPower": 160,
+      "magicLifesteal": 24,
+      "maxHp": 800
+    },
+    "passives": [
+      {
+        "passiveId": "rheas-blessing-p1",
+        "index": 1,
+        "name": "Chuyển hóa",
+        "description": "Mỗi 2% hút máu phép giúp tăng 1% giảm hồi chiêu."
+      }
+    ]
+  },
+  {
+    "equipmentId": "zweihander",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 5,
+    "price": 1900,
+    "isActive": false,
+    "recipe": [],
+    "name": "Thập Tự Kiếm",
+    "asset": "equipments/B305_Zw_Zweihander.webp",
+    "stats": {
+      "abilityPower": 180,
+      "attackSpeed": 20,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "zweihander-p1",
+        "index": 1,
+        "name": "Cấp nhận",
+        "description": "Đòn đánh thường kế tiếp tăng 15% tốc đánh cộng thêm trong 4 giây; cộng dồn 2 lần."
+      },
+      {
+        "passiveId": "zweihander-p2",
+        "index": 2,
+        "name": "Thánh quang",
+        "description": "Đòn đánh thường gây 40 (+20% công phép) sát thương phép.",
+        "cooldown": 0.35
+      }
+    ]
+  },
+  {
+    "equipmentId": "frostys-revenge",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 6,
+    "price": 2020,
+    "isActive": false,
+    "recipe": [],
+    "name": "Trương Băng",
+    "asset": "equipments/B306_FR_Frostys-Revenge.webp",
+    "stats": {
+      "abilityPower": 160,
+      "maxHp": 600,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "frostys-revenge-p1",
+        "index": 1,
+        "name": "Giá băng",
+        "description": "Chiêu thức gây sát thương đồng thời làm chậm 20% Tốc chạy của đối thủ trong 2 giây."
+      }
+    ]
+  },
+  {
+    "equipmentId": "beriths-agony",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 7,
+    "price": 1800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Mặt Nạ Berith",
+    "asset": "equipments/B307_BA_Beriths-Agony.webp",
+    "stats": {
+      "abilityPower": 140,
+      "maxHp": 900,
+      "cooldownReduction": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "beriths-agony-p1",
+        "index": 1,
+        "name": "Thống khổ",
+        "description": "Chiêu thức trúng đích khiến kẻ địch chịu 80 (+2% máu hiện tại mục tiêu) thành sát thương phép mỗi giây, hiệu ứng kéo dài trong 3 giây. (Sát thương tối đa lên Quái rừng: 200)"
+      }
+    ]
+  },
+  {
+    "equipmentId": "apocalypse",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 8,
+    "price": 1800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Gươm Tận Thế",
+    "asset": "equipments/B308_Apo_Apocalypse.webp",
+    "stats": {
+      "abilityPower": 180,
+      "movementSpeed": 7.5,
+      "cooldownReduction": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "apocalypse-p1",
+        "index": 1,
+        "name": "Sức mạnh nguyên tố",
+        "description": "Trong vòng 5 giây sau khi tung chiêu, đòn đánh kế tiếp gây thêm (30% công vật lý + 80% công phép) sát thương phép.",
+        "uniqueGroup": "elemental-power",
+        "cooldown": 2
+      }
+    ]
+  },
+  {
+    "equipmentId": "soaring-aura",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 9,
+    "price": 2100,
+    "isActive": false,
+    "recipe": [],
+    "name": "Gươm Hiền Triết",
+    "asset": "equipments/B309_SA_Soaring-Aura.webp",
+    "stats": {
+      "abilityPower": 140,
+      "maxHp": 600,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "soaring-aura-p1",
+        "index": 1,
+        "name": "Diệt thần",
+        "description": "Tung chiêu hoặc đánh thường trúng tướng địch sẽ cộng dồn 10-24 xuyên giáp phép, tối đa cộng dồn 10 lần, kéo dài 3 giây.",
+        "uniqueGroup": "extermination"
+      }
+    ]
+  },
+  {
+    "equipmentId": "holy-of-holies",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 10,
+    "price": 2610,
+    "isActive": false,
+    "recipe": [],
+    "name": "Sách Thánh",
+    "asset": "equipments/B310_HoH_Holy-of-Holies.webp",
+    "stats": {
+      "abilityPower": 350,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "holy-of-holies-p1",
+        "index": 1,
+        "name": "Pháp thế",
+        "description": "Mỗi 100 công phép tăng 0.5% tỷ lệ sát thương và 0.5% tỷ lệ miễn thương,"
+      }
+    ]
+  },
+  {
+    "equipmentId": "arctic-orb",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 11,
+    "price": 2200,
+    "isActive": true,
+    "recipe": [],
+    "name": "Quả Cầu Băng Sương",
+    "asset": "equipments/B311_AO_Arctic-Orb.webp",
+    "stats": {
+      "abilityPower": 200,
+      "magicLifesteal": 12
+    },
+    "passives": [
+      {
+        "passiveId": "arctic-orb-p1",
+        "index": 1,
+        "name": "Phong ấn",
+        "description": "Kích hoạt: Trở thành bất khả xâm phạm và bất động trong 1.5 giây; Sau khi kết thúc sẽ nhận 1 lá chắn giúp chặn 540-1100 (+50% công phép) trong 1 giây.",
+        "cooldown": 75
+      }
+    ]
+  },
+  {
+    "equipmentId": "frost-guard",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 12,
+    "price": 2100,
+    "isActive": false,
+    "recipe": [],
+    "name": "Băng Nhẫn Skadi",
+    "asset": "equipments/B312_FG_Frost-Guard.webp",
+    "stats": {
+      "abilityPower": 140,
+      "maxHp": 600,
+      "maxMana": 500,
+      "cooldownReduction": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "frost-guard-p1",
+        "index": 1,
+        "name": "Giáp băng",
+        "description": "Nhận (+50% công phép) giáp, giáp phép, nhưng không vượt quá 230 điểm."
+      }
+    ]
+  },
+  {
+    "equipmentId": "carano-robe",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 13,
+    "price": 2160,
+    "isActive": false,
+    "recipe": [],
+    "name": "Ma Pháp Trường Bào",
+    "asset": "equipments/B313_CR_CaranoRobe.webp",
+    "stats": {
+      "abilityPower": 140,
+      "maxHp": 900
+    },
+    "passives": [
+      {
+        "passiveId": "carano-robe-p1",
+        "index": 1,
+        "name": "Linh thế",
+        "description": "Nhận 26-40 (+2% máu bản thân) công phép, tối đa không vượt quá 100 điểm."
+      },
+      {
+        "passiveId": "carano-robe-p2",
+        "index": 2,
+        "name": "Phá phép",
+        "description": "Nhận 32-60 (+3% máu bản thân thêm) xuyên giáp phép, tối đa không vượt quá 150 điểm."
+      }
+    ]
+  },
+  {
+    "equipmentId": "holy-seal-mage",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 98,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [],
+    "name": "Holy Seal - Mage",
+    "asset": "missing-asset",
+    "stats": {
+      "abilityPower": 160,
+      "maxHp": 700,
+      "cooldownReduction": 10
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "holy-seal-support",
+    "categoryId": "magic",
+    "level": 3,
+    "number": 99,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [],
+    "name": "Holy Seal - Support",
+    "asset": "missing-asset",
+    "stats": {
+      "abilityPower": 100,
+      "maxHp": 1000,
+      "cooldownReduction": 10
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "ring-of-vitality",
+    "categoryId": "defense",
+    "level": 1,
+    "number": 1,
+    "price": 300,
+    "isActive": false,
+    "recipe": [],
+    "name": "Nhẫn Hồng Ngọc",
+    "asset": "equipments/C101_RoV_Ring-of-Vitality.webp",
+    "stats": {
+      "maxHp": 300
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "light-armor",
+    "categoryId": "defense",
+    "level": 1,
+    "number": 2,
+    "price": 275,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giáp Nhẹ",
+    "asset": "equipments/C102_LA_Light-Armor.webp",
+    "stats": {
+      "physicalArmor": 100
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "gladiators-gauntlets",
+    "categoryId": "defense",
+    "level": 1,
+    "number": 3,
+    "price": 275,
+    "isActive": false,
+    "recipe": [],
+    "name": "Găng Giác Đấu",
+    "asset": "equipments/C103_GG_Gladiators-Gauntlets.webp",
+    "stats": {
+      "magicArmor": 100
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "talisman-of-strength",
+    "categoryId": "defense",
+    "level": 1,
+    "number": 4,
+    "price": 140,
+    "isActive": false,
+    "recipe": [],
+    "name": "Bùa Sức Mạnh",
+    "asset": "equipments/C104_ToS_Talisman-of-Strength.webp",
+    "stats": {
+      "hpRegen": 30
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "necklace-of-vitality",
+    "categoryId": "defense",
+    "level": 1,
+    "number": 4,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Dây Chuyền Hồng Ngọc",
+    "asset": "equipments/C105_NoV_Necklace-of-Vitality.webp",
+    "stats": {
+      "maxHp": 450,
+      "cooldownReduction": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "greaves-of-protection",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 1,
+    "price": 850,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giáp Chân",
+    "asset": "equipments/C201_GoP_Greaves-of-Protection.webp",
+    "stats": {
+      "maxHp": 900
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "heart-of-incubus",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 2,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Tim Incubus",
+    "asset": "equipments/C202_HoI_Heart-of-Incubus.webp",
+    "stats": {
+      "physicalArmor": 150,
+      "maxHp": 450
+    },
+    "passives": [
+      {
+        "passiveId": "heart-of-incubus-p1",
+        "index": 1,
+        "name": "Hỏa diệm",
+        "description": "Gây 50-78 sát thương phép mỗi giây lên những kẻ địch cạnh bên (tăng 50% sát thương lên quái và lính).",
+        "uniqueGroup": "burn",
+        "cooldown": 1
+      }
+    ]
+  },
+  {
+    "equipmentId": "belt-of-clarity",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 3,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Đai Kháng Phép",
+    "asset": "equipments/C203_BoC_Belt-of-Clarity.webp",
+    "stats": {
+      "magicArmor": 150,
+      "maxHp": 450
+    },
+    "passives": [
+      {
+        "passiveId": "belt-of-clarity-p1",
+        "index": 1,
+        "name": "Hồi phục",
+        "description": "Nếu chịu sát thương, tướng sẽ hồi 4% máu tối đa trong 2 giây; 15 giây hồi chiêu.",
+        "uniqueGroup": "restore",
+        "cooldown": 15
+      }
+    ]
+  },
+  {
+    "equipmentId": "platinum-gauntlets",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 4,
+    "price": 750,
+    "isActive": false,
+    "recipe": [],
+    "name": "Găng Bạch Kim",
+    "asset": "equipments/C204_PG_Platinum-Gauntlets.webp",
+    "stats": {
+      "physicalArmor": 150,
+      "cooldownReduction": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "knights-plate",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 5,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giáp Hiệp Sĩ",
+    "asset": "equipments/C205_KP_Knights-Plate.webp",
+    "stats": {
+      "physicalArmor": 210
+    },
+    "passives": [
+      {
+        "passiveId": "knights-plate-p1",
+        "index": 1,
+        "name": "Lính gác",
+        "description": "Nếu tướng chịu sát thương, giảm 15% tốc đánh của những đối thủ đã ra đòn đánh.",
+        "uniqueGroup": "spirit-bond"
+      }
+    ]
+  },
+  {
+    "equipmentId": "blessed-gauntlets",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 6,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Blessed Gauntlets",
+    "asset": "equipments/C206_MoP_Mail-of-Pain.webp",
+    "stats": {
+      "physicalArmor": 150,
+      "maxHp": 450
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "divine-wings",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 7,
+    "price": 800,
+    "isActive": false,
+    "recipe": [],
+    "name": "Divine Wings",
+    "asset": "missing-asset",
+    "stats": {
+      "maxHp": 450,
+      "movementSpeed": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "odins-will",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 8,
+    "price": 1900,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giáp Cuồng Nộ",
+    "asset": "equipments/C207_HM_Hecules-Madness.webp",
+    "stats": {
+      "attackDamage": 35,
+      "physicalArmor": 210,
+      "maxHp": 1000,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "odins-will-p1",
+        "index": 1,
+        "name": "Điên cuồng",
+        "description": "Sau khi chịu sát thương, gia tăng 1% tốc chạy và sát thương gây ra thêm 2%, hiệu ứng có thể cộng dồn 5 lần, kéo dài 3 giây."
+      }
+    ]
+  },
+  {
+    "equipmentId": "mail-of-pain",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 9,
+    "price": 2020,
+    "isActive": true,
+    "recipe": [],
+    "name": "Giáp Thống Khổ",
+    "asset": "missing-asset",
+    "stats": {
+      "attackDamage": 50,
+      "physicalArmor": 300,
+      "maxHp": 700
+    },
+    "passives": [
+      {
+        "passiveId": "mail-of-pain-p1",
+        "index": 1,
+        "name": "Phản pháo",
+        "description": "Kích hoạt: Tăng cường hiệu quả phản của [Phản phệ] lên 25%, kéo dài 3 giây",
+        "cooldown": 75
+      },
+      {
+        "passiveId": "mail-of-pain-p2",
+        "index": 2,
+        "name": "Phản phệ",
+        "description": "Chịu sát thương sẽ phản lại 5% thành Sát thương chuẩn lên kẻ địch. (Giảm đến tối đa 50% theo khoảng cách)"
+      }
+    ]
+  },
+  {
+    "equipmentId": "hecules-madness",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 10,
+    "price": 2000,
+    "isActive": false,
+    "recipe": [],
+    "name": "Hercule Thịnh Nộ",
+    "asset": "equipments/C208_OW_Odins-Will.webp",
+    "stats": {
+      "attackDamage": 80,
+      "maxHp": 900
+    },
+    "passives": [
+      {
+        "passiveId": "hecules-madness-p1",
+        "index": 1,
+        "name": "Cuồng Nộ",
+        "description": "Khi máu của tướng xuống dưới 40%, tăng 20% hút máu (chỉ đánh gần) và tạo ra một lớp lá chắn 880-2000 trong liên tục 8 giây, 60 giây hồi chiêu.",
+        "cooldown": 60
+      }
+    ]
+  },
+  {
+    "equipmentId": "round-shield",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 11,
+    "price": 750,
+    "isActive": false,
+    "recipe": [],
+    "name": "Round Shield",
+    "asset": "missing-asset",
+    "stats": {
+      "attackDamage": 35,
+      "physicalArmor": 150
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "mantle-of-ra",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 1,
+    "price": 2060,
+    "isActive": false,
+    "recipe": [],
+    "name": "Áo Choàng Thần Ra",
+    "asset": "equipments/C301_MoR_Mantle-of-Ra.webp",
+    "stats": {
+      "physicalArmor": 240,
+      "maxHp": 1350
+    },
+    "passives": [
+      {
+        "passiveId": "mantle-of-ra-p1",
+        "index": 1,
+        "name": "Hỏa diệm",
+        "description": "Gây 2% máu tối đa thành sát thương phép mỗi giây lên những kẻ địch cạnh bên (tăng 50% sát thương lên quái và lính).",
+        "uniqueGroup": "burn",
+        "cooldown": 1
+      },
+      {
+        "passiveId": "mantle-of-ra-p2",
+        "index": 2,
+        "name": "Tróc nã",
+        "description": "Hỏa diệm gây sát thương thiêu đốt và giảm 40% hiệu ứng hồi máu của địch trong 3 giây,",
+        "uniqueGroup": "anti-heal"
+      }
+    ]
+  },
+  {
+    "equipmentId": "shield-of-the-lost",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 2,
+    "price": 2100,
+    "isActive": false,
+    "recipe": [],
+    "name": "Khiên Thất Truyền",
+    "asset": "equipments/C302_SotL_Shield-of-the-Lost.webp",
+    "stats": {
+      "physicalArmor": 300,
+      "maxHp": 1200
+    },
+    "passives": [
+      {
+        "passiveId": "shield-of-the-lost-p1",
+        "index": 1,
+        "name": "Lính gác",
+        "description": "Nếu tướng chịu sát thương, giảm 30% Tốc đánh và 15% Tốc chạy của những đối thủ đã ra đòn.",
+        "uniqueGroup": "spirit-bond"
+      }
+    ]
+  },
+  {
+    "equipmentId": "the-aegis",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 3,
+    "price": 2180,
+    "isActive": false,
+    "recipe": [],
+    "name": "Khiên Huyền Thoại",
+    "asset": "equipments/C303_TA_The-Aegis.webp",
+    "stats": {
+      "physicalArmor": 360,
+      "maxHp": 600,
+      "cooldownReduction": 20
+    },
+    "passives": [
+      {
+        "passiveId": "the-aegis-p1",
+        "index": 1,
+        "name": "Trói buộc tinh thần",
+        "description": "Giảm 30% tốc đánh của kẻ địch lân cận trong phạm vi 5m."
+      }
+    ]
+  },
+  {
+    "equipmentId": "gaias-standard",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 4,
+    "price": 2180,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giáp Gaia",
+    "asset": "equipments/C304_GS_Gaias-Standard.webp",
+    "stats": {
+      "magicArmor": 180,
+      "maxHp": 1000,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "gaias-standard-p1",
+        "index": 1,
+        "name": "Hồi phục",
+        "description": "Nếu chịu sát thương, tướng sẽ hồi 4% máu tối đa trong 2 giây; 10 giây hồi chiêu.",
+        "uniqueGroup": "restore"
+      },
+      {
+        "passiveId": "gaias-standard-p2",
+        "index": 2,
+        "name": "Huyết thống",
+        "description": "Mỗi 10% máu bị mất sẽ tăng 5% hiệu ứng hồi phục."
+      }
+    ]
+  },
+  {
+    "equipmentId": "medallion-of-troy",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 5,
+    "price": 2320,
+    "isActive": false,
+    "recipe": [],
+    "name": "Huân Chương Troy",
+    "asset": "equipments/C305_MoT_Medallion-of-Troy.webp",
+    "stats": {
+      "magicArmor": 200,
+      "maxHp": 1000,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "medallion-of-troy-p1",
+        "index": 1,
+        "name": "Hộ thân",
+        "description": "Rời khỏi giao tranh nhận được một lớp bảo hộ giúp hấp thu 460-1300 sát thương phép."
+      },
+      {
+        "passiveId": "medallion-of-troy-p2",
+        "index": 2,
+        "name": "Nội lực",
+        "description": "Nhận 0-112 giáp phép (tăng theo cấp)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "blade-of-eternity",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 6,
+    "price": 2400,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giáp Hộ Mệnh",
+    "asset": "equipments/C307_BoE_Blade-of-Eternity.webp",
+    "stats": {
+      "physicalArmor": 150,
+      "magicArmor": 150,
+      "maxHp": 600,
+      "cooldownReduction": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "blade-of-eternity-p1",
+        "index": 1,
+        "name": "Phục sinh",
+        "description": "Tướng sẽ sống lại sau 2 giây tại nơi bị hạ gục với 2100-3500 Máu. Đặc biệt mỗi trận chỉ có tác dụng 2 lần.",
+        "cooldown": 150
+      },
+      {
+        "passiveId": "blade-of-eternity-p2",
+        "index": 2,
+        "name": "Chiến khí",
+        "description": "Tăng sát thương bản thân gây ra thêm 10%."
+      }
+    ]
+  },
+  {
+    "equipmentId": "frost-cape",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 7,
+    "price": 1970,
+    "isActive": false,
+    "recipe": [],
+    "name": "Áo Choàng Băng Giá",
+    "asset": "equipments/C308_FC_Frost-Cape.webp",
+    "stats": {
+      "attackDamage": 50,
+      "physicalArmor": 200,
+      "maxHp": 600,
+      "cooldownReduction": 10
+    },
+    "passives": [
+      {
+        "passiveId": "frost-cape-p1",
+        "index": 1,
+        "name": "Sức mạnh nguyên tố",
+        "description": "Sau khi tung chiêu, trong 5 giây sẽ khiến đòn đánh kế gây thêm 100 (+30% công vật lý) sát thương vật lý lan trong phạm vi 3m quanh mục tiêu kèm 30% làm chậm địch (tướng đánh xa làm chậm chỉ được 20%) trong 0.5 giây.",
+        "uniqueGroup": "elemental-power",
+        "cooldown": 0.65
+      }
+    ]
+  },
+  {
+    "equipmentId": "amulet-of-longetivity",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 8,
+    "price": 2190,
+    "isActive": false,
+    "recipe": [],
+    "name": "Phù Chú Trường Sinh",
+    "asset": "equipments/C309_AoL_Amulet-of-Longetivity.webp",
+    "stats": {
+      "physicalArmor": 150,
+      "magicArmor": 100,
+      "maxHp": 1800
+    },
+    "passives": [
+      {
+        "passiveId": "amulet-of-longetivity-p1",
+        "index": 1,
+        "name": "Trường sinh",
+        "description": "Mỗi 2 giây hồi 1% máu tối đa. Nếu trong 3 giây không bị tướng địch hoặc trụ tấn công, hiệu quả hồi phục sẽ trở thành 4%.",
+        "cooldown": 2
+      }
+    ]
+  },
+  {
+    "equipmentId": "rock-shield",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 9,
+    "price": 1980,
+    "isActive": true,
+    "recipe": [],
+    "name": "Nham Thuẫn",
+    "asset": "equipments/C310_RS_Rock-Shield.webp",
+    "stats": {
+      "physicalArmor": 150,
+      "maxHp": 950,
+      "cooldownReduction": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "rock-shield-p1",
+        "index": 1,
+        "name": "Tích tụ",
+        "description": "Kích hoạt: Nhận lá chắn tương đương (30% máu tối đa + 10% máu đã mất) trong 3 giây và giảm 70% sát thương gây ra trong thời gian này. Hồi chiêu 60 giây (ó thể dùng khi bị khống chế)",
+        "cooldown": 60
+      }
+    ]
+  },
+  {
+    "equipmentId": "radiant-round-shield",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 10,
+    "price": 2040,
+    "isActive": true,
+    "recipe": [],
+    "name": "Khiên Thánh Quang",
+    "asset": "equipments/C311_RRS_RadiantRoundShield.webp",
+    "stats": {
+      "maxHp": 1000,
+      "cooldownReduction": 10,
+      "resistance": 180
+    },
+    "passives": [
+      {
+        "passiveId": "radiant-round-shield-p1",
+        "index": 1,
+        "name": "Quang Thuẫn",
+        "description": "Gây sát thương lên tướng địch bằng đòn đánh thường hoặc tung chiêu sẽ tạo lá chắn chặn 250 - 530 (+4% Máu tối đa) sát thương cho bản thân và tướng đồng đội thấp máu nhất lân cận (kéo dài 3 giây, tăng thêm 50% lá chắn nếu không có đồng đội xung quanh). Tướng đánh xa chịu thêm 2.5 giây hồi chiêu",
+        "cooldown": 10
+      }
+    ]
+  },
+  {
+    "equipmentId": "golden-shield",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 11,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [],
+    "name": "Golden Shield",
+    "asset": "missing-asset",
+    "stats": {
+      "physicalArmor": 150,
+      "magicArmor": 150,
+      "maxHp": 1100
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "holy-seal-warrior",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 98,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [],
+    "name": "Holy Seal - Warrior",
+    "asset": "missing-asset",
+    "stats": {
+      "attackDamage": 100,
+      "maxHp": 600,
+      "cooldownReduction": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "holy-seal-tank",
+    "categoryId": "defense",
+    "level": 3,
+    "number": 99,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [],
+    "name": "Holy Seal - Tank",
+    "asset": "missing-asset",
+    "stats": {
+      "physicalArmor": 150,
+      "magicArmor": 150,
+      "maxHp": 900,
+      "cooldownReduction": 7.5
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "speed-boots",
+    "categoryId": "movement",
+    "level": 1,
+    "number": 1,
+    "price": 250,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giày Thép",
+    "asset": "equipments/D101_SB_Speed-Boots.webp",
+    "stats": {},
+    "passives": [
+      {
+        "passiveId": "speed-boots-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+30 Tốc chạy",
+        "uniqueGroup": "mvsp"
+      }
+    ]
+  },
+  {
+    "equipmentId": "sonic-boots",
+    "categoryId": "movement",
+    "level": 2,
+    "number": 1,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giày Hộ Vệ",
+    "asset": "equipments/D201_SB_Sonic-Boots.webp",
+    "stats": {
+      "physicalArmor": 100,
+      "magicArmor": 50
+    },
+    "passives": [
+      {
+        "passiveId": "sonic-boots-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+60 Tốc chạy",
+        "uniqueGroup": "mvsp"
+      },
+      {
+        "passiveId": "sonic-boots-p2",
+        "index": 2,
+        "name": "Nội tại duy nhất",
+        "description": "Giảm 10% sát thương vật lý phải chịu."
+      }
+    ]
+  },
+  {
+    "equipmentId": "gilded-greaves",
+    "categoryId": "movement",
+    "level": 2,
+    "number": 2,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giày Kiên Cường",
+    "asset": "equipments/D202_GG_Gilded-Greaves.webp",
+    "stats": {
+      "physicalArmor": 50,
+      "magicArmor": 100
+    },
+    "passives": [
+      {
+        "passiveId": "gilded-greaves-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+60 Tốc chạy",
+        "uniqueGroup": "mvsp"
+      },
+      {
+        "passiveId": "gilded-greaves-p2",
+        "index": 2,
+        "name": "Nội tại duy nhất",
+        "description": "+35% Kháng hiệu ứng",
+        "uniqueGroup": "resistance"
+      }
+    ]
+  },
+  {
+    "equipmentId": "flashy-boots",
+    "categoryId": "movement",
+    "level": 2,
+    "number": 3,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giày Thuật Sĩ",
+    "asset": "equipments/D203_FB_Flashy-Boots.webp",
+    "stats": {
+      "cooldownReduction": 15
+    },
+    "passives": [
+      {
+        "passiveId": "flashy-boots-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+60 Tốc chạy",
+        "uniqueGroup": "mvsp"
+      },
+      {
+        "passiveId": "flashy-boots-p2",
+        "index": 2,
+        "name": "Nội tại duy nhất",
+        "description": "Giảm 15% hồi chiêu tối đa kỹ năng phụ trợ."
+      }
+    ]
+  },
+  {
+    "equipmentId": "enchanted-kicks",
+    "categoryId": "movement",
+    "level": 2,
+    "number": 4,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giày Phù Thuỷ",
+    "asset": "equipments/D204_EK_Enchanted-Kicks.webp",
+    "stats": {
+      "maxMana": 400
+    },
+    "passives": [
+      {
+        "passiveId": "enchanted-kicks-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+60 Tốc chạy",
+        "uniqueGroup": "mvsp"
+      },
+      {
+        "passiveId": "enchanted-kicks-p2",
+        "index": 2,
+        "name": "Nội tại duy nhất",
+        "description": "+100 Xuyên giáp phép"
+      }
+    ]
+  },
+  {
+    "equipmentId": "war-boots",
+    "categoryId": "movement",
+    "level": 2,
+    "number": 5,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giày Du Mục",
+    "asset": "equipments/D205_WB_War-Boots.webp",
+    "stats": {
+      "attackSpeed": 20
+    },
+    "passives": [
+      {
+        "passiveId": "war-boots-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+60 Tốc chạy",
+        "uniqueGroup": "mvsp"
+      },
+      {
+        "passiveId": "war-boots-p2",
+        "index": 2,
+        "name": "Nội tại duy nhất",
+        "description": "Đánh thường hồi 20 máu (hồi chiêu: 0.3 giây) (Giảm một nửa hiệu ứng đối với đơn vị không phải tướng).",
+        "cooldown": 0.3
+      }
+    ]
+  },
+  {
+    "equipmentId": "hermes-select",
+    "categoryId": "movement",
+    "level": 2,
+    "number": 6,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Giày Hermes",
+    "asset": "equipments/D206_HS_Hermes-Select.webp",
+    "stats": {
+      "maxHp": 300
+    },
+    "passives": [
+      {
+        "passiveId": "hermes-select-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "+70 Tốc chạy",
+        "uniqueGroup": "mvsp"
+      },
+      {
+        "passiveId": "hermes-select-p2",
+        "index": 2,
+        "name": "Nhanh nhạy",
+        "description": "Tăng 60 Tốc chạy khi thoát khỏi trạng thái giao tranh."
+      }
+    ]
+  },
+  {
+    "equipmentId": "kukri",
+    "categoryId": "jungling",
+    "level": 1,
+    "number": 1,
+    "price": 250,
+    "isActive": false,
+    "recipe": [],
+    "name": "Rựa Thợ Săn",
+    "asset": "equipments/E101_KR_Kukri.webp",
+    "stats": {},
+    "passives": [
+      {
+        "passiveId": "kukri-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Khi trang bị đi rừng được nâng cấp, Trừng trị sẽ trở thành Tê Cóng. Tê Cóng có thể vừa gây sát thương vừa làm chậm tốc chạy của tướng địch."
+      },
+      {
+        "passiveId": "kukri-p2",
+        "index": 2,
+        "name": "Thợ săn",
+        "description": "Hạ quái rừng giúp tăng 20% EXP. Đòn đánh thường/chiêu trúng đích sẽ gây 50-120 ST chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây."
+      },
+      {
+        "passiveId": "kukri-p3",
+        "index": 3,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "monsters-bane",
+    "categoryId": "jungling",
+    "level": 2,
+    "number": 1,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Gươm Hiến Tế",
+    "asset": "equipments/E201_MB_Monsters-Bane.webp",
+    "stats": {
+      "abilityPower": 40
+    },
+    "passives": [
+      {
+        "passiveId": "monsters-bane-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Nhận hiệu ứng tê tái."
+      },
+      {
+        "passiveId": "monsters-bane-p2",
+        "index": 2,
+        "name": "Lùng diệt",
+        "description": "Bản thân hoặc đồng đội lân cận hạ mỗi con quái rừng giúp tăng 4 công phép và 0.2% giảm hồi chiêu, tối đa cộng dồn 15 lần."
+      },
+      {
+        "passiveId": "monsters-bane-p3",
+        "index": 3,
+        "name": "Săn bắt",
+        "description": "Đòn đánh thường tung chiêu sẽ gây thêm 60-172 sát thương chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây. Nhận thêm 35% kinh nghiệm khi tiêu diệt quái rừng."
+      },
+      {
+        "passiveId": "monsters-bane-p4",
+        "index": 4,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "gnoll-cleaver",
+    "categoryId": "jungling",
+    "level": 2,
+    "number": 2,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Rìu Gnoll",
+    "asset": "equipments/E202_GC_Gnoll-Cleaver.webp",
+    "stats": {
+      "maxHp": 400
+    },
+    "passives": [
+      {
+        "passiveId": "gnoll-cleaver-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Nhận hiệu ứng tê tái."
+      },
+      {
+        "passiveId": "gnoll-cleaver-p2",
+        "index": 2,
+        "name": "Hỏa diệm",
+        "description": "Gây 50-78 sát thương phép mỗi giây lên những kẻ địch cạnh bên (tăng 100% sát thương lên quái và lính).",
+        "uniqueGroup": "burn",
+        "cooldown": 1
+      },
+      {
+        "passiveId": "gnoll-cleaver-p3",
+        "index": 3,
+        "name": "Lùng diệt",
+        "description": "Bản thân hoặc đồng đội lân cận hạ mỗi con quái rừng giúp tăng 25 máu và 0.2% giảm hồi chiêu, tối đa cộng dồn 15 lần."
+      },
+      {
+        "passiveId": "gnoll-cleaver-p4",
+        "index": 4,
+        "name": "Săn bắt",
+        "description": "Đòn đánh thường hoặc tung chiêu sẽ gây thêm 60-172 sát thương chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây. Nhận thêm 35% kinh nghiệm khi tiêu diệt quái rừng."
+      },
+      {
+        "passiveId": "gnoll-cleaver-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "mr-stabby",
+    "categoryId": "jungling",
+    "level": 2,
+    "number": 3,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Đao Truy Kích",
+    "asset": "equipments/E203_MS_Mr.-Stabby.webp",
+    "stats": {
+      "attackDamage": 25
+    },
+    "passives": [
+      {
+        "passiveId": "mr-stabby-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Nhận hiệu ứng tê tái."
+      },
+      {
+        "passiveId": "mr-stabby-p2",
+        "index": 2,
+        "name": "Lùng diệt",
+        "description": "Bản thân hoặc đồng đội lân cận hạ mỗi con quái rừng giúp tăng 2 công vật lý và 0.2% giảm hồi chiêu, tối đa cộng dồn 15 lần."
+      },
+      {
+        "passiveId": "mr-stabby-p3",
+        "index": 3,
+        "name": "Săn bắt",
+        "description": "Đòn đánh thường hoặc tung chiêu sẽ gây thêm 60-172 sát thương chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây. Nhận thêm 35% kinh nghiệm khi tiêu diệt quái rừng."
+      },
+      {
+        "passiveId": "mr-stabby-p4",
+        "index": 4,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "whispering-wind",
+    "categoryId": "jungling",
+    "level": 2,
+    "number": 4,
+    "price": 700,
+    "isActive": false,
+    "recipe": [],
+    "name": "Cung Gió Lốc",
+    "asset": "equipments/E204_WW_Whispering-Wind.webp",
+    "stats": {
+      "attackSpeed": 12
+    },
+    "passives": [
+      {
+        "passiveId": "whispering-wind-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Nhận hiệu ứng tê tái."
+      },
+      {
+        "passiveId": "whispering-wind-p2",
+        "index": 2,
+        "name": "Lùng diệt",
+        "description": "Bản thân hoặc đồng đội lân cận hạ mỗi con quái rừng giúp tăng 0.8% tốc đánh và 0.2% hút máu, tối đa cộng dồn 15 lần."
+      },
+      {
+        "passiveId": "whispering-wind-p3",
+        "index": 3,
+        "name": "Săn bắt",
+        "description": "Đòn đánh thường hoặc tung chiêu sẽ gây thêm 60-172 sát thương chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây. Nhận thêm 35% kinh nghiệm khi tiêu diệt quái rừng."
+      },
+      {
+        "passiveId": "whispering-wind-p4",
+        "index": 4,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "lokis-curse",
+    "categoryId": "jungling",
+    "level": 3,
+    "number": 1,
+    "price": 2000,
+    "isActive": false,
+    "recipe": [],
+    "name": "Gươm Loki",
+    "asset": "equipments/E301_LC_Lokis-Curse.webp",
+    "stats": {
+      "abilityPower": 150,
+      "movementSpeed": 7.5,
+      "cooldownReduction": 5
+    },
+    "passives": [
+      {
+        "passiveId": "lokis-curse-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Nhận hiệu ứng tê tái."
+      },
+      {
+        "passiveId": "lokis-curse-p2",
+        "index": 2,
+        "name": "Sức mạnh nguyên tố",
+        "description": "Sau khi tung chiêu, đòn đánh thường tiếp theo gây thêm (35% công vật lý + 50% công phép) sát thương phép.",
+        "uniqueGroup": "elemental-power",
+        "cooldown": 2
+      },
+      {
+        "passiveId": "lokis-curse-p3",
+        "index": 3,
+        "name": "Lùng diệt",
+        "description": "Bản thân hoặc đồng đội lân cận hạ mỗi con quái rừng giúp tăng 4 công phép và 0.2% giảm hồi chiêu, tối đa cộng dồn 25 lần."
+      },
+      {
+        "passiveId": "lokis-curse-p4",
+        "index": 4,
+        "name": "Săn bắt",
+        "description": "Đòn đánh thường hoặc tung chiêu sẽ gây thêm 60-172 sát thương chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây. Nhận thêm 35% kinh nghiệm khi tiêu diệt quái rừng."
+      },
+      {
+        "passiveId": "lokis-curse-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "leviathan",
+    "categoryId": "jungling",
+    "level": 3,
+    "number": 2,
+    "price": 2000,
+    "isActive": false,
+    "recipe": [],
+    "name": "Rìu Leviathan",
+    "asset": "equipments/E302_LVT_Leviathan.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 7.5,
+      "cooldownReduction": 5
+    },
+    "passives": [
+      {
+        "passiveId": "leviathan-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Nhận hiệu ứng tê tái."
+      },
+      {
+        "passiveId": "leviathan-p2",
+        "index": 2,
+        "name": "Hỏa diệm",
+        "description": "Gây 2% máu tối đa thành sát thương phép mỗi giây lên những kẻ địch cạnh bên (tăng 100% sát thương lên quái).",
+        "uniqueGroup": "burn",
+        "cooldown": 1
+      },
+      {
+        "passiveId": "leviathan-p3",
+        "index": 3,
+        "name": "Lùng diệt",
+        "description": "Bản thân hoặc đồng đội lân cận hạ mỗi con quái rừng giúp tăng 25 máu tối đa và 0.2% giảm hồi chiêu, tối đa cộng dồn 25 lần."
+      },
+      {
+        "passiveId": "leviathan-p4",
+        "index": 4,
+        "name": "Săn bắt",
+        "description": "Đòn đánh thường hoặc tung chiêu sẽ gây thêm 60-172 sát thương chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây. Nhận thêm 35% kinh nghiệm khi tiêu diệt quái rừng."
+      },
+      {
+        "passiveId": "leviathan-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "soulreaver",
+    "categoryId": "jungling",
+    "level": 3,
+    "number": 3,
+    "price": 2000,
+    "isActive": false,
+    "recipe": [],
+    "name": "Kiếm Truy Hồn",
+    "asset": "equipments/E303_SR_Soulreaver.webp",
+    "stats": {
+      "attackDamage": 90,
+      "movementSpeed": 7.5,
+      "cooldownReduction": 5
+    },
+    "passives": [
+      {
+        "passiveId": "soulreaver-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Nhận hiệu ứng tê tái."
+      },
+      {
+        "passiveId": "soulreaver-p2",
+        "index": 2,
+        "name": "Xuyên chắn",
+        "description": "+60 xuyên giáp"
+      },
+      {
+        "passiveId": "soulreaver-p3",
+        "index": 3,
+        "name": "Lùng diệt",
+        "description": "Bản thân hoặc đồng đội lân cận hạ mỗi con quái rừng giúp tăng 2 công vật lý và 0.2% giảm hồi chiêu, tối đa cộng dồn 25 lần."
+      },
+      {
+        "passiveId": "soulreaver-p4",
+        "index": 4,
+        "name": "Săn bắt",
+        "description": "Đòn đánh thường hoặc tung chiêu sẽ gây thêm 60-172 sát thương chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây. Nhận thêm 35% kinh nghiệm khi tiêu diệt quái rừng."
+      },
+      {
+        "passiveId": "soulreaver-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "scorching-wind",
+    "categoryId": "jungling",
+    "level": 3,
+    "number": 4,
+    "price": 2000,
+    "isActive": false,
+    "recipe": [],
+    "name": "Cung Bão Tố",
+    "asset": "equipments/E304_SW_Scorching-Wind.webp",
+    "stats": {
+      "attackSpeed": 30,
+      "physicalLifesteal": 15,
+      "movementSpeed": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "scorching-wind-p1",
+        "index": 1,
+        "name": "Nội tại duy nhất",
+        "description": "Nhận hiệu ứng tê tái."
+      },
+      {
+        "passiveId": "scorching-wind-p2",
+        "index": 2,
+        "name": "Lốc xoáy",
+        "description": "Mỗi đòn đánh thường tích một điểm cộng dồn hiệu ứng lên nạn nhân, thứ sẽ gây thêm 15-19 sát thương phép; tối đa cộng dồn hiệu ứng 6 lần.",
+        "cooldown": 0.3
+      },
+      {
+        "passiveId": "scorching-wind-p3",
+        "index": 3,
+        "name": "Lùng diệt",
+        "description": "Bản thân hoặc đồng đội lân cận hạ mỗi con quái rừng giúp tăng 0.8% tốc đánh và 0.2% hút máu, tối đa cộng dồn 25 lần."
+      },
+      {
+        "passiveId": "scorching-wind-p4",
+        "index": 4,
+        "name": "Săn bắt",
+        "description": "Đòn đánh thường hoặc tung chiêu sẽ gây thêm 60-172 sát thương chuẩn lên quái rừng mỗi 0.5 giây, kéo dài 2 giây. Nhận thêm 35% kinh nghiệm khi tiêu diệt quái rừng."
+      },
+      {
+        "passiveId": "scorching-wind-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, họ sẽ nhận toàn bộ vàng và EXP từ lính, bản thân chỉ nhận 50% vàng và EXP. Hiệu ứng này sẽ bị xóa vào phút thứ 4. Sát thương lên lính giảm 25% (cũng xóa vào phút thứ 4)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "elemental-gem",
+    "categoryId": "support",
+    "level": 1,
+    "number": 1,
+    "price": 300,
+    "isActive": false,
+    "recipe": [],
+    "name": "Nguyên Tố Bảo Thạch",
+    "asset": "equipments/G101_EG_ElementalGem.webp",
+    "stats": {
+      "movementSpeed": 5
+    },
+    "passives": [
+      {
+        "passiveId": "elemental-gem-p1",
+        "index": 1,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng 6 kinh nghiệm và tăng 6 vàng cho tướng ít vàng nhất đội."
+      },
+      {
+        "passiveId": "elemental-gem-p2",
+        "index": 2,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "earth-gem",
+    "categoryId": "support",
+    "level": 2,
+    "number": 1,
+    "price": 900,
+    "isActive": false,
+    "recipe": [],
+    "name": "Thổ Hệ Bảo Thạch",
+    "asset": "equipments/G201_EG_Earth-Gem.webp",
+    "stats": {
+      "maxHp": 600,
+      "movementSpeed": 5
+    },
+    "passives": [
+      {
+        "passiveId": "earth-gem-p1",
+        "index": 1,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 16-30 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 200-410 máu tối đa."
+      },
+      {
+        "passiveId": "earth-gem-p2",
+        "index": 2,
+        "name": "Nguyên lực",
+        "description": "Tăng 32-60 song giáp cho bản thân và đồng đội lân cận."
+      },
+      {
+        "passiveId": "earth-gem-p3",
+        "index": 3,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 6 kinh nghiệm và tăng thêm 6 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 450 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần."
+      },
+      {
+        "passiveId": "earth-gem-p4",
+        "index": 4,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "fire-gem",
+    "categoryId": "support",
+    "level": 2,
+    "number": 2,
+    "price": 900,
+    "isActive": false,
+    "recipe": [],
+    "name": "Hoả Hệ Bảo Thạch",
+    "asset": "equipments/G202_FG_Fire-Gem.webp",
+    "stats": {
+      "maxHp": 600,
+      "movementSpeed": 5
+    },
+    "passives": [
+      {
+        "passiveId": "fire-gem-p1",
+        "index": 1,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 16-30 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 200-410 máu tối đa."
+      },
+      {
+        "passiveId": "fire-gem-p2",
+        "index": 2,
+        "name": "Cực ảnh",
+        "description": "Tăng 5% tốc đánh và 5% giảm hồi chiêu cho bản thân và đồng đội."
+      },
+      {
+        "passiveId": "fire-gem-p3",
+        "index": 3,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 6 kinh nghiệm và tăng thêm 6 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 450 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần."
+      },
+      {
+        "passiveId": "fire-gem-p4",
+        "index": 4,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "mother-earth-barrier",
+    "categoryId": "support",
+    "level": 3,
+    "number": 1,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Đại Địa Thần Khiên",
+    "asset": "equipments/G301_ME-B_Mother-Earth-Barrier.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "mother-earth-barrier-p1",
+        "index": 1,
+        "name": "Thần khiên",
+        "description": "Active: Lập tức tạo 1 lớp lá chắn giúp hấp thu 680-1800 sát thương cho bản thân và đồng đội trong 3 giây.",
+        "cooldown": 60
+      },
+      {
+        "passiveId": "mother-earth-barrier-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "mother-earth-barrier-p3",
+        "index": 3,
+        "name": "Nguyên lực",
+        "description": "Tăng 32-60 song giáp cho bản thân và đồng đội lân cận."
+      },
+      {
+        "passiveId": "mother-earth-barrier-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "mother-earth-barrier-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "mother-earth-magic-eye",
+    "categoryId": "support",
+    "level": 3,
+    "number": 2,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Đại Địa Ma Nhãn",
+    "asset": "equipments/G302_ME-ME_Mother-Earth-Magic-Eye.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "mother-earth-magic-eye-p1",
+        "index": 1,
+        "name": "Ma nhãn",
+        "description": "Kích hoạt: Liên tục phát quang tầm nhìn chuẩn trong phạm vi xung quanh 4 giây và lập tức gây 2 lần sát thương phép cho tướng địch lân cận trong 2 giây. Mỗi lần gây sát thương tương đương với 8% máu tướng địch hiện tại kèm làm chậm 50%.",
+        "cooldown": 45
+      },
+      {
+        "passiveId": "mother-earth-magic-eye-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "mother-earth-magic-eye-p3",
+        "index": 3,
+        "name": "Nguyên lực",
+        "description": "Tăng 32-60 song giáp cho bản thân và đồng đội lân cận."
+      },
+      {
+        "passiveId": "mother-earth-magic-eye-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "mother-earth-magic-eye-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "mother-earth-surge",
+    "categoryId": "support",
+    "level": 3,
+    "number": 3,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Đại Địa Thần Tốc",
+    "asset": "equipments/G303_ME-S_Mother-Earth-Surge.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "mother-earth-surge-p1",
+        "index": 1,
+        "name": "Thần tốc",
+        "description": "Kích hoạt: Tốc chạy của các tướng đồng minh trong phạm vi sẽ tăng dần trong vòng 2 giây, lên tới 20%-100%, kéo dài 4 giây. Khi đi ngang qua một tướng đồng minh không được tăng tốc, hiệu ứng này sẽ được đồng bộ với tướng đồng minh. Khi tấn công hoặc bị tướng địch đánh trúng sẽ chỉ giữ lại 20% tốc độ tăng thêm.",
+        "cooldown": 75
+      },
+      {
+        "passiveId": "mother-earth-surge-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "mother-earth-surge-p3",
+        "index": 3,
+        "name": "Nguyên lực",
+        "description": "Tăng 32-60 song giáp cho bản thân và đồng đội lân cận."
+      },
+      {
+        "passiveId": "mother-earth-surge-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "mother-earth-surge-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "mother-earth-cleansing",
+    "categoryId": "support",
+    "level": 3,
+    "number": 4,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Đại Địa Mở Trói",
+    "asset": "equipments/G304_ME-C_Mother-Earth-Cleansing.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "mother-earth-cleansing-p1",
+        "index": 1,
+        "name": "Mở trói",
+        "description": "Hóa giải tất cả hiệu ứng khống chế cho bản thân và đồng đội trong phạm vi đồng thời miễn khống trong 0.5 giây.",
+        "cooldown": 90
+      },
+      {
+        "passiveId": "mother-earth-cleansing-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "mother-earth-cleansing-p3",
+        "index": 3,
+        "name": "Nguyên lực",
+        "description": "Tăng 32-60 song giáp cho bản thân và đồng đội lân cận."
+      },
+      {
+        "passiveId": "mother-earth-cleansing-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "mother-earth-cleansing-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "mother-earth-spout",
+    "categoryId": "support",
+    "level": 3,
+    "number": 5,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Đại Địa Hồi Huyết",
+    "asset": "equipments/G305_ME-SP_Mother-Earth-Spout.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "mother-earth-spout-p1",
+        "index": 1,
+        "name": "Hồi huyết",
+        "description": "Kích hoạt: Bản thân gắn liên kết với 1 tướng đồng minh (ít máu nhất trong phạm vi) và trong 5 giây hồi 500-1000+20% máu tối đa cùng 25% năng lượng tối đa cho cả 2. Vượt quá cự ly nhất định liên kết sẽ đứt. Bị tướng địch tấn công hoặc tấn công tướng địch, hiêu quả hồi phục chỉ còn 20% hiệu lực. Mỗi 50 giây dự trữ 1 lần, tối đa dự trữ 2 lần.",
+        "cooldown": 50
+      },
+      {
+        "passiveId": "mother-earth-spout-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "mother-earth-spout-p3",
+        "index": 3,
+        "name": "Nguyên lực",
+        "description": "Tăng 32-60 song giáp cho bản thân và đồng đội lân cận."
+      },
+      {
+        "passiveId": "mother-earth-spout-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "mother-earth-spout-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "wildfire-barrier",
+    "categoryId": "support",
+    "level": 3,
+    "number": 6,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Liệt Hoả Thần Khiên",
+    "asset": "equipments/G306_WF-B_Wildfire-Barrier.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "wildfire-barrier-p1",
+        "index": 1,
+        "name": "Thần khiên",
+        "description": "Kích hoạt: Lập tức tạo 1 lớp lá chắn giúp hấp thu 680-1800 sát thương cho bản thân và đồng đội trong 3 giây.",
+        "cooldown": 60
+      },
+      {
+        "passiveId": "wildfire-barrier-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "wildfire-barrier-p3",
+        "index": 3,
+        "name": "Cực ảnh",
+        "description": "Tăng 5% tốc đánh và 5% giảm hồi chiêu cho bản thân và đồng đội."
+      },
+      {
+        "passiveId": "wildfire-barrier-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "wildfire-barrier-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "wildfire-magic-eye",
+    "categoryId": "support",
+    "level": 3,
+    "number": 7,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Liệt Hoả Ma Nhãn",
+    "asset": "equipments/G307_WF-ME_Wildfire-Magic-Eye.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "wildfire-magic-eye-p1",
+        "index": 1,
+        "name": "Ma nhãn",
+        "description": "Kích hoạt: Liên tục phát quang tầm nhìn chuẩn trong phạm vi xung quanh 4 giây và lập tức gây 2 lần sát thương phép cho tướng địch lân cận trong 2 giây. Mỗi lần gây sát thương tương đương với 8% máu tướng địch hiện tại kèm làm chậm 50%.",
+        "cooldown": 45
+      },
+      {
+        "passiveId": "wildfire-magic-eye-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "wildfire-magic-eye-p3",
+        "index": 3,
+        "name": "Cực ảnh",
+        "description": "Tăng 5% tốc đánh và 5% giảm hồi chiêu cho bản thân và đồng đội."
+      },
+      {
+        "passiveId": "wildfire-magic-eye-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "wildfire-magic-eye-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "wildfire-surge",
+    "categoryId": "support",
+    "level": 3,
+    "number": 8,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Liệt Hoả Thần Tốc",
+    "asset": "equipments/G308_WF-S_Wildfire-Surge.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "wildfire-surge-p1",
+        "index": 1,
+        "name": "Thần tốc",
+        "description": "Kích hoạt: Tốc chạy của các tướng đồng minh trong phạm vi sẽ tăng dần trong vòng 2 giây, lên tới 20%-100%, kéo dài 4 giây. Khi đi ngang qua một tướng đồng minh không được tăng tốc, hiệu ứng này sẽ được đồng bộ với tướng đồng minh. Khi tấn công hoặc bị tướng địch đánh trúng sẽ chỉ giữ lại 20% tốc độ tăng thêm.",
+        "cooldown": 75
+      },
+      {
+        "passiveId": "wildfire-surge-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "wildfire-surge-p3",
+        "index": 3,
+        "name": "Cực ảnh",
+        "description": "Tăng 5% tốc đánh và 5% giảm hồi chiêu cho bản thân và đồng đội."
+      },
+      {
+        "passiveId": "wildfire-surge-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "wildfire-surge-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "wildfire-cleansing",
+    "categoryId": "support",
+    "level": 3,
+    "number": 9,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Liệt Hoả Mở Trói",
+    "asset": "equipments/G309_WF-C_Wildfire-Cleansing.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "wildfire-cleansing-p1",
+        "index": 1,
+        "name": "Mở trói",
+        "description": "Hóa giải tất cả hiệu ứng khống chế cho bản thân và đồng đội trong phạm vi đồng thời miễn khống trong 0.5 giây.",
+        "cooldown": 90
+      },
+      {
+        "passiveId": "wildfire-cleansing-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "wildfire-cleansing-p3",
+        "index": 3,
+        "name": "Cực ảnh",
+        "description": "Tăng 5% tốc đánh và 5% giảm hồi chiêu cho bản thân và đồng đội."
+      },
+      {
+        "passiveId": "wildfire-cleansing-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "wildfire-cleansing-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  },
+  {
+    "equipmentId": "wildfire-spout",
+    "categoryId": "support",
+    "level": 3,
+    "number": 10,
+    "price": 1900,
+    "isActive": true,
+    "recipe": [],
+    "name": "Liệt Hoả Hồi Huyết",
+    "asset": "equipments/G310_WF-SP_Wildfire-Spout.webp",
+    "stats": {
+      "maxHp": 1200,
+      "movementSpeed": 8
+    },
+    "passives": [
+      {
+        "passiveId": "wildfire-spout-p1",
+        "index": 1,
+        "name": "Hồi huyết",
+        "description": "Active: Bản thân gắn liên kết với 1 tướng đồng minh (ít máu nhất trong phạm vi) và trong 5 giây hồi 500-1000+20% máu tối đa cùng 25% năng lượng tối đa cho cả 2. Vượt quá cự ly nhất định liên kết sẽ đứt. Bị tướng địch tấn công hoặc tấn công tướng địch, hiêu quả hồi phục chỉ còn 20% hiệu lực. Mỗi 50 giây dự trữ 1 lần, tối đa dự trữ 2 lần.",
+        "cooldown": 50
+      },
+      {
+        "passiveId": "wildfire-spout-p2",
+        "index": 2,
+        "name": "Tưởng thưởng",
+        "description": "Tăng 32-60 thuộc tính chủ đạo (1 thuộc tính chủ đạo = 1 công vật lý hoặc 2 công phép). Tăng 400-820 máu tối đa."
+      },
+      {
+        "passiveId": "wildfire-spout-p3",
+        "index": 3,
+        "name": "Cực ảnh",
+        "description": "Tăng 5% tốc đánh và 5% giảm hồi chiêu cho bản thân và đồng đội."
+      },
+      {
+        "passiveId": "wildfire-spout-p4",
+        "index": 4,
+        "name": "Hậu cần",
+        "description": "Mỗi 3 giây tăng thêm 8 điểm kinh nghiệm và tăng thêm 8 vàng cho tướng có vàng ít nhất đội. Nếu vàng rơi từ lính không được nhận, 50% số vàng đó sẽ rơi trên mặt đất. Có thể nhặt tối đa 600 vàng đồng thời có thể hút vàng trên toàn bản đồ 1 lần. Khi tích lũy đủ 600 vàng từ việc nhặt vàng sẽ mở khóa chiêu \"Cộng hưởng\", kích hoạt chủ động giúp bản thân và một tướng đồng minh nhận được rất nhiều vàng và EXP (cả trận chỉ được dùng một lần)."
+      },
+      {
+        "passiveId": "wildfire-spout-p5",
+        "index": 5,
+        "name": "Khiêm nhường",
+        "description": "Khi xung quanh có đồng đội, nếu lính và quái rừng bị tiêu diệt sẽ giúp đồng đội nhận toàn bộ vàng và kinh nghiệm còn bản thân sẽ nhận được 30%-50% vàng và kinh nghiệm (Tăng theo thời gian, đến 13 phút sẽ đạt tối đa)."
+      }
+    ]
+  }
+]
