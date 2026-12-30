@@ -1,10 +1,10 @@
-version: 0.1.3
+version: 0.1.4
 
 release:
-  date: 2026-11-19
-  time: 2026-11-29T16:09:55Z
+  date: 2026-12-30
+  time: 2026-12-30T14:50:38Z
 
 content:
-  source: Honor of Kings
-  revision: "N/A (borrowed assets, see commit a12a365b7074569939237314b3f9d92dd120b2f8)"
-  reference: N/A
+  source: Garena ID
+  revision: Patch Note 30 December 2026
+  reference: (Patch Note 30 December 2026)[https://main.aov.garena.co.id/post/patch-notes30dec26-en]
