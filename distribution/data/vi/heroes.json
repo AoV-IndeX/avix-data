@@ -9,8 +9,8 @@
       "slayer"
     ],
     "name": "Airi",
-    "assetAvatar": "heroes/avatars/Airi.webp",
-    "assetSplash": "heroes/splashes/Airi.webp"
+    "assetAvatar": "heroes/avatars/airi.webp",
+    "assetSplash": "heroes/splashes/airi.webp"
   },
   {
     "heroId": "aleister",
@@ -23,8 +23,8 @@
       "roam"
     ],
     "name": "Aleister",
-    "assetAvatar": "heroes/avatars/Aleister.webp",
-    "assetSplash": "heroes/splashes/Aleister.webp"
+    "assetAvatar": "heroes/avatars/aleister.webp",
+    "assetSplash": "heroes/splashes/aleister.webp"
   },
   {
     "heroId": "alice",
@@ -35,8 +35,8 @@
       "roam"
     ],
     "name": "Alice",
-    "assetAvatar": "heroes/avatars/Alice.webp",
-    "assetSplash": "heroes/splashes/Alice.webp"
+    "assetAvatar": "heroes/avatars/alice.webp",
+    "assetSplash": "heroes/splashes/alice.webp"
   },
   {
     "heroId": "allain",
@@ -47,8 +47,8 @@
       "slayer"
     ],
     "name": "Allain",
-    "assetAvatar": "heroes/avatars/Allain.webp",
-    "assetSplash": "heroes/splashes/Allain.webp"
+    "assetAvatar": "heroes/avatars/allain.webp",
+    "assetSplash": "heroes/splashes/allain.webp"
   },
   {
     "heroId": "amily",
@@ -60,8 +60,8 @@
       "jungle"
     ],
     "name": "Amily",
-    "assetAvatar": "heroes/avatars/Amily.webp",
-    "assetSplash": "heroes/splashes/Amily.webp"
+    "assetAvatar": "heroes/avatars/amily.webp",
+    "assetSplash": "heroes/splashes/amily.webp"
   },
   {
     "heroId": "annette",
@@ -74,8 +74,8 @@
       "mid"
     ],
     "name": "Annette",
-    "assetAvatar": "heroes/avatars/Annette.webp",
-    "assetSplash": "heroes/splashes/Annette.webp"
+    "assetAvatar": "heroes/avatars/annette.webp",
+    "assetSplash": "heroes/splashes/annette.webp"
   },
   {
     "heroId": "aoi",
@@ -86,8 +86,8 @@
       "jungle"
     ],
     "name": "Aoi",
-    "assetAvatar": "heroes/avatars/Aoi.webp",
-    "assetSplash": "heroes/splashes/Aoi.webp"
+    "assetAvatar": "heroes/avatars/aoi.webp",
+    "assetSplash": "heroes/splashes/aoi.webp"
   },
   {
     "heroId": "arduin",
@@ -99,8 +99,8 @@
       "slayer"
     ],
     "name": "Arduin",
-    "assetAvatar": "heroes/avatars/Arduin.webp",
-    "assetSplash": "heroes/splashes/Arduin.webp"
+    "assetAvatar": "heroes/avatars/arduin.webp",
+    "assetSplash": "heroes/splashes/arduin.webp"
   },
   {
     "heroId": "arthur",
@@ -112,8 +112,8 @@
       "roam"
     ],
     "name": "Arthur",
-    "assetAvatar": "heroes/avatars/Arthur.webp",
-    "assetSplash": "heroes/splashes/Arthur.webp"
+    "assetAvatar": "heroes/avatars/arthur.webp",
+    "assetSplash": "heroes/splashes/arthur.webp"
   },
   {
     "heroId": "arum",
@@ -124,8 +124,8 @@
       "roam"
     ],
     "name": "Arum",
-    "assetAvatar": "heroes/avatars/Arum.webp",
-    "assetSplash": "heroes/splashes/Arum.webp"
+    "assetAvatar": "heroes/avatars/arum.webp",
+    "assetSplash": "heroes/splashes/arum.webp"
   },
   {
     "heroId": "astrid",
@@ -137,8 +137,8 @@
       "jungle"
     ],
     "name": "Astrid",
-    "assetAvatar": "heroes/avatars/Astrid.webp",
-    "assetSplash": "heroes/splashes/Astrid.webp"
+    "assetAvatar": "heroes/avatars/astrid.webp",
+    "assetSplash": "heroes/splashes/astrid.webp"
   },
   {
     "heroId": "ata",
@@ -151,8 +151,8 @@
       "roam"
     ],
     "name": "Ata",
-    "assetAvatar": "heroes/avatars/Ata.webp",
-    "assetSplash": "heroes/splashes/Ata.webp"
+    "assetAvatar": "heroes/avatars/ata.webp",
+    "assetSplash": "heroes/splashes/ata.webp"
   },
   {
     "heroId": "aya",
@@ -164,8 +164,8 @@
       "mid"
     ],
     "name": "Aya",
-    "assetAvatar": "heroes/avatars/Aya.webp",
-    "assetSplash": "heroes/splashes/Aya.webp"
+    "assetAvatar": "heroes/avatars/aya.webp",
+    "assetSplash": "heroes/splashes/aya.webp"
   },
   {
     "heroId": "azzenka",
@@ -175,9 +175,9 @@
     "laneIds": [
       "mid"
     ],
-    "name": "Azzen'ka",
-    "assetAvatar": "heroes/avatars/Azzenka.webp",
-    "assetSplash": "heroes/splashes/Azzenka.webp"
+    "name": "Azzen'Ka",
+    "assetAvatar": "heroes/avatars/azzenka.webp",
+    "assetSplash": "heroes/splashes/azzenka.webp"
   },
   {
     "heroId": "baldum",
@@ -188,8 +188,8 @@
       "roam"
     ],
     "name": "Baldum",
-    "assetAvatar": "heroes/avatars/Baldum.webp",
-    "assetSplash": "heroes/splashes/Baldum.webp"
+    "assetAvatar": "heroes/avatars/baldum.webp",
+    "assetSplash": "heroes/splashes/baldum.webp"
   },
   {
     "heroId": "bijan",
@@ -200,8 +200,8 @@
       "slayer"
     ],
     "name": "Bijan",
-    "assetAvatar": "heroes/avatars/Bijan.webp",
-    "assetSplash": "heroes/splashes/Bijan.webp"
+    "assetAvatar": "heroes/avatars/bijan.webp",
+    "assetSplash": "heroes/splashes/bijan.webp"
   },
   {
     "heroId": "billow",
@@ -214,8 +214,8 @@
       "slayer"
     ],
     "name": "Billow",
-    "assetAvatar": "heroes/avatars/Billow.webp",
-    "assetSplash": "heroes/splashes/Billow.webp"
+    "assetAvatar": "heroes/avatars/billow.webp",
+    "assetSplash": "heroes/splashes/billow.webp"
   },
   {
     "heroId": "biron",
@@ -227,11 +227,11 @@
       "slayer"
     ],
     "name": "Biron",
-    "assetAvatar": "heroes/avatars/Biron.webp",
-    "assetSplash": "heroes/splashes/Biron.webp"
+    "assetAvatar": "heroes/avatars/biron.webp",
+    "assetSplash": "heroes/splashes/biron.webp"
   },
   {
-    "heroId": "bolt_baron",
+    "heroId": "bolt-baron",
     "roleIds": [
       "warrior",
       "mage"
@@ -241,8 +241,8 @@
       "jungle"
     ],
     "name": "Bolt Baron",
-    "assetAvatar": "heroes/avatars/Bolt_Baron.webp",
-    "assetSplash": "heroes/splashes/Bolt_Baron.webp"
+    "assetAvatar": "heroes/avatars/bolt-baron.webp",
+    "assetSplash": "heroes/splashes/bolt-baron.webp"
   },
   {
     "heroId": "bonnie",
@@ -254,8 +254,8 @@
       "roam"
     ],
     "name": "Bonnie",
-    "assetAvatar": "heroes/avatars/Bonnie.webp",
-    "assetSplash": "heroes/splashes/Bonnie.webp"
+    "assetAvatar": "heroes/avatars/bonnie.webp",
+    "assetSplash": "heroes/splashes/bonnie.webp"
   },
   {
     "heroId": "bright",
@@ -269,8 +269,8 @@
       "slayer"
     ],
     "name": "Bright",
-    "assetAvatar": "heroes/avatars/Bright.webp",
-    "assetSplash": "heroes/splashes/Bright.webp"
+    "assetAvatar": "heroes/avatars/bright.webp",
+    "assetSplash": "heroes/splashes/bright.webp"
   },
   {
     "heroId": "butterfly",
@@ -282,8 +282,8 @@
       "jungle"
     ],
     "name": "Butterfly",
-    "assetAvatar": "heroes/avatars/Butterfly.webp",
-    "assetSplash": "heroes/splashes/Butterfly.webp"
+    "assetAvatar": "heroes/avatars/butterfly.webp",
+    "assetSplash": "heroes/splashes/butterfly.webp"
   },
   {
     "heroId": "capheny",
@@ -294,8 +294,8 @@
       "dragon"
     ],
     "name": "Capheny",
-    "assetAvatar": "heroes/avatars/Capheny.webp",
-    "assetSplash": "heroes/splashes/Capheny.webp"
+    "assetAvatar": "heroes/avatars/capheny.webp",
+    "assetSplash": "heroes/splashes/capheny.webp"
   },
   {
     "heroId": "celica",
@@ -306,8 +306,8 @@
       "dragon"
     ],
     "name": "Celica",
-    "assetAvatar": "heroes/avatars/Celica.webp",
-    "assetSplash": "heroes/splashes/Celica.webp"
+    "assetAvatar": "heroes/avatars/celica.webp",
+    "assetSplash": "heroes/splashes/celica.webp"
   },
   {
     "heroId": "charlotte",
@@ -318,8 +318,8 @@
       "slayer"
     ],
     "name": "Charlotte",
-    "assetAvatar": "heroes/avatars/Charlotte.webp",
-    "assetSplash": "heroes/splashes/Charlotte.webp"
+    "assetAvatar": "heroes/avatars/charlotte.webp",
+    "assetSplash": "heroes/splashes/charlotte.webp"
   },
   {
     "heroId": "chaugnar",
@@ -331,8 +331,8 @@
       "roam"
     ],
     "name": "Chaugnar",
-    "assetAvatar": "heroes/avatars/Chaugnar.webp",
-    "assetSplash": "heroes/splashes/Chaugnar.webp"
+    "assetAvatar": "heroes/avatars/chaugnar.webp",
+    "assetSplash": "heroes/splashes/chaugnar.webp"
   },
   {
     "heroId": "cresht",
@@ -344,8 +344,8 @@
       "roam"
     ],
     "name": "Cresht",
-    "assetAvatar": "heroes/avatars/Cresht.webp",
-    "assetSplash": "heroes/splashes/Cresht.webp"
+    "assetAvatar": "heroes/avatars/cresht.webp",
+    "assetSplash": "heroes/splashes/cresht.webp"
   },
   {
     "heroId": "darcy",
@@ -356,9 +356,9 @@
       "mid",
       "jungle"
     ],
-    "name": "D'arcy",
-    "assetAvatar": "heroes/avatars/Darcy.webp",
-    "assetSplash": "heroes/splashes/Darcy.webp"
+    "name": "D'Arcy",
+    "assetAvatar": "heroes/avatars/darcy.webp",
+    "assetSplash": "heroes/splashes/darcy.webp"
   },
   {
     "heroId": "dextra",
@@ -370,8 +370,8 @@
       "slayer"
     ],
     "name": "Dextra",
-    "assetAvatar": "heroes/avatars/Dextra.webp",
-    "assetSplash": "heroes/splashes/Dextra.webp"
+    "assetAvatar": "heroes/avatars/dextra.webp",
+    "assetSplash": "heroes/splashes/dextra.webp"
   },
   {
     "heroId": "diaochan",
@@ -383,8 +383,8 @@
       "roam"
     ],
     "name": "Điêu Thuyền",
-    "assetAvatar": "heroes/avatars/Diaochan.webp",
-    "assetSplash": "heroes/splashes/Diaochan.webp"
+    "assetAvatar": "heroes/avatars/diaochan.webp",
+    "assetSplash": "heroes/splashes/diaochan.webp"
   },
   {
     "heroId": "dirak",
@@ -395,8 +395,8 @@
       "mid"
     ],
     "name": "Dirak",
-    "assetAvatar": "heroes/avatars/Dirak.webp",
-    "assetSplash": "heroes/splashes/Dirak.webp"
+    "assetAvatar": "heroes/avatars/dirak.webp",
+    "assetSplash": "heroes/splashes/dirak.webp"
   },
   {
     "heroId": "dolia",
@@ -408,8 +408,8 @@
       "mid"
     ],
     "name": "Dolia",
-    "assetAvatar": "heroes/avatars/Dolia.webp",
-    "assetSplash": "heroes/splashes/Dolia.webp"
+    "assetAvatar": "heroes/avatars/dolia.webp",
+    "assetSplash": "heroes/splashes/dolia.webp"
   },
   {
     "heroId": "dyadia",
@@ -421,8 +421,8 @@
       "roam"
     ],
     "name": "Dyadia",
-    "assetAvatar": "heroes/avatars/Dyadia.webp",
-    "assetSplash": "heroes/splashes/Dyadia.webp"
+    "assetAvatar": "heroes/avatars/dyadia.webp",
+    "assetSplash": "heroes/splashes/dyadia.webp"
   },
   {
     "heroId": "edras",
@@ -434,8 +434,8 @@
       "jungle"
     ],
     "name": "Edras",
-    "assetAvatar": "heroes/avatars/Edras.webp",
-    "assetSplash": "heroes/splashes/Edras.webp"
+    "assetAvatar": "heroes/avatars/edras.webp",
+    "assetSplash": "heroes/splashes/edras.webp"
   },
   {
     "heroId": "elandorr",
@@ -447,8 +447,8 @@
       "dragon"
     ],
     "name": "Eland'orr",
-    "assetAvatar": "heroes/avatars/Elandorr.webp",
-    "assetSplash": "heroes/splashes/Elandorr.webp"
+    "assetAvatar": "heroes/avatars/elandorr.webp",
+    "assetSplash": "heroes/splashes/elandorr.webp"
   },
   {
     "heroId": "elsu",
@@ -459,8 +459,8 @@
       "dragon"
     ],
     "name": "Elsu",
-    "assetAvatar": "heroes/avatars/Elsu.webp",
-    "assetSplash": "heroes/splashes/Elsu.webp"
+    "assetAvatar": "heroes/avatars/elsu.webp",
+    "assetSplash": "heroes/splashes/elsu.webp"
   },
   {
     "heroId": "enzo",
@@ -472,8 +472,8 @@
       "jungle"
     ],
     "name": "Enzo",
-    "assetAvatar": "heroes/avatars/Enzo.webp",
-    "assetSplash": "heroes/splashes/Enzo.webp"
+    "assetAvatar": "heroes/avatars/enzo.webp",
+    "assetSplash": "heroes/splashes/enzo.webp"
   },
   {
     "heroId": "erin",
@@ -486,8 +486,8 @@
       "mid"
     ],
     "name": "Erin",
-    "assetAvatar": "heroes/avatars/Erin.webp",
-    "assetSplash": "heroes/splashes/Erin.webp"
+    "assetAvatar": "heroes/avatars/erin.webp",
+    "assetSplash": "heroes/splashes/erin.webp"
   },
   {
     "heroId": "errol",
@@ -499,8 +499,8 @@
       "slayer"
     ],
     "name": "Errol",
-    "assetAvatar": "heroes/avatars/Errol.webp",
-    "assetSplash": "heroes/splashes/Errol.webp"
+    "assetAvatar": "heroes/avatars/errol.webp",
+    "assetSplash": "heroes/splashes/errol.webp"
   },
   {
     "heroId": "evita",
@@ -511,8 +511,8 @@
       "mid"
     ],
     "name": "Evita",
-    "assetAvatar": "heroes/avatars/Evita.webp",
-    "assetSplash": "heroes/splashes/Evita.webp"
+    "assetAvatar": "heroes/avatars/evita.webp",
+    "assetSplash": "heroes/splashes/evita.webp"
   },
   {
     "heroId": "fennik",
@@ -524,8 +524,8 @@
       "jungle"
     ],
     "name": "Fennik",
-    "assetAvatar": "heroes/avatars/Fennik.webp",
-    "assetSplash": "heroes/splashes/Fennik.webp"
+    "assetAvatar": "heroes/avatars/fennik.webp",
+    "assetSplash": "heroes/splashes/fennik.webp"
   },
   {
     "heroId": "florentino",
@@ -536,8 +536,8 @@
       "slayer"
     ],
     "name": "Florentino",
-    "assetAvatar": "heroes/avatars/Florentino.webp",
-    "assetSplash": "heroes/splashes/Florentino.webp"
+    "assetAvatar": "heroes/avatars/florentino.webp",
+    "assetSplash": "heroes/splashes/florentino.webp"
   },
   {
     "heroId": "flowborn_mage",
@@ -548,8 +548,8 @@
       "mid"
     ],
     "name": "Flowborn (Pháp Sư)",
-    "assetAvatar": "heroes/avatars/Flowborn_Mage.webp",
-    "assetSplash": "heroes/splashes/Flowborn_Mage.webp"
+    "assetAvatar": "heroes/avatars/flowborn_mage.webp",
+    "assetSplash": "heroes/splashes/flowborn_mage.webp"
   },
   {
     "heroId": "flowborn_marksman",
@@ -560,8 +560,8 @@
       "dragon"
     ],
     "name": "Flowborn (Xạ Thủ)",
-    "assetAvatar": "heroes/avatars/Flowborn_Marksman.webp",
-    "assetSplash": "heroes/splashes/Flowborn_Marksman.webp"
+    "assetAvatar": "heroes/avatars/flowborn_marksman.webp",
+    "assetSplash": "heroes/splashes/flowborn_marksman.webp"
   },
   {
     "heroId": "gildur",
@@ -574,8 +574,8 @@
       "roam"
     ],
     "name": "Gildur",
-    "assetAvatar": "heroes/avatars/Gildur.webp",
-    "assetSplash": "heroes/splashes/Gildur.webp"
+    "assetAvatar": "heroes/avatars/gildur.webp",
+    "assetSplash": "heroes/splashes/gildur.webp"
   },
   {
     "heroId": "goverra",
@@ -586,8 +586,8 @@
       "mid"
     ],
     "name": "Goverra",
-    "assetAvatar": "heroes/avatars/Goverra.webp",
-    "assetSplash": "heroes/splashes/Goverra.webp"
+    "assetAvatar": "heroes/avatars/goverra.webp",
+    "assetSplash": "heroes/splashes/goverra.webp"
   },
   {
     "heroId": "grakk",
@@ -599,8 +599,8 @@
       "roam"
     ],
     "name": "Grakk",
-    "assetAvatar": "heroes/avatars/Grakk.webp",
-    "assetSplash": "heroes/splashes/Grakk.webp"
+    "assetAvatar": "heroes/avatars/grakk.webp",
+    "assetSplash": "heroes/splashes/grakk.webp"
   },
   {
     "heroId": "hayate",
@@ -611,8 +611,8 @@
       "dragon"
     ],
     "name": "Hayate",
-    "assetAvatar": "heroes/avatars/Hayate.webp",
-    "assetSplash": "heroes/splashes/Hayate.webp"
+    "assetAvatar": "heroes/avatars/hayate.webp",
+    "assetSplash": "heroes/splashes/hayate.webp"
   },
   {
     "heroId": "heino",
@@ -625,8 +625,8 @@
       "slayer"
     ],
     "name": "Heino",
-    "assetAvatar": "heroes/avatars/Heino.webp",
-    "assetSplash": "heroes/splashes/Heino.webp"
+    "assetAvatar": "heroes/avatars/heino.webp",
+    "assetSplash": "heroes/splashes/heino.webp"
   },
   {
     "heroId": "helen",
@@ -637,8 +637,8 @@
       "roam"
     ],
     "name": "Helen",
-    "assetAvatar": "heroes/avatars/Helen.webp",
-    "assetSplash": "heroes/splashes/Helen.webp"
+    "assetAvatar": "heroes/avatars/helen.webp",
+    "assetSplash": "heroes/splashes/helen.webp"
   },
   {
     "heroId": "iggy",
@@ -649,8 +649,8 @@
       "mid"
     ],
     "name": "Iggy",
-    "assetAvatar": "heroes/avatars/Iggy.webp",
-    "assetSplash": "heroes/splashes/Iggy.webp"
+    "assetAvatar": "heroes/avatars/iggy.webp",
+    "assetSplash": "heroes/splashes/iggy.webp"
   },
   {
     "heroId": "ignis",
@@ -661,8 +661,8 @@
       "mid"
     ],
     "name": "Ignis",
-    "assetAvatar": "heroes/avatars/Ignis.webp",
-    "assetSplash": "heroes/splashes/Ignis.webp"
+    "assetAvatar": "heroes/avatars/ignis.webp",
+    "assetSplash": "heroes/splashes/ignis.webp"
   },
   {
     "heroId": "ilumia",
@@ -673,8 +673,8 @@
       "mid"
     ],
     "name": "Ilumia",
-    "assetAvatar": "heroes/avatars/Ilumia.webp",
-    "assetSplash": "heroes/splashes/Ilumia.webp"
+    "assetAvatar": "heroes/avatars/ilumia.webp",
+    "assetSplash": "heroes/splashes/ilumia.webp"
   },
   {
     "heroId": "ishar",
@@ -685,8 +685,8 @@
       "mid"
     ],
     "name": "Ishar",
-    "assetAvatar": "heroes/avatars/Ishar.webp",
-    "assetSplash": "heroes/splashes/Ishar.webp"
+    "assetAvatar": "heroes/avatars/ishar.webp",
+    "assetSplash": "heroes/splashes/ishar.webp"
   },
   {
     "heroId": "jinna",
@@ -697,8 +697,8 @@
       "mid"
     ],
     "name": "Jinna",
-    "assetAvatar": "heroes/avatars/Jinna.webp",
-    "assetSplash": "heroes/splashes/Jinna.webp"
+    "assetAvatar": "heroes/avatars/jinna.webp",
+    "assetSplash": "heroes/splashes/jinna.webp"
   },
   {
     "heroId": "kahlii",
@@ -709,8 +709,8 @@
       "mid"
     ],
     "name": "Kahlii",
-    "assetAvatar": "heroes/avatars/Kahlii.webp",
-    "assetSplash": "heroes/splashes/Kahlii.webp"
+    "assetAvatar": "heroes/avatars/kahlii.webp",
+    "assetSplash": "heroes/splashes/kahlii.webp"
   },
   {
     "heroId": "kaine",
@@ -723,8 +723,8 @@
       "roam"
     ],
     "name": "Kaine",
-    "assetAvatar": "heroes/avatars/Kaine.webp",
-    "assetSplash": "heroes/splashes/Kaine.webp"
+    "assetAvatar": "heroes/avatars/kaine.webp",
+    "assetSplash": "heroes/splashes/kaine.webp"
   },
   {
     "heroId": "keera",
@@ -735,8 +735,8 @@
       "jungle"
     ],
     "name": "Keera",
-    "assetAvatar": "heroes/avatars/Keera.webp",
-    "assetSplash": "heroes/splashes/Keera.webp"
+    "assetAvatar": "heroes/avatars/keera.webp",
+    "assetSplash": "heroes/splashes/keera.webp"
   },
   {
     "heroId": "kilgroth",
@@ -748,8 +748,8 @@
       "jungle"
     ],
     "name": "Kil'groth",
-    "assetAvatar": "heroes/avatars/Kilgroth.webp",
-    "assetSplash": "heroes/splashes/Kilgroth.webp"
+    "assetAvatar": "heroes/avatars/kilgroth.webp",
+    "assetSplash": "heroes/splashes/kilgroth.webp"
   },
   {
     "heroId": "kriknak",
@@ -760,8 +760,8 @@
       "jungle"
     ],
     "name": "Kriknak",
-    "assetAvatar": "heroes/avatars/Kriknak.webp",
-    "assetSplash": "heroes/splashes/Kriknak.webp"
+    "assetAvatar": "heroes/avatars/kriknak.webp",
+    "assetSplash": "heroes/splashes/kriknak.webp"
   },
   {
     "heroId": "krixi",
@@ -772,8 +772,8 @@
       "mid"
     ],
     "name": "Krixi",
-    "assetAvatar": "heroes/avatars/Krixi.webp",
-    "assetSplash": "heroes/splashes/Krixi.webp"
+    "assetAvatar": "heroes/avatars/krixi.webp",
+    "assetSplash": "heroes/splashes/krixi.webp"
   },
   {
     "heroId": "krizzix",
@@ -784,8 +784,8 @@
       "roam"
     ],
     "name": "Krizzix",
-    "assetAvatar": "heroes/avatars/Krizzix.webp",
-    "assetSplash": "heroes/splashes/Krizzix.webp"
+    "assetAvatar": "heroes/avatars/krizzix.webp",
+    "assetSplash": "heroes/splashes/krizzix.webp"
   },
   {
     "heroId": "lauriel",
@@ -796,8 +796,8 @@
       "mid"
     ],
     "name": "Lauriel",
-    "assetAvatar": "heroes/avatars/Lauriel.webp",
-    "assetSplash": "heroes/splashes/Lauriel.webp"
+    "assetAvatar": "heroes/avatars/lauriel.webp",
+    "assetSplash": "heroes/splashes/lauriel.webp"
   },
   {
     "heroId": "laville",
@@ -808,8 +808,8 @@
       "dragon"
     ],
     "name": "Laville",
-    "assetAvatar": "heroes/avatars/Laville.webp",
-    "assetSplash": "heroes/splashes/Laville.webp"
+    "assetAvatar": "heroes/avatars/laville.webp",
+    "assetSplash": "heroes/splashes/laville.webp"
   },
   {
     "heroId": "liliana",
@@ -821,8 +821,8 @@
       "mid"
     ],
     "name": "Liliana",
-    "assetAvatar": "heroes/avatars/Liliana.webp",
-    "assetSplash": "heroes/splashes/Liliana.webp"
+    "assetAvatar": "heroes/avatars/liliana.webp",
+    "assetSplash": "heroes/splashes/liliana.webp"
   },
   {
     "heroId": "lindis",
@@ -834,8 +834,8 @@
       "jungle"
     ],
     "name": "Lindis",
-    "assetAvatar": "heroes/avatars/Lindis.webp",
-    "assetSplash": "heroes/splashes/Lindis.webp"
+    "assetAvatar": "heroes/avatars/lindis.webp",
+    "assetSplash": "heroes/splashes/lindis.webp"
   },
   {
     "heroId": "lorion",
@@ -846,8 +846,8 @@
       "mid"
     ],
     "name": "Lorion",
-    "assetAvatar": "heroes/avatars/Lorion.webp",
-    "assetSplash": "heroes/splashes/Lorion.webp"
+    "assetAvatar": "heroes/avatars/lorion.webp",
+    "assetSplash": "heroes/splashes/lorion.webp"
   },
   {
     "heroId": "lubu",
@@ -859,8 +859,8 @@
       "jungle"
     ],
     "name": "Lubu",
-    "assetAvatar": "heroes/avatars/Lubu.webp",
-    "assetSplash": "heroes/splashes/Lubu.webp"
+    "assetAvatar": "heroes/avatars/lubu.webp",
+    "assetSplash": "heroes/splashes/lubu.webp"
   },
   {
     "heroId": "lumburr",
@@ -872,8 +872,8 @@
       "roam"
     ],
     "name": "Lumburr",
-    "assetAvatar": "heroes/avatars/Lumburr.webp",
-    "assetSplash": "heroes/splashes/Lumburr.webp"
+    "assetAvatar": "heroes/avatars/lumburr.webp",
+    "assetSplash": "heroes/splashes/lumburr.webp"
   },
   {
     "heroId": "maloch",
@@ -886,8 +886,8 @@
       "roam"
     ],
     "name": "Maloch",
-    "assetAvatar": "heroes/avatars/Maloch.webp",
-    "assetSplash": "heroes/splashes/Maloch.webp"
+    "assetAvatar": "heroes/avatars/maloch.webp",
+    "assetSplash": "heroes/splashes/maloch.webp"
   },
   {
     "heroId": "marja",
@@ -900,8 +900,8 @@
       "jungle"
     ],
     "name": "Marja",
-    "assetAvatar": "heroes/avatars/Marja.webp",
-    "assetSplash": "heroes/splashes/Marja.webp"
+    "assetAvatar": "heroes/avatars/marja.webp",
+    "assetSplash": "heroes/splashes/marja.webp"
   },
   {
     "heroId": "max",
@@ -915,8 +915,8 @@
       "roam"
     ],
     "name": "Max",
-    "assetAvatar": "heroes/avatars/Max.webp",
-    "assetSplash": "heroes/splashes/Max.webp"
+    "assetAvatar": "heroes/avatars/max.webp",
+    "assetSplash": "heroes/splashes/max.webp"
   },
   {
     "heroId": "mganga",
@@ -927,8 +927,8 @@
       "mid"
     ],
     "name": "Mganga",
-    "assetAvatar": "heroes/avatars/Mganga.webp",
-    "assetSplash": "heroes/splashes/Mganga.webp"
+    "assetAvatar": "heroes/avatars/mganga.webp",
+    "assetSplash": "heroes/splashes/mganga.webp"
   },
   {
     "heroId": "mina",
@@ -940,8 +940,8 @@
       "roam"
     ],
     "name": "Mina",
-    "assetAvatar": "heroes/avatars/Mina.webp",
-    "assetSplash": "heroes/splashes/Mina.webp"
+    "assetAvatar": "heroes/avatars/mina.webp",
+    "assetSplash": "heroes/splashes/mina.webp"
   },
   {
     "heroId": "ming",
@@ -952,8 +952,8 @@
       "roam"
     ],
     "name": "Ming",
-    "assetAvatar": "heroes/avatars/Ming.webp",
-    "assetSplash": "heroes/splashes/Ming.webp"
+    "assetAvatar": "heroes/avatars/ming.webp",
+    "assetSplash": "heroes/splashes/ming.webp"
   },
   {
     "heroId": "moren",
@@ -964,8 +964,8 @@
       "dragon"
     ],
     "name": "Moren",
-    "assetAvatar": "heroes/avatars/Moren.webp",
-    "assetSplash": "heroes/splashes/Moren.webp"
+    "assetAvatar": "heroes/avatars/moren.webp",
+    "assetSplash": "heroes/splashes/moren.webp"
   },
   {
     "heroId": "murad",
@@ -978,8 +978,8 @@
       "jungle"
     ],
     "name": "Murad",
-    "assetAvatar": "heroes/avatars/Murad.webp",
-    "assetSplash": "heroes/splashes/Murad.webp"
+    "assetAvatar": "heroes/avatars/murad.webp",
+    "assetSplash": "heroes/splashes/murad.webp"
   },
   {
     "heroId": "nakroth",
@@ -990,8 +990,8 @@
       "jungle"
     ],
     "name": "Nakroth",
-    "assetAvatar": "heroes/avatars/Nakroth.webp",
-    "assetSplash": "heroes/splashes/Nakroth.webp"
+    "assetAvatar": "heroes/avatars/nakroth.webp",
+    "assetSplash": "heroes/splashes/nakroth.webp"
   },
   {
     "heroId": "natalya",
@@ -1002,8 +1002,8 @@
       "mid"
     ],
     "name": "Natalya",
-    "assetAvatar": "heroes/avatars/Natalya.webp",
-    "assetSplash": "heroes/splashes/Natalya.webp"
+    "assetAvatar": "heroes/avatars/natalya.webp",
+    "assetSplash": "heroes/splashes/natalya.webp"
   },
   {
     "heroId": "omega",
@@ -1015,8 +1015,8 @@
       "roam"
     ],
     "name": "Omega",
-    "assetAvatar": "heroes/avatars/Omega.webp",
-    "assetSplash": "heroes/splashes/Omega.webp"
+    "assetAvatar": "heroes/avatars/omega.webp",
+    "assetSplash": "heroes/splashes/omega.webp"
   },
   {
     "heroId": "omen",
@@ -1028,8 +1028,8 @@
       "roam"
     ],
     "name": "Omen",
-    "assetAvatar": "heroes/avatars/Omen.webp",
-    "assetSplash": "heroes/splashes/Omen.webp"
+    "assetAvatar": "heroes/avatars/omen.webp",
+    "assetSplash": "heroes/splashes/omen.webp"
   },
   {
     "heroId": "ormarr",
@@ -1040,8 +1040,20 @@
       "roam"
     ],
     "name": "Ormarr",
-    "assetAvatar": "heroes/avatars/Ormarr.webp",
-    "assetSplash": "heroes/splashes/Ormarr.webp"
+    "assetAvatar": "heroes/avatars/ormarr.webp",
+    "assetSplash": "heroes/splashes/ormarr.webp"
+  },
+  {
+    "heroId": "oswin",
+    "roleIds": [
+      "assassin"
+    ],
+    "laneIds": [
+      "jungle"
+    ],
+    "name": "Oswin",
+    "assetAvatar": "heroes/avatars/oswin.webp",
+    "assetSplash": "heroes/splashes/oswin.webp"
   },
   {
     "heroId": "paine",
@@ -1052,8 +1064,8 @@
       "jungle"
     ],
     "name": "Paine",
-    "assetAvatar": "heroes/avatars/Paine.webp",
-    "assetSplash": "heroes/splashes/Paine.webp"
+    "assetAvatar": "heroes/avatars/paine.webp",
+    "assetSplash": "heroes/splashes/paine.webp"
   },
   {
     "heroId": "preyta",
@@ -1064,8 +1076,8 @@
       "mid"
     ],
     "name": "Preyta",
-    "assetAvatar": "heroes/avatars/Preyta.webp",
-    "assetSplash": "heroes/splashes/Preyta.webp"
+    "assetAvatar": "heroes/avatars/preyta.webp",
+    "assetSplash": "heroes/splashes/preyta.webp"
   },
   {
     "heroId": "qi",
@@ -1077,8 +1089,8 @@
       "slayer"
     ],
     "name": "Qi",
-    "assetAvatar": "heroes/avatars/Qi.webp",
-    "assetSplash": "heroes/splashes/Qi.webp"
+    "assetAvatar": "heroes/avatars/qi.webp",
+    "assetSplash": "heroes/splashes/qi.webp"
   },
   {
     "heroId": "quillen",
@@ -1089,8 +1101,8 @@
       "jungle"
     ],
     "name": "Quillen",
-    "assetAvatar": "heroes/avatars/Quillen.webp",
-    "assetSplash": "heroes/splashes/Quillen.webp"
+    "assetAvatar": "heroes/avatars/quillen.webp",
+    "assetSplash": "heroes/splashes/quillen.webp"
   },
   {
     "heroId": "raz",
@@ -1102,8 +1114,8 @@
       "mid"
     ],
     "name": "Raz",
-    "assetAvatar": "heroes/avatars/Raz.webp",
-    "assetSplash": "heroes/splashes/Raz.webp"
+    "assetAvatar": "heroes/avatars/raz.webp",
+    "assetSplash": "heroes/splashes/raz.webp"
   },
   {
     "heroId": "richter",
@@ -1115,8 +1127,8 @@
       "roam"
     ],
     "name": "Richter",
-    "assetAvatar": "heroes/avatars/Richter.webp",
-    "assetSplash": "heroes/splashes/Richter.webp"
+    "assetAvatar": "heroes/avatars/richter.webp",
+    "assetSplash": "heroes/splashes/richter.webp"
   },
   {
     "heroId": "rouie",
@@ -1129,8 +1141,8 @@
       "roam"
     ],
     "name": "Rouie",
-    "assetAvatar": "heroes/avatars/Rouie.webp",
-    "assetSplash": "heroes/splashes/Rouie.webp"
+    "assetAvatar": "heroes/avatars/rouie.webp",
+    "assetSplash": "heroes/splashes/rouie.webp"
   },
   {
     "heroId": "rourke",
@@ -1142,8 +1154,8 @@
       "jungle"
     ],
     "name": "Rourke",
-    "assetAvatar": "heroes/avatars/Rourke.webp",
-    "assetSplash": "heroes/splashes/Rourke.webp"
+    "assetAvatar": "heroes/avatars/rourke.webp",
+    "assetSplash": "heroes/splashes/rourke.webp"
   },
   {
     "heroId": "roxie",
@@ -1156,8 +1168,8 @@
       "slayer"
     ],
     "name": "Roxie",
-    "assetAvatar": "heroes/avatars/Roxie.webp",
-    "assetSplash": "heroes/splashes/Roxie.webp"
+    "assetAvatar": "heroes/avatars/roxie.webp",
+    "assetSplash": "heroes/splashes/roxie.webp"
   },
   {
     "heroId": "ryoma",
@@ -1170,8 +1182,8 @@
       "jungle"
     ],
     "name": "Ryoma",
-    "assetAvatar": "heroes/avatars/Ryoma.webp",
-    "assetSplash": "heroes/splashes/Ryoma.webp"
+    "assetAvatar": "heroes/avatars/ryoma.webp",
+    "assetSplash": "heroes/splashes/ryoma.webp"
   },
   {
     "heroId": "sephera",
@@ -1184,8 +1196,8 @@
       "roam"
     ],
     "name": "Sephera",
-    "assetAvatar": "heroes/avatars/Sephera.webp",
-    "assetSplash": "heroes/splashes/Sephera.webp"
+    "assetAvatar": "heroes/avatars/sephera.webp",
+    "assetSplash": "heroes/splashes/sephera.webp"
   },
   {
     "heroId": "sinestrea",
@@ -1196,8 +1208,8 @@
       "jungle"
     ],
     "name": "Sinestrea",
-    "assetAvatar": "heroes/avatars/Sinestrea.webp",
-    "assetSplash": "heroes/splashes/Sinestrea.webp"
+    "assetAvatar": "heroes/avatars/sinestrea.webp",
+    "assetSplash": "heroes/splashes/sinestrea.webp"
   },
   {
     "heroId": "skud",
@@ -1209,8 +1221,8 @@
       "slayer"
     ],
     "name": "Skud",
-    "assetAvatar": "heroes/avatars/Skud.webp",
-    "assetSplash": "heroes/splashes/Skud.webp"
+    "assetAvatar": "heroes/avatars/skud.webp",
+    "assetSplash": "heroes/splashes/skud.webp"
   },
   {
     "heroId": "slimz",
@@ -1221,8 +1233,8 @@
       "dragon"
     ],
     "name": "Slimz",
-    "assetAvatar": "heroes/avatars/Slimz.webp",
-    "assetSplash": "heroes/splashes/Slimz.webp"
+    "assetAvatar": "heroes/avatars/slimz.webp",
+    "assetSplash": "heroes/splashes/slimz.webp"
   },
   {
     "heroId": "stuart",
@@ -1233,8 +1245,8 @@
       "dragon"
     ],
     "name": "Stuart",
-    "assetAvatar": "heroes/avatars/Stuart.webp",
-    "assetSplash": "heroes/splashes/Stuart.webp"
+    "assetAvatar": "heroes/avatars/stuart.webp",
+    "assetSplash": "heroes/splashes/stuart.webp"
   },
   {
     "heroId": "superman",
@@ -1246,8 +1258,8 @@
       "roam"
     ],
     "name": "Superman",
-    "assetAvatar": "heroes/avatars/Superman.webp",
-    "assetSplash": "heroes/splashes/Superman.webp"
+    "assetAvatar": "heroes/avatars/superman.webp",
+    "assetSplash": "heroes/splashes/superman.webp"
   },
   {
     "heroId": "taara",
@@ -1261,8 +1273,8 @@
       "roam"
     ],
     "name": "Taara",
-    "assetAvatar": "heroes/avatars/Taara.webp",
-    "assetSplash": "heroes/splashes/Taara.webp"
+    "assetAvatar": "heroes/avatars/taara.webp",
+    "assetSplash": "heroes/splashes/taara.webp"
   },
   {
     "heroId": "tachi",
@@ -1274,8 +1286,8 @@
       "slayer"
     ],
     "name": "Tachi",
-    "assetAvatar": "heroes/avatars/Tachi.webp",
-    "assetSplash": "heroes/splashes/Tachi.webp"
+    "assetAvatar": "heroes/avatars/tachi.webp",
+    "assetSplash": "heroes/splashes/tachi.webp"
   },
   {
     "heroId": "tamyn",
@@ -1287,8 +1299,8 @@
       "slayer"
     ],
     "name": "Tamyn",
-    "assetAvatar": "heroes/avatars/Tamyn.webp",
-    "assetSplash": "heroes/splashes/Tamyn.webp"
+    "assetAvatar": "heroes/avatars/tamyn.webp",
+    "assetSplash": "heroes/splashes/tamyn.webp"
   },
   {
     "heroId": "teemee",
@@ -1300,8 +1312,8 @@
       "roam"
     ],
     "name": "Teemee",
-    "assetAvatar": "heroes/avatars/Teemee.webp",
-    "assetSplash": "heroes/splashes/Teemee.webp"
+    "assetAvatar": "heroes/avatars/teemee.webp",
+    "assetSplash": "heroes/splashes/teemee.webp"
   },
   {
     "heroId": "telannas",
@@ -1312,8 +1324,8 @@
       "dragon"
     ],
     "name": "Tel'annas",
-    "assetAvatar": "heroes/avatars/Telannas.webp",
-    "assetSplash": "heroes/splashes/Telannas.webp"
+    "assetAvatar": "heroes/avatars/telannas.webp",
+    "assetSplash": "heroes/splashes/telannas.webp"
   },
   {
     "heroId": "terri",
@@ -1324,8 +1336,8 @@
       "dragon"
     ],
     "name": "Terri",
-    "assetAvatar": "heroes/avatars/Terri.webp",
-    "assetSplash": "heroes/splashes/Terri.webp"
+    "assetAvatar": "heroes/avatars/terri.webp",
+    "assetSplash": "heroes/splashes/terri.webp"
   },
   {
     "heroId": "thane",
@@ -1336,11 +1348,11 @@
       "roam"
     ],
     "name": "Thane",
-    "assetAvatar": "heroes/avatars/Thane.webp",
-    "assetSplash": "heroes/splashes/Thane.webp"
+    "assetAvatar": "heroes/avatars/thane.webp",
+    "assetSplash": "heroes/splashes/thane.webp"
   },
   {
-    "heroId": "the_flash",
+    "heroId": "the-flash",
     "roleIds": [
       "assassin",
       "mage"
@@ -1350,8 +1362,8 @@
       "slayer"
     ],
     "name": "The Flash",
-    "assetAvatar": "heroes/avatars/The_Flash.webp",
-    "assetSplash": "heroes/splashes/The_Flash.webp"
+    "assetAvatar": "heroes/avatars/the-flash.webp",
+    "assetSplash": "heroes/splashes/the-flash.webp"
   },
   {
     "heroId": "thorne",
@@ -1362,8 +1374,8 @@
       "dragon"
     ],
     "name": "Thorne",
-    "assetAvatar": "heroes/avatars/Thorne.webp",
-    "assetSplash": "heroes/splashes/Thorne.webp"
+    "assetAvatar": "heroes/avatars/thorne.webp",
+    "assetSplash": "heroes/splashes/thorne.webp"
   },
   {
     "heroId": "toro",
@@ -1375,8 +1387,8 @@
       "roam"
     ],
     "name": "Toro",
-    "assetAvatar": "heroes/avatars/Toro.webp",
-    "assetSplash": "heroes/splashes/Toro.webp"
+    "assetAvatar": "heroes/avatars/toro.webp",
+    "assetSplash": "heroes/splashes/toro.webp"
   },
   {
     "heroId": "tulen",
@@ -1388,8 +1400,8 @@
       "jungle"
     ],
     "name": "Tulen",
-    "assetAvatar": "heroes/avatars/Tulen.webp",
-    "assetSplash": "heroes/splashes/Tulen.webp"
+    "assetAvatar": "heroes/avatars/tulen.webp",
+    "assetSplash": "heroes/splashes/tulen.webp"
   },
   {
     "heroId": "valhein",
@@ -1400,8 +1412,8 @@
       "dragon"
     ],
     "name": "Valhein",
-    "assetAvatar": "heroes/avatars/Valhein.webp",
-    "assetSplash": "heroes/splashes/Valhein.webp"
+    "assetAvatar": "heroes/avatars/valhein.webp",
+    "assetSplash": "heroes/splashes/valhein.webp"
   },
   {
     "heroId": "veera",
@@ -1412,8 +1424,8 @@
       "mid"
     ],
     "name": "Veera",
-    "assetAvatar": "heroes/avatars/Veera.webp",
-    "assetSplash": "heroes/splashes/Veera.webp"
+    "assetAvatar": "heroes/avatars/veera.webp",
+    "assetSplash": "heroes/splashes/veera.webp"
   },
   {
     "heroId": "veres",
@@ -1425,8 +1437,8 @@
       "jungle"
     ],
     "name": "Veres",
-    "assetAvatar": "heroes/avatars/Veres.webp",
-    "assetSplash": "heroes/splashes/Veres.webp"
+    "assetAvatar": "heroes/avatars/veres.webp",
+    "assetSplash": "heroes/splashes/veres.webp"
   },
   {
     "heroId": "violet",
@@ -1437,8 +1449,8 @@
       "dragon"
     ],
     "name": "Violet",
-    "assetAvatar": "heroes/avatars/Violet.webp",
-    "assetSplash": "heroes/splashes/Violet.webp"
+    "assetAvatar": "heroes/avatars/violet.webp",
+    "assetSplash": "heroes/splashes/violet.webp"
   },
   {
     "heroId": "volkath",
@@ -1451,8 +1463,8 @@
       "jungle"
     ],
     "name": "Volkath",
-    "assetAvatar": "heroes/avatars/Volkath.webp",
-    "assetSplash": "heroes/splashes/Volkath.webp"
+    "assetAvatar": "heroes/avatars/volkath.webp",
+    "assetSplash": "heroes/splashes/volkath.webp"
   },
   {
     "heroId": "wiro",
@@ -1465,8 +1477,8 @@
       "slayer"
     ],
     "name": "Wiro",
-    "assetAvatar": "heroes/avatars/Wiro.webp",
-    "assetSplash": "heroes/splashes/Wiro.webp"
+    "assetAvatar": "heroes/avatars/wiro.webp",
+    "assetSplash": "heroes/splashes/wiro.webp"
   },
   {
     "heroId": "wisp",
@@ -1477,11 +1489,11 @@
       "dragon"
     ],
     "name": "Wisp",
-    "assetAvatar": "heroes/avatars/Wisp.webp",
-    "assetSplash": "heroes/splashes/Wisp.webp"
+    "assetAvatar": "heroes/avatars/wisp.webp",
+    "assetSplash": "heroes/splashes/wisp.webp"
   },
   {
-    "heroId": "wonderwoman",
+    "heroId": "wonder-woman",
     "roleIds": [
       "warrior"
     ],
@@ -1491,8 +1503,8 @@
       "roam"
     ],
     "name": "Wonder Woman",
-    "assetAvatar": "heroes/avatars/Wonderwoman.webp",
-    "assetSplash": "heroes/splashes/Wonderwoman.webp"
+    "assetAvatar": "heroes/avatars/wonder-woman.webp",
+    "assetSplash": "heroes/splashes/wonder-woman.webp"
   },
   {
     "heroId": "wukong",
@@ -1505,8 +1517,8 @@
       "slayer"
     ],
     "name": "Ngộ Không",
-    "assetAvatar": "heroes/avatars/Wukong.webp",
-    "assetSplash": "heroes/splashes/Wukong.webp"
+    "assetAvatar": "heroes/avatars/wukong.webp",
+    "assetSplash": "heroes/splashes/wukong.webp"
   },
   {
     "heroId": "xeniel",
@@ -1519,8 +1531,8 @@
       "slayer"
     ],
     "name": "Xeniel",
-    "assetAvatar": "heroes/avatars/Xeniel.webp",
-    "assetSplash": "heroes/splashes/Xeniel.webp"
+    "assetAvatar": "heroes/avatars/xeniel.webp",
+    "assetSplash": "heroes/splashes/xeniel.webp"
   },
   {
     "heroId": "yan",
@@ -1532,8 +1544,8 @@
       "slayer"
     ],
     "name": "Yan",
-    "assetAvatar": "heroes/avatars/Yan.webp",
-    "assetSplash": "heroes/splashes/Yan.webp"
+    "assetAvatar": "heroes/avatars/yan.webp",
+    "assetSplash": "heroes/splashes/yan.webp"
   },
   {
     "heroId": "ybneth",
@@ -1544,8 +1556,8 @@
       "roam"
     ],
     "name": "Y'bneth",
-    "assetAvatar": "heroes/avatars/Ybneth.webp",
-    "assetSplash": "heroes/splashes/Ybneth.webp"
+    "assetAvatar": "heroes/avatars/ybneth.webp",
+    "assetSplash": "heroes/splashes/ybneth.webp"
   },
   {
     "heroId": "yena",
@@ -1556,8 +1568,8 @@
       "slayer"
     ],
     "name": "Yena",
-    "assetAvatar": "heroes/avatars/Yena.webp",
-    "assetSplash": "heroes/splashes/Yena.webp"
+    "assetAvatar": "heroes/avatars/yena.webp",
+    "assetSplash": "heroes/splashes/yena.webp"
   },
   {
     "heroId": "yorn",
@@ -1568,8 +1580,8 @@
       "dragon"
     ],
     "name": "Yorn",
-    "assetAvatar": "heroes/avatars/Yorn.webp",
-    "assetSplash": "heroes/splashes/Yorn.webp"
+    "assetAvatar": "heroes/avatars/yorn.webp",
+    "assetSplash": "heroes/splashes/yorn.webp"
   },
   {
     "heroId": "yue",
@@ -1580,8 +1592,8 @@
       "mid"
     ],
     "name": "Yue",
-    "assetAvatar": "heroes/avatars/Yue.webp",
-    "assetSplash": "heroes/splashes/Yue.webp"
+    "assetAvatar": "heroes/avatars/yue.webp",
+    "assetSplash": "heroes/splashes/yue.webp"
   },
   {
     "heroId": "zanis",
@@ -1593,8 +1605,8 @@
       "jungle"
     ],
     "name": "Triệu Vân",
-    "assetAvatar": "heroes/avatars/Zanis.webp",
-    "assetSplash": "heroes/splashes/Zanis.webp"
+    "assetAvatar": "heroes/avatars/zanis.webp",
+    "assetSplash": "heroes/splashes/zanis.webp"
   },
   {
     "heroId": "zata",
@@ -1606,8 +1618,8 @@
       "mid"
     ],
     "name": "Zata",
-    "assetAvatar": "heroes/avatars/Zata.webp",
-    "assetSplash": "heroes/splashes/Zata.webp"
+    "assetAvatar": "heroes/avatars/zata.webp",
+    "assetSplash": "heroes/splashes/zata.webp"
   },
   {
     "heroId": "zephys",
@@ -1619,8 +1631,8 @@
       "jungle"
     ],
     "name": "Zephys",
-    "assetAvatar": "heroes/avatars/Zephys.webp",
-    "assetSplash": "heroes/splashes/Zephys.webp"
+    "assetAvatar": "heroes/avatars/zephys.webp",
+    "assetSplash": "heroes/splashes/zephys.webp"
   },
   {
     "heroId": "zill",
@@ -1634,8 +1646,8 @@
       "mid"
     ],
     "name": "Zill",
-    "assetAvatar": "heroes/avatars/Zill.webp",
-    "assetSplash": "heroes/splashes/Zill.webp"
+    "assetAvatar": "heroes/avatars/zill.webp",
+    "assetSplash": "heroes/splashes/zill.webp"
   },
   {
     "heroId": "zip",
@@ -1646,8 +1658,8 @@
       "roam"
     ],
     "name": "Zip",
-    "assetAvatar": "heroes/avatars/Zip.webp",
-    "assetSplash": "heroes/splashes/Zip.webp"
+    "assetAvatar": "heroes/avatars/zip.webp",
+    "assetSplash": "heroes/splashes/zip.webp"
   },
   {
     "heroId": "zuka",
@@ -1660,7 +1672,7 @@
       "slayer"
     ],
     "name": "Zuka",
-    "assetAvatar": "heroes/avatars/Zuka.webp",
-    "assetSplash": "heroes/splashes/Zuka.webp"
+    "assetAvatar": "heroes/avatars/zuka.webp",
+    "assetSplash": "heroes/splashes/zuka.webp"
   }
 ]

@@ -8,7 +8,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Short Sword",
-    "asset": "equipments/A101_SS_Short-Sword.webp",
+    "asset": "equipments/short-sword.webp",
     "stats": {
       "attackDamage": 20
     },
@@ -23,7 +23,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Dagger",
-    "asset": "equipments/A102_DG_Dagger.webp",
+    "asset": "equipments/dagger.webp",
     "stats": {
       "attackSpeed": 10
     },
@@ -38,7 +38,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Gloves",
-    "asset": "equipments/A103_GL_Gloves.webp",
+    "asset": "equipments/gloves.webp",
     "stats": {
       "criticalRate": 8
     },
@@ -53,22 +53,22 @@
     "isActive": false,
     "recipe": [],
     "name": "Bloodied Club",
-    "asset": "equipments/A104_BC_Bloodied-Club.webp",
+    "asset": "equipments/bloodied-club.webp",
     "stats": {
       "physicalLifesteal": 8
     },
     "passives": []
   },
   {
-    "equipmentId": "feather",
+    "equipmentId": "windrider-feather",
     "categoryId": "attack",
     "level": 1,
     "number": 5,
     "price": 300,
     "isActive": false,
     "recipe": [],
-    "name": "Feather",
-    "asset": "missing-asset",
+    "name": "Windrider Feather",
+    "asset": "equipments/windrider-feather.webp",
     "stats": {
       "movementSpeed": 5
     },
@@ -86,7 +86,7 @@
       "ring-of-vitality"
     ],
     "name": "Chain Hammer",
-    "asset": "equipments/A105_CH_Chain-Hammer.webp",
+    "asset": "equipments/chain-hammer.webp",
     "stats": {
       "attackDamage": 35,
       "maxHp": 450
@@ -94,7 +94,7 @@
     "passives": []
   },
   {
-    "equipmentId": "thunder-trident",
+    "equipmentId": "thundercaller-halberd",
     "categoryId": "attack",
     "level": 1,
     "number": 7,
@@ -104,8 +104,8 @@
       "short-sword",
       "gloves"
     ],
-    "name": "Thunder Trident",
-    "asset": "missing-asset",
+    "name": "Thundercaller Halberd",
+    "asset": "equipments/thundercaller-halberd.webp",
     "stats": {
       "attackDamage": 35,
       "criticalRate": 12
@@ -124,7 +124,7 @@
       "short-sword"
     ],
     "name": "Cleaving Claymore",
-    "asset": "equipments/A201_CC_Cleaving-Claymore.webp",
+    "asset": "equipments/cleaving-claymore.webp",
     "stats": {
       "attackDamage": 75
     },
@@ -142,20 +142,12 @@
       "dagger"
     ],
     "name": "Arcane Hammer",
-    "asset": "equipments/A202_AH_Arcane-Hammer.webp",
+    "asset": "equipments/arcane-hammer.webp",
     "stats": {
       "attackDamage": 35,
       "attackSpeed": 15
     },
-    "passives": [
-      {
-        "passiveId": "arcane-hammer-p1",
-        "index": 1,
-        "name": "Speed Up",
-        "description": "Normal attacks increase Movement Speed by 10%.",
-        "uniqueGroup": "speed-up"
-      }
-    ]
+    "passives": []
   },
   {
     "equipmentId": "tempest-blades",
@@ -166,10 +158,10 @@
     "isActive": false,
     "recipe": [
       "dagger",
-      "feather"
+      "windrider-feather"
     ],
     "name": "Tempest Blades",
-    "asset": "equipments/A203_TB_Tempest-Blades.webp",
+    "asset": "equipments/tempest-blades.webp",
     "stats": {
       "attackSpeed": 15,
       "movementSpeed": 7.5
@@ -188,7 +180,7 @@
       "short-sword"
     ],
     "name": "Astral Spear",
-    "asset": "equipments/A204_AS_Astral-Spear.webp",
+    "asset": "equipments/astral-spear.webp",
     "stats": {
       "attackDamage": 50
     },
@@ -198,7 +190,7 @@
         "index": 1,
         "name": "Armor Reduction",
         "description": "+60 Armor Pierce",
-        "uniqueGroup": "physical-pierce"
+        "uniqueGroup": "speed-up"
       }
     ]
   },
@@ -214,7 +206,7 @@
       "dagger"
     ],
     "name": "Shuriken",
-    "asset": "equipments/A205_SRK_Shuriken.webp",
+    "asset": "equipments/shuriken.webp",
     "stats": {
       "attackSpeed": 20
     },
@@ -224,7 +216,7 @@
         "index": 1,
         "name": "Vital Point",
         "description": "Normal attacks deal 21–35 (melee) or 42–70 (ranged) additional physical damage.",
-        "cooldown": 0.3
+        "uniqueGroup": "physical-pierce"
       }
     ]
   },
@@ -240,21 +232,12 @@
       "short-sword"
     ],
     "name": "Bloodthirsty Blade",
-    "asset": "equipments/A206_BB_BloodthirstyBlade.webp",
+    "asset": "equipments/bloodthirsty-blade.webp",
     "stats": {
       "attackDamage": 35,
       "physicalLifesteal": 12
     },
-    "passives": [
-      {
-        "passiveId": "bloodthirsty-blade-p1",
-        "index": 1,
-        "name": "Blood Feast",
-        "description": "When HP drops below 30%, restores 400–610 HP over 5s.",
-        "uniqueGroup": "blood-feast",
-        "cooldown": 20
-      }
-    ]
+    "passives": []
   },
   {
     "equipmentId": "chaos-bow",
@@ -268,20 +251,12 @@
       "gloves"
     ],
     "name": "Chaos Bow",
-    "asset": "equipments/A207_CB_Chaos-Bow.webp",
+    "asset": "equipments/chaos-bow.webp",
     "stats": {
       "attackSpeed": 15,
       "criticalRate": 12
     },
-    "passives": [
-      {
-        "passiveId": "chaos-bow-p1",
-        "index": 1,
-        "name": "Stab",
-        "description": "Increases Armor Penetration by 10% (doubled for ranged heroes).",
-        "uniqueGroup": "stab"
-      }
-    ]
+    "passives": []
   },
   {
     "equipmentId": "uriels-brand",
@@ -295,7 +270,7 @@
       "belt-of-clarity"
     ],
     "name": "Uriel's Brand",
-    "asset": "equipments/A208_UB_Uriels-Brand.webp",
+    "asset": "equipments/uriels-brand.webp",
     "stats": {
       "attackDamage": 80,
       "attackSpeed": 25,
@@ -331,7 +306,7 @@
       "necklace-of-vitality"
     ],
     "name": "Death Curse",
-    "asset": "equipments/A209_DC_Death-Curse.webp",
+    "asset": "equipments/death-curse.webp",
     "stats": {
       "attackDamage": 80,
       "maxHp": 900,
@@ -359,7 +334,7 @@
       "chain-hammer"
     ],
     "name": "Death Sickle",
-    "asset": "equipments/A210_DS_Death-Sickle.webp",
+    "asset": "equipments/death-sickle.webp",
     "stats": {
       "attackDamage": 75,
       "attackSpeed": 15,
@@ -384,10 +359,10 @@
     "isActive": true,
     "recipe": [
       "bloodthirsty-blade",
-      "thunder-trident"
+      "thundercaller-halberd"
     ],
     "name": "Bow of Slaughter",
-    "asset": "equipments/A211_BoS_Bow-of-Slaughter.webp",
+    "asset": "equipments/bow-of-slaughter.webp",
     "stats": {
       "attackDamage": 90,
       "criticalRate": 12,
@@ -415,7 +390,7 @@
       "necklace-of-vitality"
     ],
     "name": "The Diminisher",
-    "asset": "equipments/A212_TD_The-Diminisher.webp",
+    "asset": "equipments/the-diminisher.webp",
     "stats": {
       "attackDamage": 100,
       "maxHp": 500,
@@ -447,10 +422,10 @@
     "isActive": true,
     "recipe": [
       "shuriken",
-      "đinh-ba-sấm-sét"
+      "thundercaller-halberd"
     ],
     "name": "Eclipsing Bow",
-    "asset": "equipments/A213_EB_Eclipsing-Bow.webp",
+    "asset": "equipments/eclipsing-bow.webp",
     "stats": {
       "attackDamage": 40,
       "attackSpeed": 20,
@@ -470,7 +445,7 @@
         "index": 2,
         "name": "Wound",
         "description": "Normal attacks deal 50 additional physical damage (doubled for ranged heroes).",
-        "cooldown": 0.35
+        "cooldown": 0.2
       }
     ]
   },
@@ -486,7 +461,7 @@
       "necklace-of-vitality"
     ],
     "name": "Longinus Spear",
-    "asset": "equipments/A301_LS_Longinus-Spear.webp",
+    "asset": "equipments/longinus-spear.webp",
     "stats": {
       "attackDamage": 80,
       "maxHp": 500,
@@ -505,7 +480,7 @@
         "index": 2,
         "name": "Shatter",
         "description": "Each attack reduces target's Armor by 6% for 5s. Stacks up to 4 times.",
-        "cooldown": 0.3
+        "cooldown": 0.2
       }
     ]
   },
@@ -521,7 +496,7 @@
       "bloodthirsty-blade"
     ],
     "name": "Fafnir's Talon",
-    "asset": "equipments/A302_FT_Fafnirs-Talon.webp",
+    "asset": "equipments/fafnirs-talon.webp",
     "stats": {
       "attackDamage": 60,
       "attackSpeed": 30,
@@ -533,7 +508,7 @@
         "index": 1,
         "name": "Dragon's Breath",
         "description": "Normal attacks deal additional physical damage equal to 8% of target's current HP (max damage to wildlings: 80).",
-        "cooldown": 0.3
+        "cooldown": 0.2
       }
     ]
   },
@@ -546,10 +521,10 @@
     "isActive": false,
     "recipe": [
       "cleaving-claymore",
-      "thunder-trident"
+      "thundercaller-halberd"
     ],
     "name": "Claves Sancti",
-    "asset": "equipments/A303_CS_Claves-Sancti.webp",
+    "asset": "equipments/claves-sancti.webp",
     "stats": {
       "attackDamage": 110
     },
@@ -583,10 +558,10 @@
     "isActive": false,
     "recipe": [
       "astral-spear",
-      "divine-wings"
+      "wings-of-providence"
     ],
     "name": "Muramasa",
-    "asset": "equipments/A304_MR_Muramasa.webp",
+    "asset": "equipments/muramasa.webp",
     "stats": {
       "attackDamage": 80,
       "maxHp": 700,
@@ -614,7 +589,7 @@
       "chain-hammer"
     ],
     "name": "The Beast",
-    "asset": "equipments/A305_TB_The-Beast.webp",
+    "asset": "equipments/the-beast.webp",
     "stats": {
       "attackDamage": 100,
       "physicalLifesteal": 25,
@@ -643,7 +618,7 @@
       "necklace-of-vitality"
     ],
     "name": "Omni Arms",
-    "asset": "equipments/A306_OA_Omni-Arms.webp",
+    "asset": "equipments/omni-arms.webp",
     "stats": {
       "attackDamage": 70,
       "attackSpeed": 15,
@@ -677,10 +652,10 @@
     "isActive": false,
     "recipe": [
       "tempest-blades",
-      "thunder-trident"
+      "thundercaller-halberd"
     ],
     "name": "Slikk's Sting",
-    "asset": "equipments/A307_SS_Slikks-Sting.webp",
+    "asset": "equipments/slikks-sting.webp",
     "stats": {
       "attackDamage": 40,
       "attackSpeed": 35,
@@ -709,7 +684,7 @@
       "cleaving-claymore"
     ],
     "name": "Fenrir's Tooth",
-    "asset": "equipments/A308_FT_Fenrirs-Tooth.webp",
+    "asset": "equipments/fenrirs-tooth.webp",
     "stats": {
       "attackDamage": 160,
       "cooldownReduction": 5
@@ -735,7 +710,7 @@
       "tempest-blades"
     ],
     "name": "Blitz Blade",
-    "asset": "equipments/A309_BB_Blitz-Blade.webp",
+    "asset": "equipments/blitz-blade.webp",
     "stats": {
       "attackSpeed": 35,
       "movementSpeed": 8
@@ -746,7 +721,7 @@
         "index": 1,
         "name": "Chain Lightning",
         "description": "Normal attacks deal 45–87 additional magic damage. Every 3 normal attacks triggers a chain lightning, dealing 150–430 magic damage.",
-        "cooldown": 0.3
+        "cooldown": 0.2
       }
     ]
   },
@@ -762,7 +737,7 @@
       "arcane-hammer"
     ],
     "name": "Devil's Handshake",
-    "asset": "equipments/A310_DH_Devils-Handshake.webp",
+    "asset": "equipments/devils-handshake.webp",
     "stats": {
       "attackDamage": 50,
       "attackSpeed": 30,
@@ -773,7 +748,8 @@
         "passiveId": "devils-handshake-p1",
         "index": 1,
         "name": "Flame Wrath",
-        "description": "Normal attacks increase Attack Speed by 10% for 2s. Stacks up to 5 times."
+        "description": "After normal attacks and skills hit, gains 2% Attack Speed, Movement Speed and damage boost, lasting 2.5 seconds, stacking up to 5 times.",
+        "cooldown": 0.2
       }
     ]
   },
@@ -789,7 +765,7 @@
       "chain-hammer"
     ],
     "name": "Rankbreaker",
-    "asset": "equipments/A311_RB_Rankbreaker.webp",
+    "asset": "equipments/rankbreaker.webp",
     "stats": {
       "attackDamage": 100,
       "maxHp": 500
@@ -821,7 +797,7 @@
       "chain-hammer"
     ],
     "name": "Frost Hammer",
-    "asset": "equipments/A312_FH_FrostHammer.webp",
+    "asset": "equipments/frost-hammer.webp",
     "stats": {
       "attackDamage": 60,
       "attackSpeed": 30,
@@ -855,7 +831,7 @@
       "astral-spear"
     ],
     "name": "Dawning Star",
-    "asset": "equipments/A313_DS_Dawning-Star.webp",
+    "asset": "equipments/dawning-star.webp",
     "stats": {
       "attackDamage": 75,
       "attackSpeed": 30,
@@ -867,7 +843,7 @@
         "index": 1,
         "name": "Dawning Star",
         "description": "Normal attacks deal 50 additional physical damage (doubled for ranged heroes).",
-        "cooldown": 0.35
+        "cooldown": 0.2
       },
       {
         "passiveId": "dawning-star-p2",
@@ -890,7 +866,7 @@
       "chaos-bow"
     ],
     "name": "Raid Hand Crossbow",
-    "asset": "equipments/A314_RHC_RaidHandCrossbow.webp",
+    "asset": "equipments/raid-hand-crossbow.webp",
     "stats": {
       "attackDamage": 40,
       "attackSpeed": 20,
@@ -908,7 +884,35 @@
     ]
   },
   {
-    "equipmentId": "holy-seal-marksman",
+    "equipmentId": "crest-of-light-momentum",
+    "categoryId": "attack",
+    "level": 3,
+    "number": 97,
+    "price": 2040,
+    "isActive": false,
+    "recipe": [
+      "cleaving-claymore",
+      "necklace-of-vitality"
+    ],
+    "name": "Crest of Light: Momentum",
+    "asset": "equipments/crest-of-light-momentum.webp",
+    "stats": {
+      "attackDamage": 100,
+      "maxHp": 600,
+      "cooldownReduction": 7.5
+    },
+    "passives": [
+      {
+        "passiveId": "crest-of-light-momentum-p1",
+        "index": 1,
+        "name": "Momentum",
+        "description": "After casting the ultimate, gains 600-1200 Healing and 20-40 Bonus AD. Additionally, for each enemy hero nearby, gains 30-60 Healing per second and 5-10 Bonus AD (lasting 5 seconds).",
+        "cooldown": 20
+      }
+    ]
+  },
+  {
+    "equipmentId": "crest-of-light-blade-halo",
     "categoryId": "attack",
     "level": 3,
     "number": 98,
@@ -918,18 +922,26 @@
       "chaos-bow",
       "bloodthirsty-blade"
     ],
-    "name": "Holy Seal - Marksman",
-    "asset": "missing-asset",
+    "name": "Crest of Light: Blade Halo",
+    "asset": "equipments/crest-of-light-blade-halo.webp",
     "stats": {
       "attackDamage": 40,
       "attackSpeed": 20,
       "criticalRate": 20,
       "physicalLifesteal": 15
     },
-    "passives": []
+    "passives": [
+      {
+        "passiveId": "crest-of-light-blade-halo-p1",
+        "index": 1,
+        "name": "Blade Halo",
+        "description": "After casting the ultimate, gains 25% Attack Speed (lasting 5 seconds) and summons 15 Flying Swords that orbit nearby, each dealing 40-80 +12% Bonus AD Physical Damage.",
+        "cooldown": 20
+      }
+    ]
   },
   {
-    "equipmentId": "holy-seal-assassin",
+    "equipmentId": "crest-of-light-triumph",
     "categoryId": "attack",
     "level": 3,
     "number": 99,
@@ -937,16 +949,24 @@
     "isActive": false,
     "recipe": [
       "cleaving-claymore",
-      "divine-wings"
+      "wings-of-providence"
     ],
-    "name": "Holy Seal - Assassin",
-    "asset": "missing-asset",
+    "name": "Crest of Light: Triumph",
+    "asset": "equipments/crest-of-light-triumph.webp",
     "stats": {
       "attackDamage": 135,
       "movementSpeed": 7.5,
       "cooldownReduction": 7.5
     },
-    "passives": []
+    "passives": [
+      {
+        "passiveId": "crest-of-light-triumph-p1",
+        "index": 1,
+        "name": "Triumph",
+        "description": "After casting the ultimate, reduces the cooldown of all current skills by 15% and gains 45% Movement Speed (lasting 5 seconds; refreshed on kills or assists).",
+        "cooldown": 20
+      }
+    ]
   },
   {
     "equipmentId": "spell-tome",
@@ -957,7 +977,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Spell Tome",
-    "asset": "equipments/B101_ST_Spell-Tome.webp",
+    "asset": "equipments/spell-tome.webp",
     "stats": {
       "abilityPower": 35
     },
@@ -972,24 +992,9 @@
     "isActive": false,
     "recipe": [],
     "name": "Lapis Ring",
-    "asset": "equipments/B102_LR_Lapis-Ring.webp",
+    "asset": "equipments/lapis-ring.webp",
     "stats": {
       "maxMana": 400
-    },
-    "passives": []
-  },
-  {
-    "equipmentId": "pendant-of-faith",
-    "categoryId": "magic",
-    "level": 1,
-    "number": 3,
-    "price": 120,
-    "isActive": false,
-    "recipe": [],
-    "name": "Pendant of Faith",
-    "asset": "equipments/B103_PoF_Pendant-of-Faith.webp",
-    "stats": {
-      "manaRegen": 10
     },
     "passives": []
   },
@@ -1002,7 +1007,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Magic Ring",
-    "asset": "equipments/B104_AS_Ancient-Scriptures.webp",
+    "asset": "equipments/magic-ring.webp",
     "stats": {},
     "passives": [
       {
@@ -1014,15 +1019,15 @@
     ]
   },
   {
-    "equipmentId": "bloodstone",
+    "equipmentId": "bloodthirst-orb",
     "categoryId": "magic",
     "level": 1,
     "number": 4,
     "price": 300,
     "isActive": false,
     "recipe": [],
-    "name": "Bloodstone",
-    "asset": "missing-asset",
+    "name": "Bloodthirst Orb",
+    "asset": "equipments/bloodthirst-orb.webp",
     "stats": {
       "magicLifesteal": 8
     },
@@ -1035,9 +1040,12 @@
     "number": 5,
     "price": 800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spell-tome",
+      "windrider-feather"
+    ],
     "name": "Ancient Scriptures",
-    "asset": "equipments/B105_MR_Magic-Ring.webp",
+    "asset": "equipments/ancient-scriptures.webp",
     "stats": {
       "abilityPower": 60,
       "movementSpeed": 7.5
@@ -1051,49 +1059,30 @@
     "number": 1,
     "price": 820,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spell-tome",
+      "spell-tome"
+    ],
     "name": "Enchanted Scroll",
-    "asset": "equipments/B201_ES_Enchanted-Scroll.webp",
+    "asset": "equipments/enchanted-scroll.webp",
     "stats": {
       "abilityPower": 120
     },
     "passives": []
   },
   {
-    "equipmentId": "trick-blade",
-    "categoryId": "magic",
-    "level": 2,
-    "number": 2,
-    "price": 820,
-    "isActive": false,
-    "recipe": [],
-    "name": "Trick Blade",
-    "asset": "equipments/B202_TB_Trick-Blade.webp",
-    "stats": {
-      "abilityPower": 40,
-      "cooldownReduction": 10
-    },
-    "passives": [
-      {
-        "passiveId": "trick-blade-p1",
-        "index": 1,
-        "name": "Elemental Power",
-        "description": "After using a skill, the next normal attack within 5s deals additional magic damage equal to (30% AD + 18% AP).",
-        "uniqueGroup": "elemental-power",
-        "cooldown": 3
-      }
-    ]
-  },
-  {
-    "equipmentId": "soul-crown",
+    "equipmentId": "soulforged-crown",
     "categoryId": "magic",
     "level": 2,
     "number": 2,
     "price": 840,
     "isActive": false,
-    "recipe": [],
-    "name": "Soul Crown",
-    "asset": "missing-asset",
+    "recipe": [
+      "spell-tome",
+      "ring-of-vitality"
+    ],
+    "name": "Soulforged Crown",
+    "asset": "equipments/soulforged-crown.webp",
     "stats": {
       "abilityPower": 60,
       "maxHp": 450
@@ -1107,9 +1096,12 @@
     "number": 3,
     "price": 850,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spell-tome",
+      "spell-tome"
+    ],
     "name": "Spooky Mask",
-    "asset": "equipments/B203_SM_Spooky-Mask.webp",
+    "asset": "equipments/spooky-mask.webp",
     "stats": {
       "abilityPower": 80
     },
@@ -1130,9 +1122,12 @@
     "number": 4,
     "price": 750,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spell-tome",
+      "lapis-ring"
+    ],
     "name": "Phoenix Tear",
-    "asset": "equipments/B204_PT_Phoenix-Tear.webp",
+    "asset": "equipments/phoenix-tear.webp",
     "stats": {
       "abilityPower": 60,
       "maxMana": 450
@@ -1154,9 +1149,12 @@
     "number": 5,
     "price": 800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spell-tome",
+      "magic-ring"
+    ],
     "name": "Virtue's Bracelet",
-    "asset": "equipments/B205_VB_Virtues-Bracelet.webp",
+    "asset": "equipments/virtues-bracelet.webp",
     "stats": {
       "abilityPower": 60,
       "cooldownReduction": 7.5
@@ -1170,9 +1168,12 @@
     "number": 6,
     "price": 800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spell-tome",
+      "bloodthirst-orb"
+    ],
     "name": "Vlad's Impaler",
-    "asset": "equipments/B206_VI_Vlads-Impaler.webp",
+    "asset": "equipments/vlads-impaler.webp",
     "stats": {
       "abilityPower": 60,
       "magicLifesteal": 12
@@ -1180,15 +1181,45 @@
     "passives": []
   },
   {
-    "equipmentId": "staff-of-nuul",
+    "equipmentId": "astrolobe",
     "categoryId": "magic",
     "level": 2,
     "number": 7,
+    "price": 800,
+    "isActive": false,
+    "recipe": [
+      "spell-tome",
+      "spell-tome"
+    ],
+    "name": "Astrolobe",
+    "asset": "equipments/astrolobe.webp",
+    "stats": {
+      "abilityPower": 80
+    },
+    "passives": [
+      {
+        "passiveId": "astrolobe-p1",
+        "index": 1,
+        "name": "Explosion",
+        "description": "When a skill hits an enemy, it triggers a small explosion that deals 180 magic damage to nearby enemies.",
+        "uniqueGroup": "explosion",
+        "cooldown": 5
+      }
+    ]
+  },
+  {
+    "equipmentId": "staff-of-nuul",
+    "categoryId": "magic",
+    "level": 2,
+    "number": 8,
     "price": 2050,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spooky-mask",
+      "virtues-bracelet"
+    ],
     "name": "Staff of Nuul",
-    "asset": "equipments/B207_SoN_Staff-of-Nuul.webp",
+    "asset": "equipments/staff-of-nuul.webp",
     "stats": {
       "abilityPower": 210,
       "cooldownReduction": 10
@@ -1206,12 +1237,15 @@
     "equipmentId": "virtues-necklace",
     "categoryId": "magic",
     "level": 2,
-    "number": 8,
+    "number": 9,
     "price": 1800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "virtues-bracelet",
+      "necklace-of-vitality"
+    ],
     "name": "Virtue's Necklace",
-    "asset": "equipments/B208_VN_Virtues-Necklace.webp",
+    "asset": "equipments/virtues-necklace.webp",
     "stats": {
       "abilityPower": 160,
       "maxHp": 500,
@@ -1222,31 +1256,8 @@
         "passiveId": "virtues-necklace-p1",
         "index": 1,
         "name": "Wise",
-        "description": "Restores 1% Mana every second."
-      }
-    ]
-  },
-  {
-    "equipmentId": "astrolobe",
-    "categoryId": "magic",
-    "level": 2,
-    "number": 9,
-    "price": 800,
-    "isActive": false,
-    "recipe": [],
-    "name": "Astrolobe",
-    "asset": "equipments/B209_AT_Astrolobe.webp",
-    "stats": {
-      "abilityPower": 80
-    },
-    "passives": [
-      {
-        "passiveId": "astrolobe-p1",
-        "index": 1,
-        "name": "Explosion",
-        "description": "When a skill hits an enemy, it triggers a small explosion that deals 180 magic damage to nearby enemies.",
-        "uniqueGroup": "explosion",
-        "cooldown": 5
+        "description": "Restores 1% Mana every second.",
+        "cooldown": 1
       }
     ]
   },
@@ -1257,9 +1268,12 @@
     "number": 10,
     "price": 1980,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spooky-mask",
+      "wings-of-providence"
+    ],
     "name": "Evil Secrets",
-    "asset": "equipments/B210_ES_Evil-Secrets.webp",
+    "asset": "equipments/evil-secrets.webp",
     "stats": {
       "abilityPower": 140,
       "maxHp": 500,
@@ -1281,9 +1295,12 @@
     "number": 11,
     "price": 1900,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "enchanted-scroll",
+      "necklace-of-vitality"
+    ],
     "name": "Tome of the Reaper",
-    "asset": "equipments/B211_TotR_Tome-of-the-Reaper.webp",
+    "asset": "equipments/tome-of-the-reaper.webp",
     "stats": {
       "abilityPower": 180,
       "maxHp": 600,
@@ -1306,9 +1323,12 @@
     "number": 12,
     "price": 2050,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "vlads-impaler",
+      "ancient-scriptures"
+    ],
     "name": "Carano's Vow",
-    "asset": "equipments/B212_CV_CaranosVow.webp",
+    "asset": "equipments/caranos-vow.webp",
     "stats": {
       "abilityPower": 180,
       "magicLifesteal": 12,
@@ -1319,8 +1339,8 @@
         "passiveId": "caranos-vow-p1",
         "index": 1,
         "name": "Urgent Protection",
-        "description": "Removes control effects when HP drops below 30%, grants a 510–1000 (+100% Magic Bonus + 8% Bonus HP) shield for 4s, and increases Movement Speed by 30% for the duration.",
-        "cooldown": 4
+        "description": "Removes control effects when HP drops below 30%, grants a 510-1000 (+100% Magic Bonus + 8% Bonus HP) shield for 4s, and increases Movement Speed by 30% for the duration.",
+        "cooldown": 75
       }
     ]
   },
@@ -1331,9 +1351,12 @@
     "number": 1,
     "price": 1800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "astrolobe",
+      "ancient-scriptures"
+    ],
     "name": "Boomstick",
-    "asset": "equipments/B301_BS_Boomstick.webp",
+    "asset": "equipments/boomstick.webp",
     "stats": {
       "abilityPower": 200,
       "movementSpeed": 7.5
@@ -1356,9 +1379,12 @@
     "number": 2,
     "price": 2400,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "enchanted-scroll",
+      "enchanted-scroll"
+    ],
     "name": "Hecate's Diadem",
-    "asset": "equipments/B302_HD_Hecates-Diadem.webp",
+    "asset": "equipments/hecates-diadem.webp",
     "stats": {
       "abilityPower": 210
     },
@@ -1378,9 +1404,12 @@
     "number": 3,
     "price": 1800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "phoenix-tear",
+      "virtues-bracelet"
+    ],
     "name": "Orb of the Magi",
-    "asset": "equipments/B303_OotM_Orb-of-the-Magi.webp",
+    "asset": "equipments/orb-of-the-magi.webp",
     "stats": {
       "abilityPower": 140,
       "maxMana": 500,
@@ -1410,9 +1439,12 @@
     "number": 4,
     "price": 2050,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "vlads-impaler",
+      "soulforged-crown"
+    ],
     "name": "Rhea's Blessing",
-    "asset": "equipments/B304_RB_Rheas-Blessing.webp",
+    "asset": "equipments/rheas-blessing.webp",
     "stats": {
       "abilityPower": 160,
       "magicLifesteal": 24,
@@ -1434,9 +1466,12 @@
     "number": 5,
     "price": 1900,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "shuriken",
+      "ancient-scriptures"
+    ],
     "name": "Zweihander",
-    "asset": "equipments/B305_Zw_Zweihander.webp",
+    "asset": "equipments/zweihander.webp",
     "stats": {
       "abilityPower": 180,
       "attackSpeed": 20,
@@ -1454,7 +1489,7 @@
         "index": 2,
         "name": "Twilight",
         "description": "Normal attacks deal 40 (+20% AP) additional magic damage.",
-        "cooldown": 0.35
+        "cooldown": 0.2
       }
     ]
   },
@@ -1465,9 +1500,12 @@
     "number": 6,
     "price": 2020,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "astrolobe",
+      "wings-of-providence"
+    ],
     "name": "Frosty's Revenge",
-    "asset": "equipments/B306_FR_Frostys-Revenge.webp",
+    "asset": "equipments/frostys-revenge.webp",
     "stats": {
       "abilityPower": 160,
       "maxHp": 600,
@@ -1478,7 +1516,14 @@
         "passiveId": "frostys-revenge-p1",
         "index": 1,
         "name": "Frozen Heart",
-        "description": "Abilities that deal damage also reduce enemy Movement Speed by 20% for 2s."
+        "description": "Normal Attacks and Abilities that deal damage also reduce enemy Movement Speed by 20% for 2s."
+      },
+      {
+        "passiveId": "frostys-revenge-p2",
+        "index": 2,
+        "name": "Frostbite",
+        "description": "Normal Attacks and skills deal 140-280 (+15% AP) bonus Magic Damage",
+        "cooldown": 3
       }
     ]
   },
@@ -1489,9 +1534,12 @@
     "number": 7,
     "price": 1800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "astrolobe",
+      "necklace-of-vitality"
+    ],
     "name": "Berith's Agony",
-    "asset": "equipments/B307_BA_Beriths-Agony.webp",
+    "asset": "equipments/beriths-agony.webp",
     "stats": {
       "abilityPower": 140,
       "maxHp": 900,
@@ -1513,9 +1561,12 @@
     "number": 8,
     "price": 1800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "ancient-scriptures",
+      "virtues-bracelet"
+    ],
     "name": "Apocalypse",
-    "asset": "equipments/B308_Apo_Apocalypse.webp",
+    "asset": "equipments/apocalypse.webp",
     "stats": {
       "abilityPower": 180,
       "movementSpeed": 7.5,
@@ -1539,9 +1590,12 @@
     "number": 9,
     "price": 2100,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spooky-mask",
+      "necklace-of-vitality"
+    ],
     "name": "Soaring Aura",
-    "asset": "equipments/B309_SA_Soaring-Aura.webp",
+    "asset": "equipments/soaring-aura.webp",
     "stats": {
       "abilityPower": 140,
       "maxHp": 600,
@@ -1564,9 +1618,12 @@
     "number": 10,
     "price": 2610,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "enchanted-scroll",
+      "virtues-bracelet"
+    ],
     "name": "Holy of Holies",
-    "asset": "equipments/B310_HoH_Holy-of-Holies.webp",
+    "asset": "equipments/holy-of-holies.webp",
     "stats": {
       "abilityPower": 350,
       "cooldownReduction": 10
@@ -1587,9 +1644,12 @@
     "number": 11,
     "price": 2200,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "vlads-impaler",
+      "enchanted-scroll"
+    ],
     "name": "Arctic Orb",
-    "asset": "equipments/B311_AO_Arctic-Orb.webp",
+    "asset": "equipments/arctic-orb.webp",
     "stats": {
       "abilityPower": 200,
       "magicLifesteal": 12
@@ -1611,9 +1671,12 @@
     "number": 12,
     "price": 2100,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "phoenix-tear",
+      "necklace-of-vitality"
+    ],
     "name": "Frost Guard",
-    "asset": "equipments/B312_FG_Frost-Guard.webp",
+    "asset": "equipments/frost-guard.webp",
     "stats": {
       "abilityPower": 140,
       "maxHp": 600,
@@ -1625,7 +1688,14 @@
         "passiveId": "frost-guard-p1",
         "index": 1,
         "name": "Diamond",
-        "description": "Grants (+50% AP) extra Physical and Magic Defense, up to a maximum of 230."
+        "description": "Grants (+50% AP) extra Physical and Magic Defense, up to a maximum of 230.",
+        "uniqueGroup": "from-the-ashes"
+      },
+      {
+        "passiveId": "frost-guard-p2",
+        "index": 2,
+        "name": "From the Ashes",
+        "description": "Leveling up restores 20% HP and 10% Mana over 3s."
       }
     ]
   },
@@ -1636,9 +1706,12 @@
     "number": 13,
     "price": 2160,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "spooky-mask",
+      "soulforged-crown"
+    ],
     "name": "Carano Robe",
-    "asset": "equipments/B313_CR_CaranoRobe.webp",
+    "asset": "equipments/carano-robe.webp",
     "stats": {
       "abilityPower": 140,
       "maxHp": 900
@@ -1659,38 +1732,60 @@
     ]
   },
   {
-    "equipmentId": "holy-seal-mage",
+    "equipmentId": "crest-of-light-unending",
     "categoryId": "magic",
     "level": 3,
     "number": 98,
     "price": 2040,
     "isActive": false,
-    "recipe": [],
-    "name": "Holy Seal - Mage",
-    "asset": "missing-asset",
+    "recipe": [
+      "virtues-bracelet",
+      "soulforged-crown"
+    ],
+    "name": "Crest of Light: Unending",
+    "asset": "equipments/crest-of-light-unending.webp",
     "stats": {
       "abilityPower": 160,
       "maxHp": 700,
       "cooldownReduction": 10
     },
-    "passives": []
+    "passives": [
+      {
+        "passiveId": "crest-of-light-unending-p1",
+        "index": 1,
+        "name": "Unending",
+        "description": "After casting the ultimate, reduces the cooldown of all current skills by 15% Cooldown Reduction and additionally reduces the cooldown of all current skills by 3% per second (lasting 5 seconds).",
+        "cooldown": 20
+      }
+    ]
   },
   {
-    "equipmentId": "holy-seal-support",
+    "equipmentId": "crest-of-light-renewal",
     "categoryId": "magic",
     "level": 3,
     "number": 99,
     "price": 2040,
     "isActive": false,
-    "recipe": [],
-    "name": "Holy Seal - Support",
-    "asset": "missing-asset",
+    "recipe": [
+      "soulforged-crown",
+      "necklace-of-vitality"
+    ],
+    "name": "Crest of Light: Renewal",
+    "asset": "equipments/crest-of-light-renewal.webp",
     "stats": {
       "abilityPower": 100,
       "maxHp": 1000,
       "cooldownReduction": 10
     },
-    "passives": []
+    "passives": [
+      {
+        "passiveId": "crest-of-light-renewal-p1",
+        "index": 1,
+        "name": "Renewal",
+        "description": "After casting the ultimate, nearby allied heroes receive 3 instances of 115-230 +23% AP Healing and 5% Mana Recovery.",
+        "cooldown": 20
+      }
+    ]
   },
   {
     "equipmentId": "ring-of-vitality",
@@ -1701,7 +1796,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Ring of Vitality",
-    "asset": "equipments/C101_RoV_Ring-of-Vitality.webp",
+    "asset": "equipments/ring-of-vitality.webp",
     "stats": {
       "maxHp": 300
     },
@@ -1716,7 +1811,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Light Armor",
-    "asset": "equipments/C102_LA_Light-Armor.webp",
+    "asset": "equipments/light-armor.webp",
     "stats": {
       "physicalArmor": 100
     },
@@ -1731,24 +1826,9 @@
     "isActive": false,
     "recipe": [],
     "name": "Gladiator's Gauntlets",
-    "asset": "equipments/C103_GG_Gladiators-Gauntlets.webp",
+    "asset": "equipments/gladiators-gauntlets.webp",
     "stats": {
       "magicArmor": 100
-    },
-    "passives": []
-  },
-  {
-    "equipmentId": "talisman-of-strength",
-    "categoryId": "defense",
-    "level": 1,
-    "number": 4,
-    "price": 140,
-    "isActive": false,
-    "recipe": [],
-    "name": "Talisman of Strength",
-    "asset": "equipments/C104_ToS_Talisman-of-Strength.webp",
-    "stats": {
-      "hpRegen": 30
     },
     "passives": []
   },
@@ -1759,9 +1839,12 @@
     "number": 4,
     "price": 800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "ring-of-vitality",
+      "magic-ring"
+    ],
     "name": "Necklace of Vitality",
-    "asset": "equipments/C105_NoV_Necklace-of-Vitality.webp",
+    "asset": "equipments/necklace-of-vitality.webp",
     "stats": {
       "maxHp": 450,
       "cooldownReduction": 7.5
@@ -1775,9 +1858,12 @@
     "number": 1,
     "price": 850,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "ring-of-vitality",
+      "ring-of-vitality"
+    ],
     "name": "Greaves of Protection",
-    "asset": "equipments/C201_GoP_Greaves-of-Protection.webp",
+    "asset": "equipments/greaves-of-protection.webp",
     "stats": {
       "maxHp": 900
     },
@@ -1790,9 +1876,12 @@
     "number": 2,
     "price": 800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "light-armor",
+      "ring-of-vitality"
+    ],
     "name": "Heart of Incubus",
-    "asset": "equipments/C202_HoI_Heart-of-Incubus.webp",
+    "asset": "equipments/heart-of-incubus.webp",
     "stats": {
       "physicalArmor": 150,
       "maxHp": 450
@@ -1815,23 +1904,17 @@
     "number": 3,
     "price": 800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "gladiators-gauntlets",
+      "ring-of-vitality"
+    ],
     "name": "Belt of Clarity",
-    "asset": "equipments/C203_BoC_Belt-of-Clarity.webp",
+    "asset": "equipments/belt-of-clarity.webp",
     "stats": {
       "magicArmor": 150,
       "maxHp": 450
     },
-    "passives": [
-      {
-        "passiveId": "belt-of-clarity-p1",
-        "index": 1,
-        "name": "Restore",
-        "description": "When taking damage, restores 4% Max HP over 2s.",
-        "uniqueGroup": "restore",
-        "cooldown": 15
-      }
-    ]
+    "passives": []
   },
   {
     "equipmentId": "platinum-gauntlets",
@@ -1840,9 +1923,12 @@
     "number": 4,
     "price": 750,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "light-armor",
+      "magic-ring"
+    ],
     "name": "Platinum Gauntlets",
-    "asset": "equipments/C204_PG_Platinum-Gauntlets.webp",
+    "asset": "equipments/platinum-gauntlets.webp",
     "stats": {
       "physicalArmor": 150,
       "cooldownReduction": 7.5
@@ -1856,9 +1942,12 @@
     "number": 5,
     "price": 800,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "light-armor",
+      "light-armor"
+    ],
     "name": "Knight's Plate",
-    "asset": "equipments/C205_KP_Knights-Plate.webp",
+    "asset": "equipments/knights-plate.webp",
     "stats": {
       "physicalArmor": 210
     },
@@ -1873,15 +1962,18 @@
     ]
   },
   {
-    "equipmentId": "blessed-gauntlets",
+    "equipmentId": "gauntlets-of-grace",
     "categoryId": "defense",
     "level": 2,
     "number": 6,
     "price": 800,
     "isActive": false,
-    "recipe": [],
-    "name": "Blessed Gauntlets",
-    "asset": "equipments/C206_MoP_Mail-of-Pain.webp",
+    "recipe": [
+      "ring-of-vitality",
+      "light-armor"
+    ],
+    "name": "Gauntlets of Grace",
+    "asset": "equipments/gauntlets-of-grace.webp",
     "stats": {
       "physicalArmor": 150,
       "maxHp": 450
@@ -1889,15 +1981,18 @@
     "passives": []
   },
   {
-    "equipmentId": "divine-wings",
+    "equipmentId": "wings-of-providence",
     "categoryId": "defense",
     "level": 2,
     "number": 7,
     "price": 800,
     "isActive": false,
-    "recipe": [],
-    "name": "Divine Wings",
-    "asset": "missing-asset",
+    "recipe": [
+      "ring-of-vitality",
+      "windrider-feather"
+    ],
+    "name": "Wings of Providence",
+    "asset": "equipments/wings-of-providence.webp",
     "stats": {
       "maxHp": 450,
       "movementSpeed": 7.5
@@ -1905,15 +2000,105 @@
     "passives": []
   },
   {
-    "equipmentId": "odins-will",
+    "equipmentId": "ironthorn-buckler",
     "categoryId": "defense",
     "level": 2,
     "number": 8,
+    "price": 750,
+    "isActive": false,
+    "recipe": [
+      "light-armor",
+      "short-sword"
+    ],
+    "name": "Ironthorn Buckler",
+    "asset": "equipments/ironthorn-buckler.webp",
+    "stats": {
+      "attackDamage": 35,
+      "physicalArmor": 150
+    },
+    "passives": []
+  },
+  {
+    "equipmentId": "mail-of-pain",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 9,
+    "price": 2020,
+    "isActive": true,
+    "recipe": [
+      "ironthorn-buckler",
+      "gauntlets-of-grace"
+    ],
+    "name": "Mail of Pain",
+    "asset": "equipments/mail-of-pain.webp",
+    "stats": {
+      "attackDamage": 50,
+      "physicalArmor": 300,
+      "maxHp": 700
+    },
+    "passives": [
+      {
+        "passiveId": "mail-of-pain-p1",
+        "index": 1,
+        "name": "Riposte",
+        "description": "Active: Increases [Malice]'s reflected rate to 25%, lasts 3s"
+      },
+      {
+        "passiveId": "mail-of-pain-p2",
+        "index": 2,
+        "name": "Malice",
+        "description": "When damaged, reflects 5% of the damage back as true damage. (Falls off with distance, down to 50%)",
+        "cooldown": 75
+      }
+    ]
+  },
+  {
+    "equipmentId": "hecules-madness",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 10,
+    "price": 2000,
+    "isActive": true,
+    "recipe": [
+      "cleaving-claymore",
+      "greaves-of-protection"
+    ],
+    "name": "Hecule's Madness",
+    "asset": "equipments/hecules-madness.webp",
+    "stats": {
+      "attackDamage": 80,
+      "maxHp": 900
+    },
+    "passives": [
+      {
+        "passiveId": "hecules-madness-p1",
+        "index": 1,
+        "name": "Blessing",
+        "description": "Active: Gain a shield equal to (15% Maximum HP + 15% Missing HP), lasting 4 seconds",
+        "cooldown": 75
+      },
+      {
+        "passiveId": "hecules-madness-p2",
+        "index": 2,
+        "name": "Fighting Spirit",
+        "description": "Normal attacks deal extra physical damage equal to 1.5% of Maximum HP (damage is increased by 50% when own HP is below 50%)",
+        "cooldown": 0.2
+      }
+    ]
+  },
+  {
+    "equipmentId": "odins-will",
+    "categoryId": "defense",
+    "level": 2,
+    "number": 11,
     "price": 1900,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "wings-of-providence",
+      "ironthorn-buckler"
+    ],
     "name": "Odin's Will",
-    "asset": "equipments/C207_HM_Hecules-Madness.webp",
+    "asset": "equipments/odins-will.webp",
     "stats": {
       "attackDamage": 35,
       "physicalArmor": 210,
@@ -1930,86 +2115,18 @@
     ]
   },
   {
-    "equipmentId": "mail-of-pain",
-    "categoryId": "defense",
-    "level": 2,
-    "number": 9,
-    "price": 2020,
-    "isActive": true,
-    "recipe": [],
-    "name": "Mail of Pain",
-    "asset": "missing-asset",
-    "stats": {
-      "attackDamage": 50,
-      "physicalArmor": 300,
-      "maxHp": 700
-    },
-    "passives": [
-      {
-        "passiveId": "mail-of-pain-p1",
-        "index": 1,
-        "name": "Riposte",
-        "description": "Active: Increases [Malice]'s reflected rate to 25%, lasts 3s",
-        "cooldown": 75
-      },
-      {
-        "passiveId": "mail-of-pain-p2",
-        "index": 2,
-        "name": "Malice",
-        "description": "When damaged, reflects 5% of the damage back as true damage. (Falls off with distance, down to 50%)"
-      }
-    ]
-  },
-  {
-    "equipmentId": "hecules-madness",
-    "categoryId": "defense",
-    "level": 2,
-    "number": 10,
-    "price": 2000,
-    "isActive": false,
-    "recipe": [],
-    "name": "Hecule's Madness",
-    "asset": "equipments/C208_OW_Odins-Will.webp",
-    "stats": {
-      "attackDamage": 80,
-      "maxHp": 900
-    },
-    "passives": [
-      {
-        "passiveId": "hecules-madness-p1",
-        "index": 1,
-        "name": "Berserk",
-        "description": "When HP is below 40%, grants Bloody Rage: increases Life Steal by 20% and grants a shield that absorbs 880–2000 damage for 8s (Life Steal only applies to melee heroes).",
-        "cooldown": 60
-      }
-    ]
-  },
-  {
-    "equipmentId": "round-shield",
-    "categoryId": "defense",
-    "level": 2,
-    "number": 11,
-    "price": 750,
-    "isActive": false,
-    "recipe": [],
-    "name": "Round Shield",
-    "asset": "missing-asset",
-    "stats": {
-      "attackDamage": 35,
-      "physicalArmor": 150
-    },
-    "passives": []
-  },
-  {
     "equipmentId": "mantle-of-ra",
     "categoryId": "defense",
     "level": 3,
     "number": 1,
     "price": 2060,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "heart-of-incubus",
+      "greaves-of-protection"
+    ],
     "name": "Mantle of Ra",
-    "asset": "equipments/C301_MoR_Mantle-of-Ra.webp",
+    "asset": "equipments/mantle-of-ra.webp",
     "stats": {
       "physicalArmor": 240,
       "maxHp": 1350
@@ -2039,9 +2156,12 @@
     "number": 2,
     "price": 2100,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "knights-plate",
+      "greaves-of-protection"
+    ],
     "name": "Shield of the Lost",
-    "asset": "equipments/C302_SotL_Shield-of-the-Lost.webp",
+    "asset": "equipments/shield-of-the-lost.webp",
     "stats": {
       "physicalArmor": 300,
       "maxHp": 1200
@@ -2063,9 +2183,12 @@
     "number": 3,
     "price": 2180,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "knights-plate",
+      "necklace-of-vitality"
+    ],
     "name": "The Aegis",
-    "asset": "equipments/C303_TA_The-Aegis.webp",
+    "asset": "equipments/the-aegis.webp",
     "stats": {
       "physicalArmor": 360,
       "maxHp": 600,
@@ -2087,9 +2210,12 @@
     "number": 4,
     "price": 2180,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "belt-of-clarity",
+      "wings-of-providence"
+    ],
     "name": "Gaia's Standard",
-    "asset": "equipments/C304_GS_Gaias-Standard.webp",
+    "asset": "equipments/gaias-standard.webp",
     "stats": {
       "magicArmor": 180,
       "maxHp": 1000,
@@ -2101,7 +2227,7 @@
         "index": 1,
         "name": "Restore",
         "description": "When taking damage, restores 4% self Max HP over 2s.",
-        "uniqueGroup": "restore"
+        "cooldown": 10
       },
       {
         "passiveId": "gaias-standard-p2",
@@ -2118,9 +2244,12 @@
     "number": 5,
     "price": 2320,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "belt-of-clarity",
+      "ring-of-vitality"
+    ],
     "name": "Medallion of Troy",
-    "asset": "equipments/C305_MoT_Medallion-of-Troy.webp",
+    "asset": "equipments/medallion-of-troy.webp",
     "stats": {
       "magicArmor": 200,
       "maxHp": 1000,
@@ -2148,9 +2277,12 @@
     "number": 6,
     "price": 2400,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "platinum-gauntlets",
+      "belt-of-clarity"
+    ],
     "name": "Blade of Eternity",
-    "asset": "equipments/C307_BoE_Blade-of-Eternity.webp",
+    "asset": "equipments/blade-of-eternity.webp",
     "stats": {
       "physicalArmor": 150,
       "magicArmor": 150,
@@ -2164,12 +2296,6 @@
         "name": "Nirvana",
         "description": "Resurrects 2s after death and returns with 2000–3500 HP. (This effect can only be triggered up to 2 times per match.)",
         "cooldown": 150
-      },
-      {
-        "passiveId": "blade-of-eternity-p2",
-        "index": 2,
-        "name": "Fighting Spirit",
-        "description": "Increases damage dealt by 10%."
       }
     ]
   },
@@ -2180,9 +2306,12 @@
     "number": 7,
     "price": 1970,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "platinum-gauntlets",
+      "chain-hammer"
+    ],
     "name": "Frost Cape",
-    "asset": "equipments/C308_FC_Frost-Cape.webp",
+    "asset": "equipments/frost-cape.webp",
     "stats": {
       "attackDamage": 50,
       "physicalArmor": 200,
@@ -2207,9 +2336,12 @@
     "number": 8,
     "price": 2190,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "greaves-of-protection",
+      "greaves-of-protection"
+    ],
     "name": "Amulet of Longevity",
-    "asset": "equipments/C309_AoL_Amulet-of-Longetivity.webp",
+    "asset": "equipments/amulet-of-longetivity.webp",
     "stats": {
       "physicalArmor": 150,
       "magicArmor": 100,
@@ -2232,9 +2364,12 @@
     "number": 9,
     "price": 1980,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "necklace-of-vitality",
+      "gauntlets-of-grace"
+    ],
     "name": "Rock Shield",
-    "asset": "equipments/C310_RS_Rock-Shield.webp",
+    "asset": "equipments/rock-shield.webp",
     "stats": {
       "physicalArmor": 150,
       "maxHp": 950,
@@ -2244,9 +2379,16 @@
       {
         "passiveId": "rock-shield-p1",
         "index": 1,
+        "name": "Stone Domain",
+        "description": "Active: Creates a petrifying field within a 450 radius for 0.75 sec, slowing enemies by 30%-60% before dealing 140-280 Magic Damage and petrifying them for 0.75 sec.",
+        "cooldown": 75
+      },
+      {
+        "passiveId": "rock-shield-p2",
+        "index": 2,
         "name": "Rock Shield",
-        "description": "Active: Grants a shield (30% self Max HP + 10% self Lost HP) for 3s. While shield is active, damage dealt is reduced by 70%.",
-        "cooldown": 60
+        "description": "Taking hard Crowd Control (excluding Suppression) grants a shield equal to 10% Max HP for 5 sec",
+        "cooldown": 15
       }
     ]
   },
@@ -2257,13 +2399,16 @@
     "number": 10,
     "price": 2040,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "platinum-gauntlets",
+      "greaves-of-protection"
+    ],
     "name": "Radiant Round Shield",
-    "asset": "equipments/C311_RRS_RadiantRoundShield.webp",
+    "asset": "equipments/radiant-round-shield.webp",
     "stats": {
+      "physicalArmor": 180,
       "maxHp": 1000,
-      "cooldownReduction": 10,
-      "resistance": 180
+      "cooldownReduction": 10
     },
     "passives": [
       {
@@ -2276,56 +2421,68 @@
     ]
   },
   {
-    "equipmentId": "golden-shield",
+    "equipmentId": "blessed-bulwark",
     "categoryId": "defense",
     "level": 3,
     "number": 11,
     "price": 2040,
     "isActive": false,
-    "recipe": [],
-    "name": "Golden Shield",
-    "asset": "missing-asset",
+    "recipe": [
+      "belt-of-clarity",
+      "gauntlets-of-grace"
+    ],
+    "name": "Blessed Bulwark",
+    "asset": "equipments/blessed-bulwark.webp",
     "stats": {
       "physicalArmor": 150,
       "magicArmor": 150,
       "maxHp": 1100
     },
-    "passives": []
+    "passives": [
+      {
+        "passiveId": "blessed-bulwark-p1",
+        "index": 1,
+        "name": "Blessing",
+        "description": "Normal Attacks and skills deal 7% of the target's Max HP as Physical Damage to minions and wildlings while restoring HP equal to 50% of the damage dealt (halved for ranged heroes).",
+        "cooldown": 2.5
+      },
+      {
+        "passiveId": "blessed-bulwark-p2",
+        "index": 2,
+        "name": "Core Strike",
+        "description": "Normal Attacks and skills deal 3.5% of the target's Max HP as Physical Damage to enemy heroes and towers (halved for ranged heroes).",
+        "cooldown": 2.5
+      }
+    ]
   },
   {
-    "equipmentId": "holy-seal-warrior",
-    "categoryId": "defense",
-    "level": 3,
-    "number": 98,
-    "price": 2040,
-    "isActive": false,
-    "recipe": [],
-    "name": "Holy Seal - Warrior",
-    "asset": "missing-asset",
-    "stats": {
-      "attackDamage": 100,
-      "maxHp": 600,
-      "cooldownReduction": 7.5
-    },
-    "passives": []
-  },
-  {
-    "equipmentId": "holy-seal-tank",
+    "equipmentId": "crest-of-light-radiant-flame",
     "categoryId": "defense",
     "level": 3,
     "number": 99,
     "price": 2040,
     "isActive": false,
-    "recipe": [],
-    "name": "Holy Seal - Tank",
-    "asset": "missing-asset",
+    "recipe": [
+      "belt-of-clarity",
+      "platinum-gauntlets"
+    ],
+    "name": "Crest of Light: Radiant Flame",
+    "asset": "equipments/crest-of-light-radiant-flame.webp",
     "stats": {
       "physicalArmor": 150,
       "magicArmor": 150,
       "maxHp": 900,
       "cooldownReduction": 7.5
     },
-    "passives": []
+    "passives": [
+      {
+        "passiveId": "crest-of-light-radiant-flame-p1",
+        "index": 1,
+        "name": "Radiant Flame",
+        "description": "After casting the ultimate, summons Radiant Flame (lasting 5 seconds) that deals 400-800 Magic Damage and 17.5%-35% Slow to enemies nearby.",
+        "cooldown": 20
+      }
+    ]
   },
   {
     "equipmentId": "speed-boots",
@@ -2336,7 +2493,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Speed Boots",
-    "asset": "equipments/D101_SB_Speed-Boots.webp",
+    "asset": "equipments/speed-boots.webp",
     "stats": {},
     "passives": [
       {
@@ -2355,9 +2512,12 @@
     "number": 1,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "speed-boots",
+      "light-armor"
+    ],
     "name": "Sonic Boots",
-    "asset": "equipments/D201_SB_Sonic-Boots.webp",
+    "asset": "equipments/sonic-boots.webp",
     "stats": {
       "physicalArmor": 100,
       "magicArmor": 50
@@ -2385,9 +2545,12 @@
     "number": 2,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "speed-boots",
+      "gladiators-gauntlets"
+    ],
     "name": "Gilded Greaves",
-    "asset": "equipments/D202_GG_Gilded-Greaves.webp",
+    "asset": "equipments/gilded-greaves.webp",
     "stats": {
       "physicalArmor": 50,
       "magicArmor": 100
@@ -2416,9 +2579,12 @@
     "number": 3,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "speed-boots",
+      "magic-ring"
+    ],
     "name": "Flashy Boots",
-    "asset": "equipments/D203_FB_Flashy-Boots.webp",
+    "asset": "equipments/flashy-boots.webp",
     "stats": {
       "cooldownReduction": 15
     },
@@ -2445,9 +2611,12 @@
     "number": 4,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "speed-boots",
+      "lapis-ring"
+    ],
     "name": "Enchanted Kicks",
-    "asset": "equipments/D204_EK_Enchanted-Kicks.webp",
+    "asset": "equipments/enchanted-kicks.webp",
     "stats": {
       "maxMana": 400
     },
@@ -2474,9 +2643,12 @@
     "number": 5,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "speed-boots",
+      "dagger"
+    ],
     "name": "War Boots",
-    "asset": "equipments/D205_WB_War-Boots.webp",
+    "asset": "equipments/war-boots.webp",
     "stats": {
       "attackSpeed": 20
     },
@@ -2504,9 +2676,12 @@
     "number": 6,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "speed-boots",
+      "ring-of-vitality"
+    ],
     "name": "Hermes Select",
-    "asset": "equipments/D206_HS_Hermes-Select.webp",
+    "asset": "equipments/hermes-select.webp",
     "stats": {
       "maxHp": 300
     },
@@ -2535,7 +2710,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Kukri",
-    "asset": "equipments/E101_KR_Kukri.webp",
+    "asset": "equipments/kukri.webp",
     "stats": {},
     "passives": [
       {
@@ -2565,9 +2740,11 @@
     "number": 1,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "kukri"
+    ],
     "name": "Monster's Bane",
-    "asset": "equipments/E201_MB_Monsters-Bane.webp",
+    "asset": "equipments/monsters-bane.webp",
     "stats": {
       "abilityPower": 40
     },
@@ -2605,9 +2782,11 @@
     "number": 2,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "kukri"
+    ],
     "name": "Gnoll Cleaver",
-    "asset": "equipments/E202_GC_Gnoll-Cleaver.webp",
+    "asset": "equipments/gnoll-cleaver.webp",
     "stats": {
       "maxHp": 400
     },
@@ -2653,9 +2832,11 @@
     "number": 3,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "kukri"
+    ],
     "name": "Mr. Stabby",
-    "asset": "equipments/E203_MS_Mr.-Stabby.webp",
+    "asset": "equipments/mr-stabby.webp",
     "stats": {
       "attackDamage": 25
     },
@@ -2693,9 +2874,11 @@
     "number": 4,
     "price": 700,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "kukri"
+    ],
     "name": "Whispering Wind",
-    "asset": "equipments/E204_WW_Whispering-Wind.webp",
+    "asset": "equipments/whispering-wind.webp",
     "stats": {
       "attackSpeed": 12
     },
@@ -2733,9 +2916,12 @@
     "number": 1,
     "price": 2000,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "monsters-bane",
+      "ancient-scriptures"
+    ],
     "name": "Loki's Curse",
-    "asset": "equipments/E301_LC_Lokis-Curse.webp",
+    "asset": "equipments/lokis-curse.webp",
     "stats": {
       "abilityPower": 150,
       "movementSpeed": 7.5,
@@ -2783,9 +2969,12 @@
     "number": 2,
     "price": 2000,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "gnoll-cleaver",
+      "wings-of-providence"
+    ],
     "name": "Leviathan",
-    "asset": "equipments/E302_LVT_Leviathan.webp",
+    "asset": "equipments/leviathan.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 7.5,
@@ -2833,9 +3022,12 @@
     "number": 3,
     "price": 2000,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "mr-stabby",
+      "astral-spear"
+    ],
     "name": "Soulreaver",
-    "asset": "equipments/E303_SR_Soulreaver.webp",
+    "asset": "equipments/soulreaver.webp",
     "stats": {
       "attackDamage": 90,
       "movementSpeed": 7.5,
@@ -2881,9 +3073,12 @@
     "number": 4,
     "price": 2000,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "whispering-wind",
+      "tempest-blades"
+    ],
     "name": "Scorching Wind",
-    "asset": "equipments/E304_SW_Scorching-Wind.webp",
+    "asset": "equipments/scorching-wind.webp",
     "stats": {
       "attackSpeed": 30,
       "physicalLifesteal": 15,
@@ -2901,7 +3096,7 @@
         "index": 2,
         "name": "Fire Storm",
         "description": "Normal attacks place a mark on the target, dealing 15–19 magic damage per stack, up to 6 stacks.",
-        "cooldown": 0.3
+        "cooldown": 0.2
       },
       {
         "passiveId": "scorching-wind-p3",
@@ -2932,7 +3127,7 @@
     "isActive": false,
     "recipe": [],
     "name": "Elemental Gem",
-    "asset": "equipments/G101_EG_ElementalGem.webp",
+    "asset": "equipments/elemental-gem.webp",
     "stats": {
       "movementSpeed": 5
     },
@@ -2958,9 +3153,12 @@
     "number": 1,
     "price": 900,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "elemental-gem",
+      "ring-of-vitality"
+    ],
     "name": "Earth Gem",
-    "asset": "equipments/G201_EG_Earth-Gem.webp",
+    "asset": "equipments/earth-gem.webp",
     "stats": {
       "maxHp": 600,
       "movementSpeed": 5
@@ -2999,9 +3197,12 @@
     "number": 2,
     "price": 900,
     "isActive": false,
-    "recipe": [],
+    "recipe": [
+      "elemental-gem",
+      "ring-of-vitality"
+    ],
     "name": "Fire Gem",
-    "asset": "equipments/G202_FG_Fire-Gem.webp",
+    "asset": "equipments/fire-gem.webp",
     "stats": {
       "maxHp": 600,
       "movementSpeed": 5
@@ -3017,7 +3218,8 @@
         "passiveId": "fire-gem-p2",
         "index": 2,
         "name": "Arrowing Shadow",
-        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m."
+        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m.",
+        "cooldown": 60
       },
       {
         "passiveId": "fire-gem-p3",
@@ -3040,9 +3242,12 @@
     "number": 1,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "earth-gem",
+      "greaves-of-protection"
+    ],
     "name": "Mother Earth: Barrier",
-    "asset": "equipments/G301_ME-B_Mother-Earth-Barrier.webp",
+    "asset": "equipments/mother-earth-barrier.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3052,8 +3257,7 @@
         "passiveId": "mother-earth-barrier-p1",
         "index": 1,
         "name": "Barrier",
-        "description": "Active: Grants you and ally heroes within 8m a shield that absorbs 680–1800 damage for 3s.",
-        "cooldown": 60
+        "description": "Active: Grants you and ally heroes within 8m a shield that absorbs 680–1800 damage for 3s."
       },
       {
         "passiveId": "mother-earth-barrier-p2",
@@ -3065,7 +3269,8 @@
         "passiveId": "mother-earth-barrier-p3",
         "index": 3,
         "name": "Genesis",
-        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m."
+        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m.",
+        "cooldown": 45
       },
       {
         "passiveId": "mother-earth-barrier-p4",
@@ -3088,9 +3293,12 @@
     "number": 2,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "earth-gem",
+      "greaves-of-protection"
+    ],
     "name": "Mother Earth: Magic Eye",
-    "asset": "equipments/G302_ME-ME_Mother-Earth-Magic-Eye.webp",
+    "asset": "equipments/mother-earth-magic-eye.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3100,8 +3308,7 @@
         "passiveId": "mother-earth-magic-eye-p1",
         "index": 1,
         "name": "Magic Eye",
-        "description": "Active: Grants True Vision of your surroundings for 4s, and instantly deals 8% of targets' current HP as magic damage twice and slows them by 50% for a total of 2s.",
-        "cooldown": 45
+        "description": "Active: Grants True Vision of your surroundings for 4s, and instantly deals 8% of targets' current HP as magic damage twice and slows them by 50% for a total of 2s."
       },
       {
         "passiveId": "mother-earth-magic-eye-p2",
@@ -3113,7 +3320,8 @@
         "passiveId": "mother-earth-magic-eye-p3",
         "index": 3,
         "name": "Genesis",
-        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m."
+        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m.",
+        "cooldown": 75
       },
       {
         "passiveId": "mother-earth-magic-eye-p4",
@@ -3136,9 +3344,12 @@
     "number": 3,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "earth-gem",
+      "greaves-of-protection"
+    ],
     "name": "Mother Earth: Surge",
-    "asset": "equipments/G303_ME-S_Mother-Earth-Surge.webp",
+    "asset": "equipments/mother-earth-surge.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3148,8 +3359,7 @@
         "passiveId": "mother-earth-surge-p1",
         "index": 1,
         "name": "Surge",
-        "description": "Active: Gradually increases Movement Speed of yourself and teammates by 20–100% over 2s, max 4s. When passing by an unboosted teammate, they are also accelerated. Attacking or being attacked reduces the effect to a fixed 20%.",
-        "cooldown": 75
+        "description": "Active: Gradually increases Movement Speed of yourself and teammates by 20–100% over 2s, max 4s. When passing by an unboosted teammate, they are also accelerated. Attacking or being attacked reduces the effect to a fixed 20%."
       },
       {
         "passiveId": "mother-earth-surge-p2",
@@ -3161,7 +3371,8 @@
         "passiveId": "mother-earth-surge-p3",
         "index": 3,
         "name": "Genesis",
-        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m."
+        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m.",
+        "cooldown": 90
       },
       {
         "passiveId": "mother-earth-surge-p4",
@@ -3184,9 +3395,12 @@
     "number": 4,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "earth-gem",
+      "greaves-of-protection"
+    ],
     "name": "Mother Earth: Cleansing",
-    "asset": "equipments/G304_ME-C_Mother-Earth-Cleansing.webp",
+    "asset": "equipments/mother-earth-cleansing.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3196,8 +3410,7 @@
         "passiveId": "mother-earth-cleansing-p1",
         "index": 1,
         "name": "Cleansing",
-        "description": "Active: Dissolves control effects from nearby allies, also grants them immunity to control for 0.5s.",
-        "cooldown": 90
+        "description": "Active: Dissolves control effects from nearby allies, also grants them immunity to control for 0.5s."
       },
       {
         "passiveId": "mother-earth-cleansing-p2",
@@ -3209,7 +3422,8 @@
         "passiveId": "mother-earth-cleansing-p3",
         "index": 3,
         "name": "Genesis",
-        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m."
+        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m.",
+        "cooldown": 50
       },
       {
         "passiveId": "mother-earth-cleansing-p4",
@@ -3232,9 +3446,12 @@
     "number": 5,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "earth-gem",
+      "greaves-of-protection"
+    ],
     "name": "Mother Earth: Spout",
-    "asset": "equipments/G305_ME-SP_Mother-Earth-Spout.webp",
+    "asset": "equipments/mother-earth-spout.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3244,8 +3461,7 @@
         "passiveId": "mother-earth-spout-p1",
         "index": 1,
         "name": "Spout",
-        "description": "Active: Links 1 ally (lowest HP priority), within 5s restores 500–1000 (+20% Max HP) HP and 25% Mana to both. Link exceeding range interrupts the effect. Attacking or being attacked reduces effectiveness to 20%. Can be stored once every 50s, max up to 2. The interval between 2 uses is 5s.",
-        "cooldown": 50
+        "description": "Active: Links 1 ally (lowest HP priority), within 5s restores 500–1000 (+20% Max HP) HP and 25% Mana to both. Link exceeding range interrupts the effect. Attacking or being attacked reduces effectiveness to 20%. Can be stored once every 50s, max up to 2. The interval between 2 uses is 5s."
       },
       {
         "passiveId": "mother-earth-spout-p2",
@@ -3257,7 +3473,8 @@
         "passiveId": "mother-earth-spout-p3",
         "index": 3,
         "name": "Genesis",
-        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m."
+        "description": "Increases Physical and Magic Defense by 32–60 to self and allies within 8m.",
+        "cooldown": 60
       },
       {
         "passiveId": "mother-earth-spout-p4",
@@ -3280,9 +3497,12 @@
     "number": 6,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "fire-gem",
+      "greaves-of-protection"
+    ],
     "name": "Wildfire: Barrier",
-    "asset": "equipments/G306_WF-B_Wildfire-Barrier.webp",
+    "asset": "equipments/wildfire-barrier.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3292,8 +3512,7 @@
         "passiveId": "wildfire-barrier-p1",
         "index": 1,
         "name": "Barrier",
-        "description": "Active: Grants you and ally heroes within 8m a shield that absorbs 680–1800 damage for 3s.",
-        "cooldown": 60
+        "description": "Active: Grants you and ally heroes within 8m a shield that absorbs 680–1800 damage for 3s."
       },
       {
         "passiveId": "wildfire-barrier-p2",
@@ -3305,7 +3524,8 @@
         "passiveId": "wildfire-barrier-p3",
         "index": 3,
         "name": "Arrowing Shadow",
-        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m."
+        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m.",
+        "cooldown": 45
       },
       {
         "passiveId": "wildfire-barrier-p4",
@@ -3328,9 +3548,12 @@
     "number": 7,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "fire-gem",
+      "greaves-of-protection"
+    ],
     "name": "Wildfire: Magic Eye",
-    "asset": "equipments/G307_WF-ME_Wildfire-Magic-Eye.webp",
+    "asset": "equipments/wildfire-magic-eye.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3340,8 +3563,7 @@
         "passiveId": "wildfire-magic-eye-p1",
         "index": 1,
         "name": "Magic Eye",
-        "description": "Active: Grants True Vision of your surroundings for 4s, and instantly deals 8% of targets' current HP as magic damage twice and slows them by 50% for a total of 2s.",
-        "cooldown": 45
+        "description": "Active: Grants True Vision of your surroundings for 4s, and instantly deals 8% of targets' current HP as magic damage twice and slows them by 50% for a total of 2s."
       },
       {
         "passiveId": "wildfire-magic-eye-p2",
@@ -3353,7 +3575,8 @@
         "passiveId": "wildfire-magic-eye-p3",
         "index": 3,
         "name": "Arrowing Shadow",
-        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m."
+        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m.",
+        "cooldown": 75
       },
       {
         "passiveId": "wildfire-magic-eye-p4",
@@ -3376,9 +3599,12 @@
     "number": 8,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "fire-gem",
+      "greaves-of-protection"
+    ],
     "name": "Wildfire: Surge",
-    "asset": "equipments/G308_WF-S_Wildfire-Surge.webp",
+    "asset": "equipments/wildfire-surge.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3388,8 +3614,7 @@
         "passiveId": "wildfire-surge-p1",
         "index": 1,
         "name": "Surge",
-        "description": "Active: Gradually increases Movement Speed of yourself and teammates by 20–100% over 2s, max 4s. When passing by an unboosted teammate, they are also accelerated. Attacking or being attacked reduces the effect to a fixed 20%.",
-        "cooldown": 75
+        "description": "Active: Gradually increases Movement Speed of yourself and teammates by 20–100% over 2s, max 4s. When passing by an unboosted teammate, they are also accelerated. Attacking or being attacked reduces the effect to a fixed 20%."
       },
       {
         "passiveId": "wildfire-surge-p2",
@@ -3401,7 +3626,8 @@
         "passiveId": "wildfire-surge-p3",
         "index": 3,
         "name": "Arrowing Shadow",
-        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m."
+        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m.",
+        "cooldown": 90
       },
       {
         "passiveId": "wildfire-surge-p4",
@@ -3424,9 +3650,12 @@
     "number": 9,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "fire-gem",
+      "greaves-of-protection"
+    ],
     "name": "Wildfire: Cleansing",
-    "asset": "equipments/G309_WF-C_Wildfire-Cleansing.webp",
+    "asset": "equipments/wildfire-cleansing.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3436,8 +3665,7 @@
         "passiveId": "wildfire-cleansing-p1",
         "index": 1,
         "name": "Cleansing",
-        "description": "Active: Dissolves control effects from nearby allies, also grants them immunity to control for 0.5s.",
-        "cooldown": 90
+        "description": "Active: Dissolves control effects from nearby allies, also grants them immunity to control for 0.5s."
       },
       {
         "passiveId": "wildfire-cleansing-p2",
@@ -3449,7 +3677,8 @@
         "passiveId": "wildfire-cleansing-p3",
         "index": 3,
         "name": "Arrowing Shadow",
-        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m."
+        "description": "Increases CDR by 5% and Attack Speed by 5% to self and allies within 8m.",
+        "cooldown": 50
       },
       {
         "passiveId": "wildfire-cleansing-p4",
@@ -3472,9 +3701,12 @@
     "number": 10,
     "price": 1900,
     "isActive": true,
-    "recipe": [],
+    "recipe": [
+      "fire-gem",
+      "greaves-of-protection"
+    ],
     "name": "Wildfire: Spout",
-    "asset": "equipments/G310_WF-SP_Wildfire-Spout.webp",
+    "asset": "equipments/wildfire-spout.webp",
     "stats": {
       "maxHp": 1200,
       "movementSpeed": 8
@@ -3484,8 +3716,7 @@
         "passiveId": "wildfire-spout-p1",
         "index": 1,
         "name": "Spout",
-        "description": "Active: Links 1 ally (lowest HP priority), within 5s restores 500–1000 (+20% Max HP) HP and 25% Mana to both. Link exceeding range interrupts the effect. Attacking or being attacked reduces effectiveness to 20%. Can be stored once every 50s, max up to 2. The interval between 2 uses is 5s.",
-        "cooldown": 50
+        "description": "Active: Links 1 ally (lowest HP priority), within 5s restores 500–1000 (+20% Max HP) HP and 25% Mana to both. Link exceeding range interrupts the effect. Attacking or being attacked reduces effectiveness to 20%. Can be stored once every 50s, max up to 2. The interval between 2 uses is 5s."
       },
       {
         "passiveId": "wildfire-spout-p2",
