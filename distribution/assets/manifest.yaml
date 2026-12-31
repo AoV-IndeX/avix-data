@@ -1,10 +1,9 @@
-version: 0.1.4
+version: 0.1.5
 
 release:
-  date: 2026-12-30
-  time: 2026-12-30T14:50:38Z
-
+  date: 2026-12-31
+  time: 2026-12-31T07:42:10Z
 content:
-  source: Garena ID
+  source: Garena ID (no change from previous release, fix naming only)
   revision: Patch Note 30 December 2026
   reference: (Patch Note 30 December 2026)[https://main.aov.garena.co.id/post/patch-notes30dec26-en]

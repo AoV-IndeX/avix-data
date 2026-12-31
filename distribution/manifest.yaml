@@ -1,9 +1,14 @@
-dataVersion: 0.3.0-rc.3
+dataVersion: 0.3.0
 
 release:
-  generatedAt: 2026-12-29T02:55:49.501Z
+  generatedAt: 2026-12-31T08:21:54.708Z
 
 assets:
   repository: AoV-IndeX/avix-assets
-  version: 0.1.4
-  sha256: 05f80776d127fcd6bd796d314a4c06129179d5615ac9bccff6bf7dc838bf8709
+  version: 0.1.5
+  sha256: f79e6d7cf15d0beefdf3ff2b575fab6948b4a40dbc3047555e9b775eda411cfa
+
+game:
+  source: Garena ID
+  revision: 2026-12-30
+  url: https://main.aov.garena.co.id/post/patch-notes30dec26-en
