@@ -677,7 +677,7 @@
     "categoryId": "attack",
     "level": 3,
     "number": 8,
-    "price": 2800,
+    "price": 2550,
     "isActive": false,
     "recipe": [
       "cleaving-claymore",
@@ -758,7 +758,7 @@
     "categoryId": "attack",
     "level": 3,
     "number": 11,
-    "price": 1900,
+    "price": 2000,
     "isActive": false,
     "recipe": [
       "astral-spear",
@@ -824,7 +824,7 @@
     "categoryId": "attack",
     "level": 3,
     "number": 13,
-    "price": 2980,
+    "price": 2600,
     "isActive": false,
     "recipe": [
       "chaos-bow",
@@ -1377,7 +1377,7 @@
     "categoryId": "magic",
     "level": 3,
     "number": 2,
-    "price": 2400,
+    "price": 2150,
     "isActive": false,
     "recipe": [
       "enchanted-scroll",
@@ -2334,7 +2334,7 @@
     "categoryId": "defense",
     "level": 3,
     "number": 8,
-    "price": 2190,
+    "price": 2450,
     "isActive": false,
     "recipe": [
       "greaves-of-protection",

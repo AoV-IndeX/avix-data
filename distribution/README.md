@@ -62,7 +62,7 @@ AVIX Data organizes game information into independent domains.
 | Arcanas      | Arcana information and attributes.                    |
 | Enchantments | Enchantment configurations and effects.               |
 | Equipments   | Equipment information, attributes, and relationships. |
-| Heroes       | Hero profiles, attributes, roles, lanes, and skills.  |
+| Heroes       | Hero profiles, attributes, roles, lanes.              |
 | Talents      | Talent information and effects.                       |
 
 Each domain is distributed as a JSON dataset within the corresponding locale directory.

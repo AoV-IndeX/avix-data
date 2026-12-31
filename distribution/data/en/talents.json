@@ -44,7 +44,7 @@
     "number": 6,
     "cooldown": 60,
     "name": "Roar",
-    "description": "Increases 25% Resistance and 10% Damage Dealt, while healing 2% Max HP every second over 6s",
+    "description": "Increases 15% Resistance, 10% Damage Dealt, 15% Physical Lifesteal, 30% Magic Lifesteal for 6s",
     "asset": "talents/Talent06_Roar.webp"
   },
   {
