@@ -103,7 +103,7 @@
     "name": "Máu Tối Đa",
     "asset": "arcanas/purple_Colossus.webp",
     "stats": {
-      "maxHp": 75
+      "maxHp": 90
     }
   },
   {
@@ -141,7 +141,7 @@
     "asset": "arcanas/purple_Undying.webp",
     "stats": {
       "maxHp": 60,
-      "hpRegen": 4.5
+      "hpRegen": 7
     }
   },
   {
@@ -151,7 +151,7 @@
     "asset": "arcanas/purple_Crusader.webp",
     "stats": {
       "physicalLifesteal": 1,
-      "magicArmor": 4.1
+      "magicArmor": 5
     }
   },
   {
@@ -170,9 +170,9 @@
     "name": "Máu / Hồi / Tốc Chạy",
     "asset": "arcanas/purple_Reliever.webp",
     "stats": {
-      "maxHp": 45,
-      "hpRegen": 5.2,
-      "movementSpeed": 0.4
+      "maxHp": 40,
+      "hpRegen": 5,
+      "movementSpeed": 0.5
     }
   },
   {
@@ -201,7 +201,7 @@
     "name": "Giáp",
     "asset": "arcanas/teal_Bastion.webp",
     "stats": {
-      "physicalArmor": 9
+      "physicalArmor": 14
     }
   },
   {
@@ -210,8 +210,8 @@
     "name": "Giáp / Giáp Phép",
     "asset": "arcanas/teal_Mythril.webp",
     "stats": {
-      "physicalArmor": 5,
-      "magicArmor": 5
+      "physicalArmor": 7,
+      "magicArmor": 7
     }
   },
   {
@@ -220,8 +220,8 @@
     "name": "Máu / Giảm Hồi Chiêu",
     "asset": "arcanas/teal_Paladin.webp",
     "stats": {
-      "maxHp": 37.5,
-      "cooldownReduction": 0.6
+      "maxHp": 45,
+      "cooldownReduction": 0.5
     }
   },
   {
@@ -230,7 +230,7 @@
     "name": "Giáp Phép",
     "asset": "arcanas/teal_Monarch.webp",
     "stats": {
-      "magicArmor": 9
+      "magicArmor": 14
     }
   },
   {
@@ -239,8 +239,8 @@
     "name": "Công Phép / GHC",
     "asset": "arcanas/teal_Hexer.webp",
     "stats": {
-      "abilityPower": 2.4,
-      "cooldownReduction": 0.7
+      "abilityPower": 2.2,
+      "cooldownReduction": 0.75
     }
   },
   {
@@ -279,7 +279,7 @@
     "asset": "arcanas/teal_Darksider.webp",
     "stats": {
       "magicLifesteal": 0.7,
-      "physicalArmor": 5.9
+      "physicalArmor": 7
     }
   },
   {
@@ -288,9 +288,9 @@
     "name": "Giáp / Giáp Phép / GHC",
     "asset": "arcanas/teal_Crusader.webp",
     "stats": {
-      "physicalArmor": 2.7,
-      "magicArmor": 2.7,
-      "cooldownReduction": 0.6
+      "physicalArmor": 3.5,
+      "magicArmor": 3.5,
+      "cooldownReduction": 0.75
     }
   }
 ]
